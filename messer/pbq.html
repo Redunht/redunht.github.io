@@ -46,6 +46,10 @@ body {
   letter-spacing: 0.5px;
 }
 .logo-sub { color: var(--text-dim); font-weight: 400; }
+.core-switch { display: flex; flex-shrink: 0; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; font-size: 12px; font-weight: 600; }
+.core-switch a { padding: 4px 10px; color: var(--text); text-decoration: none; white-space: nowrap; }
+.core-switch a[aria-current] { background: var(--accent3); color: var(--accent); }
+@media (max-width: 600px) { .core-switch { display: none; } }
 
 #app {
   display: flex;
@@ -278,6 +282,10 @@ body {
 <body>
 <header id="header">
   <div class="logo-text">Professor Messer's <span class="logo-sub">PBQ Simulator</span></div>
+  <div class="core-switch" role="group" aria-label="Choose exam">
+    <a href="index.html" aria-current="true">Core 1</a>
+    <a href="../core2/index.html">Core 2</a>
+  </div>
   <a href="index.html" style="margin-left: auto; color: var(--accent); text-decoration: none; font-size: 14px; display: flex; align-items: center; gap: 6px;"><span>←</span> Back to Notes</a>
 </header>
 

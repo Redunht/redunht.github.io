@@ -1,0 +1,1282 @@
+{
+  "1.1": [
+    {
+      "question": "A user must copy a single 6 GB file to a USB stick that will be read on both Windows and macOS. Which file system should the stick use?",
+      "options": [
+        "FAT32",
+        "NTFS",
+        "exFAT",
+        "ext4"
+      ],
+      "answer": 2,
+      "explanation": "exFAT supports files over 4 GB and both Windows and macOS can read and write it. FAT32 caps files below 4 GB."
+    },
+    {
+      "question": "Which file system provides Windows NTFS-style file permissions, journaling and EFS encryption?",
+      "options": [
+        "exFAT",
+        "APFS",
+        "NTFS",
+        "FAT32"
+      ],
+      "answer": 2,
+      "explanation": "NTFS is the default Windows file system and supports ACLs, journaling and EFS."
+    },
+    {
+      "question": "What does it mean that an operating system has reached end-of-life?",
+      "options": [
+        "Files become read-only",
+        "The computer will refuse to boot",
+        "All licences are revoked",
+        "The vendor no longer provides regular security updates"
+      ],
+      "answer": 3,
+      "explanation": "An EOL system still runs, but newly found flaws are not patched."
+    }
+  ],
+  "1.2": [
+    {
+      "question": "A technician needs to install the same OS on 40 new PCs over the network with no boot media. What should the PCs boot from?",
+      "options": [
+        "PXE (network boot)",
+        "Recovery partition",
+        "Safe Mode",
+        "Optical disc"
+      ],
+      "answer": 0,
+      "explanation": "PXE lets the firmware fetch a boot image from a deployment server."
+    },
+    {
+      "question": "Which partition style is needed to use all of a 4 TB boot disk on a UEFI PC?",
+      "options": [
+        "Extended",
+        "FAT32",
+        "GPT",
+        "MBR"
+      ],
+      "answer": 2,
+      "explanation": "MBR tops out at 2 TB. GPT supports far larger disks."
+    },
+    {
+      "question": "A user wants to move to a newer Windows release and keep applications and files. Which method fits?",
+      "options": [
+        "Low-level format",
+        "Clean install",
+        "Multiboot install",
+        "In-place upgrade"
+      ],
+      "answer": 3,
+      "explanation": "An in-place upgrade keeps apps, files and most settings."
+    }
+  ],
+  "1.3": [
+    {
+      "question": "Which Windows edition CANNOT join an Active Directory domain?",
+      "options": [
+        "Enterprise",
+        "Home",
+        "Pro for Workstations",
+        "Pro"
+      ],
+      "answer": 1,
+      "explanation": "Domain join needs Pro or higher."
+    },
+    {
+      "question": "Which two features require an edition above Windows Home?",
+      "options": [
+        "Local Group Policy Editor",
+        "Connecting out with Remote Desktop",
+        "Hosting an incoming Remote Desktop session",
+        "Using Task Manager",
+        "Running Microsoft Defender Antivirus"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Home lacks gpedit.msc and cannot host Remote Desktop, but it can connect to other PCs."
+    },
+    {
+      "question": "What is different about a Windows N edition?",
+      "options": [
+        "It cannot be activated",
+        "It is limited to 4 GB of RAM",
+        "It has no networking",
+        "It ships without Media Player and related media features"
+      ],
+      "answer": 3,
+      "explanation": "N editions remove media components to satisfy European requirements."
+    }
+  ],
+  "1.4": [
+    {
+      "question": "Which tool would you use to roll back a network adapter driver?",
+      "options": [
+        "Device Manager (devmgmt.msc)",
+        "Disk Cleanup (cleanmgr)",
+        "Disk Management (diskmgmt.msc)",
+        "Task Scheduler (taskschd.msc)"
+      ],
+      "answer": 0,
+      "explanation": "Driver update, rollback, disable and uninstall are all in Device Manager."
+    },
+    {
+      "question": "Which console shows Application, Security and System logs?",
+      "options": [
+        "lusrmgr.msc",
+        "eventvwr.msc",
+        "perfmon.msc",
+        "certmgr.msc"
+      ],
+      "answer": 1,
+      "explanation": "Event Viewer holds the Windows logs."
+    },
+    {
+      "question": "Where do you disable a program that launches at every sign-in?",
+      "options": [
+        "Task Manager, Startup apps tab",
+        "Device Manager",
+        "Certificate Manager",
+        "Disk Management"
+      ],
+      "answer": 0,
+      "explanation": "Startup apps are enabled or disabled in Task Manager."
+    }
+  ],
+  "1.5": [
+    {
+      "question": "Which command clears the local DNS resolver cache?",
+      "options": [
+        "ipconfig /flushdns",
+        "ipconfig /release",
+        "nslookup /flush",
+        "netstat -r"
+      ],
+      "answer": 0,
+      "explanation": "ipconfig /flushdns empties cached name lookups."
+    },
+    {
+      "question": "A technician needs to see which process ID owns each listening port. Which command does this?",
+      "options": [
+        "tracert -d",
+        "gpresult /r",
+        "net use",
+        "netstat -ano"
+      ],
+      "answer": 3,
+      "explanation": "-a shows all connections and listeners, -n numeric, -o owning PID."
+    },
+    {
+      "question": "Which robocopy switch can delete files at the destination that no longer exist at the source?",
+      "options": [
+        "/Z",
+        "/R",
+        "/MIR",
+        "/E"
+      ],
+      "answer": 2,
+      "explanation": "/MIR mirrors the source, removing extra destination files."
+    }
+  ],
+  "1.6": [
+    {
+      "question": "Where can a technician make hidden files visible in File Explorer?",
+      "options": [
+        "File Explorer Options, View tab",
+        "Internet Options",
+        "Indexing Options",
+        "Power Options"
+      ],
+      "answer": 0,
+      "explanation": "Show hidden files and hide-extension settings are in File Explorer Options."
+    },
+    {
+      "question": "Which power state writes the session to disk and then uses no power?",
+      "options": [
+        "Sleep",
+        "Hibernate",
+        "Screen off",
+        "Standby"
+      ],
+      "answer": 1,
+      "explanation": "Hibernate saves memory to disk and powers off."
+    },
+    {
+      "question": "A leftover proxy is breaking web access. Which Control Panel item holds the Connections tab for it?",
+      "options": [
+        "Devices and Printers",
+        "Mail",
+        "Internet Options",
+        "Sound"
+      ],
+      "answer": 2,
+      "explanation": "Internet Options, Connections, LAN settings holds proxy configuration."
+    }
+  ],
+  "1.7": [
+    {
+      "question": "A PC can reach 8.8.8.8 by ping but cannot open any site by name. Which setting is most likely wrong?",
+      "options": [
+        "Metered connection",
+        "Subnet mask",
+        "MAC address",
+        "DNS server"
+      ],
+      "answer": 3,
+      "explanation": "IP connectivity works, so name resolution is failing."
+    },
+    {
+      "question": "Which path format reaches a shared folder without mapping a drive letter?",
+      "options": [
+        "\\\\server\\share",
+        "//C:/share",
+        "server:/share",
+        "share@server"
+      ],
+      "answer": 0,
+      "explanation": "A UNC path is two backslashes, the server, then the share."
+    },
+    {
+      "question": "Which network profile should a laptop use on airport Wi-Fi?",
+      "options": [
+        "Trusted",
+        "Public",
+        "Domain",
+        "Private"
+      ],
+      "answer": 1,
+      "explanation": "The Public profile hides the device and applies stricter firewall rules."
+    }
+  ],
+  "1.8": [
+    {
+      "question": "Which macOS feature encrypts the whole startup disk?",
+      "options": [
+        "Keychain",
+        "Time Machine",
+        "FileVault",
+        "Spotlight"
+      ],
+      "answer": 2,
+      "explanation": "FileVault is full disk encryption. Keychain stores secrets; Time Machine backs up."
+    },
+    {
+      "question": "Which key combination opens Force Quit on macOS?",
+      "options": [
+        "Command+Space",
+        "Ctrl+Alt+Delete",
+        "Command+Q+Shift",
+        "Command+Option+Esc"
+      ],
+      "answer": 3,
+      "explanation": "Command+Option+Esc opens the Force Quit window."
+    },
+    {
+      "question": "What is a .dmg file?",
+      "options": [
+        "A macOS log file",
+        "A disk image that mounts like a drive",
+        "An encrypted password store",
+        "A device driver for Windows"
+      ],
+      "answer": 1,
+      "explanation": "A DMG is mounted, and its app is usually dragged to Applications."
+    }
+  ],
+  "1.9": [
+    {
+      "question": "Which Linux command changes a file's permissions?",
+      "options": [
+        "chown",
+        "df",
+        "grep",
+        "chmod"
+      ],
+      "answer": 3,
+      "explanation": "chmod changes permission bits; chown changes ownership."
+    },
+    {
+      "question": "What does chmod 640 report.txt grant?",
+      "options": [
+        "Owner read and write, group read, others nothing",
+        "Everyone full access",
+        "Group write, others read",
+        "Owner execute only"
+      ],
+      "answer": 0,
+      "explanation": "6 is read+write, 4 is read, 0 is none."
+    },
+    {
+      "question": "Which file holds password hashes on most Linux systems?",
+      "options": [
+        "/etc/passwd",
+        "/etc/hosts",
+        "/etc/fstab",
+        "/etc/shadow"
+      ],
+      "answer": 3,
+      "explanation": "/etc/shadow is readable only by root and stores the hashes."
+    }
+  ],
+  "1.10": [
+    {
+      "question": "An installer fails with a message that it needs a 64-bit OS. The PC runs 32-bit Windows. What is the fix?",
+      "options": [
+        "Add more disk space",
+        "Disable the firewall",
+        "Install 64-bit Windows on compatible hardware or get a 32-bit version of the app",
+        "Run it in compatibility mode"
+      ],
+      "answer": 2,
+      "explanation": "32-bit Windows cannot run 64-bit software."
+    },
+    {
+      "question": "What is a mountable ISO?",
+      "options": [
+        "A disc image that opens as a virtual drive",
+        "A compressed log",
+        "A driver signature",
+        "A hardware licence key"
+      ],
+      "answer": 0,
+      "explanation": "Windows can mount an ISO and browse it like a disc."
+    },
+    {
+      "question": "Before deploying a new app company-wide, what is the best practice?",
+      "options": [
+        "Ask users to find their own copy",
+        "Disable antivirus first",
+        "Install on all PCs at once",
+        "Test it on a pilot group and confirm licensing and requirements"
+      ],
+      "answer": 3,
+      "explanation": "Piloting reveals conflicts before they affect everyone."
+    }
+  ],
+  "1.11": [
+    {
+      "question": "A new employee can sign in to the cloud suite but has no mailbox. What is the most likely cause?",
+      "options": [
+        "No licence with email has been assigned",
+        "The PC lacks a TPM",
+        "The monitor is faulty",
+        "The share permissions are wrong"
+      ],
+      "answer": 0,
+      "explanation": "Cloud services require an assigned licence per user."
+    },
+    {
+      "question": "Why is cloud file sync alone not a complete backup?",
+      "options": [
+        "Deletions and encrypted files can sync to the cloud too",
+        "Sync only works offline",
+        "Cloud storage cannot hold documents",
+        "Files are never versioned anywhere"
+      ],
+      "answer": 0,
+      "explanation": "Sync mirrors changes, including bad ones."
+    },
+    {
+      "question": "What does identity synchronization do?",
+      "options": [
+        "Synchronizes the system clock",
+        "Updates device drivers",
+        "Keeps accounts consistent between on-premises and cloud directories",
+        "Mirrors disk partitions"
+      ],
+      "answer": 2,
+      "explanation": "It gives users one identity across both environments."
+    }
+  ],
+  "2.1": [
+    {
+      "question": "Which control best prevents tailgating?",
+      "options": [
+        "Screen lock",
+        "Antivirus",
+        "Cable lock",
+        "Access control vestibule"
+      ],
+      "answer": 3,
+      "explanation": "Two interlocked doors let one authorised person through at a time."
+    },
+    {
+      "question": "Which pair is true multifactor authentication?",
+      "options": [
+        "Password and authenticator app code",
+        "Password and PIN",
+        "Fingerprint and face scan",
+        "Two security questions"
+      ],
+      "answer": 0,
+      "explanation": "It combines something you know with something you have."
+    },
+    {
+      "question": "What does least privilege mean?",
+      "options": [
+        "Everyone is a standard user with no access",
+        "Admins share one account",
+        "Access is granted by seniority",
+        "Users get only the access needed to do their job"
+      ],
+      "answer": 3,
+      "explanation": "Limiting rights limits the damage from mistakes and compromise."
+    }
+  ],
+  "2.2": [
+    {
+      "question": "A share grants Everyone Read. NTFS grants the user Modify. What can the user do over the network?",
+      "options": [
+        "Read only",
+        "Nothing",
+        "Full control",
+        "Modify"
+      ],
+      "answer": 0,
+      "explanation": "Over the network the more restrictive of share and NTFS applies."
+    },
+    {
+      "question": "What happens to NTFS permissions when a file is copied to another folder?",
+      "options": [
+        "It takes the permissions of the destination folder",
+        "It keeps its old permissions",
+        "Permissions are deleted forever",
+        "It gets Everyone Full control"
+      ],
+      "answer": 0,
+      "explanation": "A copy is a new file, so it inherits from its new parent."
+    },
+    {
+      "question": "Which feature encrypts an entire removable drive?",
+      "options": [
+        "BitLocker To Go",
+        "NTFS compression",
+        "UAC",
+        "EFS"
+      ],
+      "answer": 0,
+      "explanation": "BitLocker To Go protects removable volumes."
+    }
+  ],
+  "2.3": [
+    {
+      "question": "Which is the strongest choice for a new home wireless network?",
+      "options": [
+        "WPA3",
+        "WPA2 with TKIP",
+        "MAC filtering only",
+        "Open with a hidden SSID"
+      ],
+      "answer": 0,
+      "explanation": "WPA3 uses SAE and resists offline guessing."
+    },
+    {
+      "question": "Which service commonly authenticates each user on enterprise Wi-Fi?",
+      "options": [
+        "TFTP",
+        "DHCP",
+        "RADIUS",
+        "SMTP"
+      ],
+      "answer": 2,
+      "explanation": "802.1X with a RADIUS server gives per-user authentication."
+    },
+    {
+      "question": "Which authentication system uses tickets and depends on synchronized clocks?",
+      "options": [
+        "AES",
+        "TKIP",
+        "SAE",
+        "Kerberos"
+      ],
+      "answer": 3,
+      "explanation": "Kerberos is the default in Active Directory and rejects large clock skew."
+    }
+  ],
+  "2.4": [
+    {
+      "question": "A PC runs hot with 95 percent CPU while idle, and an unknown process is responsible. Which malware is most likely?",
+      "options": [
+        "Boot sector virus",
+        "Keylogger",
+        "Adware",
+        "Cryptominer"
+      ],
+      "answer": 3,
+      "explanation": "Miners consume processing power for someone else's profit."
+    },
+    {
+      "question": "Which malware is designed to hide itself and keep privileged access?",
+      "options": [
+        "PUP",
+        "Adware",
+        "Rootkit",
+        "Worm"
+      ],
+      "answer": 2,
+      "explanation": "Rootkits conceal themselves from the OS and security tools."
+    },
+    {
+      "question": "Which tool continuously monitors endpoint behaviour and can isolate a device?",
+      "options": [
+        "NAT",
+        "EDR",
+        "UPS",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "Endpoint detection and response adds investigation and containment."
+    }
+  ],
+  "2.5": [
+    {
+      "question": "An email appearing to come from the CEO urgently asks finance to pay a new account. What is this?",
+      "options": [
+        "Business email compromise (whaling-style fraud)",
+        "Evil twin",
+        "SQL injection",
+        "Dumpster diving"
+      ],
+      "answer": 0,
+      "explanation": "Urgent payment requests from executives are a classic BEC pattern."
+    },
+    {
+      "question": "A cafe has two networks with the same name and one is run by an attacker. What is the attack?",
+      "options": [
+        "XSS",
+        "Zero-day",
+        "Evil twin",
+        "Tailgating"
+      ],
+      "answer": 2,
+      "explanation": "An evil twin imitates a legitimate access point."
+    },
+    {
+      "question": "Which two are social engineering attacks?",
+      "options": [
+        "Shoulder surfing",
+        "Smishing",
+        "SQL injection",
+        "DDoS",
+        "Zero-day exploit"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Smishing and shoulder surfing target people rather than software flaws."
+    }
+  ],
+  "2.6": [
+    {
+      "question": "After verifying a PC is infected, what should the technician do next?",
+      "options": [
+        "Create a restore point",
+        "Quarantine the system",
+        "Reimage without isolating",
+        "Educate the user"
+      ],
+      "answer": 1,
+      "explanation": "Isolation stops spread before remediation."
+    },
+    {
+      "question": "Why disable System Restore during malware removal?",
+      "options": [
+        "It speeds up the network",
+        "It deletes user files",
+        "Restore points can contain the infection",
+        "It is required to boot"
+      ],
+      "answer": 2,
+      "explanation": "Infected restore points could bring the malware back."
+    },
+    {
+      "question": "What is the final step of the malware removal procedure?",
+      "options": [
+        "Scan in Safe Mode",
+        "Verify symptoms",
+        "Educate the end user",
+        "Quarantine"
+      ],
+      "answer": 2,
+      "explanation": "Education helps prevent the same infection again."
+    }
+  ],
+  "2.7": [
+    {
+      "question": "Which setting reduces online password guessing?",
+      "options": [
+        "Enabling AutoRun",
+        "Using the guest account",
+        "Disabling the screen saver",
+        "Account lockout after failed attempts"
+      ],
+      "answer": 3,
+      "explanation": "Lockout limits how many guesses can be made."
+    },
+    {
+      "question": "Why disable AutoRun on workstations?",
+      "options": [
+        "To save battery",
+        "To speed up updates",
+        "To stop inserted media from launching code automatically",
+        "To encrypt the disk"
+      ],
+      "answer": 2,
+      "explanation": "AutoRun is a classic route for malware on removable media."
+    },
+    {
+      "question": "Which two are good workstation hardening steps?",
+      "options": [
+        "Disable unused services",
+        "Share one local admin password with users",
+        "Rename or disable default administrator accounts",
+        "Enable the guest account",
+        "Turn off patching"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Hardening removes predictable accounts and unneeded attack surface."
+    }
+  ],
+  "2.8": [
+    {
+      "question": "Which screen lock option provides no real security?",
+      "options": [
+        "Fingerprint",
+        "Face recognition",
+        "PIN",
+        "Swipe"
+      ],
+      "answer": 3,
+      "explanation": "Swipe only prevents accidental touches."
+    },
+    {
+      "question": "A personal phone used for work is lost. Company policy protects personal photos. What should IT do?",
+      "options": [
+        "Selective wipe of work data",
+        "Full factory wipe immediately",
+        "Disable the office Wi-Fi",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "MDM can remove managed work data and leave personal data."
+    },
+    {
+      "question": "What pushes Wi-Fi, VPN and email settings to managed phones?",
+      "options": [
+        "Port forwarding",
+        "AutoRun",
+        "BIOS passwords",
+        "Configuration profiles via MDM"
+      ],
+      "answer": 3,
+      "explanation": "MDM distributes configuration profiles."
+    }
+  ],
+  "2.9": [
+    {
+      "question": "Which method does NOT sanitize an SSD?",
+      "options": [
+        "Cryptographic erase",
+        "Degaussing",
+        "Secure erase",
+        "Shredding"
+      ],
+      "answer": 1,
+      "explanation": "Degaussing works on magnetic media only."
+    },
+    {
+      "question": "Company PCs will be donated. What is most appropriate?",
+      "options": [
+        "Quick format",
+        "Securely wipe the drives and record it",
+        "Delete the user folders",
+        "Drill holes in every PC"
+      ],
+      "answer": 1,
+      "explanation": "The hardware is to be reused, so sanitize rather than destroy."
+    },
+    {
+      "question": "What should a disposal vendor provide?",
+      "options": [
+        "A BitLocker key",
+        "A certificate of destruction or recycling",
+        "An SLA for the Wi-Fi",
+        "A new EULA"
+      ],
+      "answer": 1,
+      "explanation": "The certificate is evidence of proper handling."
+    }
+  ],
+  "2.10": [
+    {
+      "question": "What should be changed first on a new SOHO router?",
+      "options": [
+        "The default administrator password",
+        "The DHCP lease time",
+        "The SSID broadcast interval",
+        "The case colour"
+      ],
+      "answer": 0,
+      "explanation": "Default credentials are publicly known."
+    },
+    {
+      "question": "Why disable UPnP?",
+      "options": [
+        "It disables Wi-Fi encryption",
+        "It hides the SSID",
+        "It lets devices open inbound ports without approval",
+        "It blocks firmware updates"
+      ],
+      "answer": 2,
+      "explanation": "Malware can use UPnP to expose services."
+    },
+    {
+      "question": "Where should a public web server go on a small network?",
+      "options": [
+        "On the same segment as accounting PCs",
+        "On the guest Wi-Fi",
+        "Directly on the admin VLAN",
+        "In a screened subnet"
+      ],
+      "answer": 3,
+      "explanation": "A screened subnet limits what a compromised server can reach."
+    }
+  ],
+  "2.11": [
+    {
+      "question": "How can you check that a downloaded installer was not altered?",
+      "options": [
+        "Check the icon",
+        "Rename the file",
+        "Compare its hash with the vendor's published value",
+        "Open it twice"
+      ],
+      "answer": 2,
+      "explanation": "Matching hashes show the file is identical to the published one."
+    },
+    {
+      "question": "What does private browsing do?",
+      "options": [
+        "Encrypts the hard drive",
+        "Blocks all malware",
+        "Makes you anonymous to your internet provider",
+        "Avoids keeping local history and cookies after the window closes"
+      ],
+      "answer": 3,
+      "explanation": "It only limits what is stored on that device."
+    },
+    {
+      "question": "Constant pop-up notifications appear even with the site closed. What should be checked first?",
+      "options": [
+        "Printer spooler",
+        "Monitor refresh rate",
+        "Browser notification permissions",
+        "Disk partition style"
+      ],
+      "answer": 2,
+      "explanation": "A site granted notification permission can push adverts."
+    }
+  ],
+  "3.1": [
+    {
+      "question": "A PC shows 'No operating system found' after a USB drive was left plugged in. What should be checked first?",
+      "options": [
+        "Reinstall Windows",
+        "Remove the drive and check the boot order",
+        "Replace the motherboard",
+        "Run Disk Cleanup"
+      ],
+      "answer": 1,
+      "explanation": "The firmware may be trying to boot from the USB drive."
+    },
+    {
+      "question": "Blue screens began right after a graphics driver update. What is the best first fix?",
+      "options": [
+        "Disable the firewall",
+        "Add a second monitor",
+        "Format the disk",
+        "Roll back the driver"
+      ],
+      "answer": 3,
+      "explanation": "Undo the change that immediately preceded the fault."
+    },
+    {
+      "question": "A domain user cannot sign in and the PC clock is 20 minutes slow. What is the likely cause?",
+      "options": [
+        "The share permissions changed",
+        "The disk is fragmented",
+        "Kerberos rejects the time difference",
+        "The screen resolution is wrong"
+      ],
+      "answer": 2,
+      "explanation": "Kerberos requires clocks to agree closely."
+    }
+  ],
+  "3.2": [
+    {
+      "question": "One Android app crashes on launch. What should be tried before a factory reset?",
+      "options": [
+        "Disable encryption",
+        "Remove the SIM permanently",
+        "Force stop, update and clear the app cache",
+        "Root the phone"
+      ],
+      "answer": 2,
+      "explanation": "Start with the least destructive app-level steps."
+    },
+    {
+      "question": "A phone's screen will not rotate. What should be checked first?",
+      "options": [
+        "Battery replacement",
+        "Mobile data limit",
+        "Rotation lock setting",
+        "Email licence"
+      ],
+      "answer": 2,
+      "explanation": "Rotation lock is the most common cause."
+    },
+    {
+      "question": "An OS update will not install on a phone. Which two checks are most relevant?",
+      "options": [
+        "Bluetooth device name",
+        "Battery charge or charger connected",
+        "Screen brightness",
+        "Ringtone selection",
+        "Free storage space"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Updates need room and power, plus a network."
+    }
+  ],
+  "3.3": [
+    {
+      "question": "Which condition removes a phone's built-in protections and often violates policy?",
+      "options": [
+        "Jailbreak or root access",
+        "Rotation lock",
+        "Airplane mode",
+        "Dark mode"
+      ],
+      "answer": 0,
+      "explanation": "Root or jailbreak bypasses the platform's security model."
+    },
+    {
+      "question": "A phone suddenly shows heavy data use and many ads. What is the most likely cause?",
+      "options": [
+        "A weak Bluetooth signal",
+        "A cracked screen",
+        "An expired SIM PIN",
+        "A malicious or adware app"
+      ],
+      "answer": 3,
+      "explanation": "Unexpected traffic and adverts point to unwanted software."
+    },
+    {
+      "question": "A browser page claims the phone has 13 viruses and says to tap Scan. What should the user do?",
+      "options": [
+        "Tap Scan",
+        "Enter the account password",
+        "Close the page without tapping it",
+        "Pay to remove them"
+      ],
+      "answer": 2,
+      "explanation": "It is a scareware page."
+    }
+  ],
+  "3.4": [
+    {
+      "question": "Files are renamed with a strange extension and a ransom note appears. What is the first action?",
+      "options": [
+        "Disconnect the PC from the network",
+        "Email the file to colleagues",
+        "Pay the ransom",
+        "Defragment the drive"
+      ],
+      "answer": 0,
+      "explanation": "Containment comes first."
+    },
+    {
+      "question": "Every secure site shows a certificate warning on one PC. What should be checked first?",
+      "options": [
+        "The printer driver",
+        "The wallpaper",
+        "The system date and time",
+        "The sound device"
+      ],
+      "answer": 2,
+      "explanation": "A wrong clock makes valid certificates appear invalid."
+    },
+    {
+      "question": "Web searches redirect to strange sites on one PC only. Which two places should be checked?",
+      "options": [
+        "Keyboard layout",
+        "Monitor cable",
+        "Power plan",
+        "Proxy settings and hosts file",
+        "Browser extensions"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Hijackers alter extensions, proxy or name resolution."
+    }
+  ],
+  "4.1": [
+    {
+      "question": "Which document defines agreed response and resolution times?",
+      "options": [
+        "EULA",
+        "AUP",
+        "SDS",
+        "SLA"
+      ],
+      "answer": 3,
+      "explanation": "A service level agreement sets service targets."
+    },
+    {
+      "question": "Where is a reusable fix for a recurring problem recorded?",
+      "options": [
+        "Purchase order",
+        "Knowledge base article",
+        "Splash screen",
+        "Chain of custody form"
+      ],
+      "answer": 1,
+      "explanation": "The knowledge base lets others reuse the solution."
+    },
+    {
+      "question": "What belongs in a good ticket progress note?",
+      "options": [
+        "What was tested, the result and the next step",
+        "Nothing until closure",
+        "The user's password",
+        "The technician's opinion of the user"
+      ],
+      "answer": 0,
+      "explanation": "Notes let anyone continue the work."
+    }
+  ],
+  "4.2": [
+    {
+      "question": "What describes how to undo a change that fails?",
+      "options": [
+        "Rollback plan",
+        "Change freeze",
+        "Scope statement",
+        "Acceptable use policy"
+      ],
+      "answer": 0,
+      "explanation": "The rollback plan returns systems to their previous state."
+    },
+    {
+      "question": "Which change type is low risk, routine and pre-approved?",
+      "options": [
+        "Emergency",
+        "Frozen",
+        "Standard",
+        "Normal"
+      ],
+      "answer": 2,
+      "explanation": "Standard changes follow an already approved procedure."
+    },
+    {
+      "question": "Where should a change be tested before production?",
+      "options": [
+        "In a sandbox or test environment",
+        "After deployment",
+        "Directly on the main server",
+        "On the CEO's laptop"
+      ],
+      "answer": 0,
+      "explanation": "Testing in isolation reveals problems safely."
+    }
+  ],
+  "4.3": [
+    {
+      "question": "Full backup Sunday, daily differentials after. The server fails Thursday morning. What is needed?",
+      "options": [
+        "Only Wednesday's differential",
+        "Sunday's full and all differentials",
+        "Sunday's full and Wednesday's differential",
+        "Every backup ever made"
+      ],
+      "answer": 2,
+      "explanation": "A differential holds all changes since the last full."
+    },
+    {
+      "question": "What does the 3-2-1 rule require?",
+      "options": [
+        "Three full backups per day",
+        "Three tapes, two weeks, one server",
+        "Three copies, two media types, one offsite",
+        "Three admins, two keys, one vault"
+      ],
+      "answer": 2,
+      "explanation": "It protects against device failure and site loss."
+    },
+    {
+      "question": "How do you know a backup really works?",
+      "options": [
+        "Count the files in the source",
+        "Check the file date",
+        "Look at the drive light",
+        "Perform a test restore"
+      ],
+      "answer": 3,
+      "explanation": "Only a restore proves the data is recoverable."
+    }
+  ],
+  "4.4": [
+    {
+      "question": "Which item should NOT be worn while working around a high-voltage power supply or CRT?",
+      "options": [
+        "A dust mask",
+        "Safety goggles",
+        "Closed shoes",
+        "A grounded wrist strap"
+      ],
+      "answer": 3,
+      "explanation": "A path to ground can increase shock risk with high voltage."
+    },
+    {
+      "question": "What should you do before replacing internal PC components?",
+      "options": [
+        "Keep the PC running",
+        "Wet the floor to reduce static",
+        "Disconnect the power",
+        "Remove the ground pin"
+      ],
+      "answer": 2,
+      "explanation": "Removing power protects you and the hardware."
+    },
+    {
+      "question": "How should a heavy UPS be lifted?",
+      "options": [
+        "Bend at the waist",
+        "Lift it with one hand",
+        "Bend the knees, keep the back straight and get help if needed",
+        "Twist while lifting"
+      ],
+      "answer": 2,
+      "explanation": "Lift with the legs and ask for help."
+    }
+  ],
+  "4.5": [
+    {
+      "question": "Where do you find handling and spill guidance for a cleaning chemical?",
+      "options": [
+        "CMDB",
+        "Safety data sheet (SDS/MSDS)",
+        "AUP",
+        "SLA"
+      ],
+      "answer": 1,
+      "explanation": "The SDS describes hazards and safe handling."
+    },
+    {
+      "question": "Which device keeps a PC running during a blackout?",
+      "options": [
+        "ESD mat",
+        "Surge suppressor",
+        "Extension lead",
+        "UPS"
+      ],
+      "answer": 3,
+      "explanation": "Only the UPS has a battery."
+    },
+    {
+      "question": "Very low humidity increases which risk?",
+      "options": [
+        "Mould",
+        "Electrostatic discharge",
+        "Condensation",
+        "Rust"
+      ],
+      "answer": 1,
+      "explanation": "Dry air lets static charge build up."
+    }
+  ],
+  "4.6": [
+    {
+      "question": "While repairing a PC you find what appears to be illegal content. What should you do?",
+      "options": [
+        "Copy it to show friends",
+        "Keep working and ignore it",
+        "Delete it",
+        "Stop, preserve it and report through the proper channel"
+      ],
+      "answer": 3,
+      "explanation": "Preservation and escalation protect evidence and people."
+    },
+    {
+      "question": "Which record tracks everyone who handled a piece of evidence?",
+      "options": [
+        "Chain of custody",
+        "EULA",
+        "Inventory tag",
+        "Change request"
+      ],
+      "answer": 0,
+      "explanation": "It shows the evidence was not tampered with."
+    },
+    {
+      "question": "Which should be collected first according to order of volatility?",
+      "options": [
+        "Backup tapes",
+        "Files on the hard disk",
+        "Printed documents",
+        "Contents of RAM"
+      ],
+      "answer": 3,
+      "explanation": "RAM is lost when power is removed."
+    }
+  ],
+  "4.7": [
+    {
+      "question": "A frustrated customer is venting. What is the best response?",
+      "options": [
+        "Listen without interrupting, then restate the problem",
+        "Transfer them immediately without explanation",
+        "Argue the facts",
+        "Tell them to calm down"
+      ],
+      "answer": 0,
+      "explanation": "Active listening defuses tension and clarifies the issue."
+    },
+    {
+      "question": "You will be 20 minutes late to an appointment. What should you do?",
+      "options": [
+        "Contact the customer beforehand with a new time",
+        "Blame traffic afterwards",
+        "Arrive and say nothing",
+        "Cancel without notice"
+      ],
+      "answer": 0,
+      "explanation": "Set expectations early."
+    },
+    {
+      "question": "You see a payroll printout on the customer's desk. What should you do?",
+      "options": [
+        "Photograph it",
+        "Read it to check for errors",
+        "Do not read or move it beyond what the job needs",
+        "Mention the figures to the team"
+      ],
+      "answer": 2,
+      "explanation": "Treat confidential material with discretion."
+    }
+  ],
+  "4.8": [
+    {
+      "question": "Which extension is a PowerShell script?",
+      "options": [
+        ".py",
+        ".sh",
+        ".ps1",
+        ".bat"
+      ],
+      "answer": 2,
+      "explanation": ".ps1 files run in PowerShell."
+    },
+    {
+      "question": "Which extension would a Linux shell script normally use?",
+      "options": [
+        ".ps1",
+        ".bat",
+        ".sh",
+        ".vbs"
+      ],
+      "answer": 2,
+      "explanation": ".sh is the conventional shell script extension."
+    },
+    {
+      "question": "What is the main risk of running a script from an unknown source?",
+      "options": [
+        "It can only read text",
+        "It will improve performance",
+        "It may install malware or change settings",
+        "It cannot run without a printer"
+      ],
+      "answer": 2,
+      "explanation": "Scripts run with your privileges, so review them first."
+    }
+  ],
+  "4.9": [
+    {
+      "question": "Which technology gives an encrypted remote command line on Linux?",
+      "options": [
+        "SPICE",
+        "VNC",
+        "SSH",
+        "Telnet"
+      ],
+      "answer": 2,
+      "explanation": "SSH encrypts the session on TCP 22."
+    },
+    {
+      "question": "Which port does RDP use by default?",
+      "options": [
+        "3389",
+        "443",
+        "22",
+        "5900"
+      ],
+      "answer": 0,
+      "explanation": "RDP listens on TCP 3389."
+    },
+    {
+      "question": "What is the safest way to offer RDP to staff working from home?",
+      "options": [
+        "Disable account lockout",
+        "Forward port 3389 from the router",
+        "Share one admin account",
+        "Require a VPN or secure gateway with MFA"
+      ],
+      "answer": 3,
+      "explanation": "RDP should not be exposed directly to the internet."
+    }
+  ],
+  "4.10": [
+    {
+      "question": "An AI assistant invents a command switch that does not exist. What is this called?",
+      "options": [
+        "Encryption",
+        "Degaussing",
+        "Tailgating",
+        "Hallucination"
+      ],
+      "answer": 3,
+      "explanation": "Models can produce confident but false output."
+    },
+    {
+      "question": "What is the main concern with pasting customer data into a public AI tool?",
+      "options": [
+        "Data privacy and security",
+        "Printer queue length",
+        "Disk fragmentation",
+        "Monitor brightness"
+      ],
+      "answer": 0,
+      "explanation": "The data may be stored or reused outside your control."
+    },
+    {
+      "question": "How should AI-generated troubleshooting steps be treated?",
+      "options": [
+        "As company policy",
+        "As guaranteed correct",
+        "As a replacement for the ticket",
+        "As suggestions to verify before use"
+      ],
+      "answer": 3,
+      "explanation": "Verify against trusted documentation and test safely."
+    }
+  ]
+}

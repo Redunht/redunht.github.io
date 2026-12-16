@@ -80,6 +80,12 @@
       font-weight: 400;
     }
 
+    /* CORE 1 / CORE 2 SWITCH */
+    .core-switch { display: flex; flex-shrink: 0; border: 1px solid var(--border); border-radius: 7px; overflow: hidden; font-size: 12px; font-weight: 600; }
+    .core-switch a { padding: 4px 10px; color: var(--text); text-decoration: none; white-space: nowrap; }
+    .core-switch a[aria-current] { background: var(--accent3); color: var(--accent); }
+    @media (max-width: 600px) { .core-switch { display: none; } }
+
     .search-wrap {
       flex: 1;
       max-width: 420px;
@@ -1544,6 +1550,10 @@
   <header id="header">
     <button class="hamburger" onclick="toggleSidebar()" aria-label="Menu">☰</button>
     <div class="logo-text">Professor Messer's <span class="logo-sub">CompTIA A+ 220-1201</span></div>
+    <div class="core-switch" role="group" aria-label="Choose exam">
+      <a href="index.html" aria-current="true">Core 1</a>
+      <a href="../core2/index.html">Core 2</a>
+    </div>
     <div class="search-wrap">
       <span class="search-icon">🔍</span>
       <input type="text" id="search-input" placeholder="Search topics, ports, protocols…"
@@ -1566,6 +1576,10 @@
         <a class="nav-item" style="padding-left:16px" onclick="scrollToSection('cover')">🏠 Overview</a>
         <a class="nav-item" style="padding-left:16px; color: var(--accent);" href="pbq.html">🎮 PBQ Simulator</a>
         <a class="nav-item" style="padding-left:16px; color: #a855f7;" href="/messer/ipv6/">🌐 IPv6 Shortener</a>
+      </div>
+
+      <div style="padding:4px 12px; border-top:1px solid var(--border);">
+        <a class="nav-item" style="padding-left:16px; color: #10b981;" href="../core2/index.html">📗 Go to Core 2 (220-1202)</a>
       </div>
 
       <!-- Domain 1 -->

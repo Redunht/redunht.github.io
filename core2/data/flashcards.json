@@ -1,0 +1,1095 @@
+{
+ "decks": {
+  "terms": "Terms and definitions",
+  "commands": "Command memorization",
+  "security": "Security terminology",
+  "troubleshooting": "Windows troubleshooting"
+ },
+ "cards": [
+  {
+   "id": "ter-ntfs",
+   "deck": "terms",
+   "front": "NTFS",
+   "back": "Default Windows file system with permissions, journaling and EFS encryption.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-exfat",
+   "deck": "terms",
+   "front": "exFAT",
+   "back": "Portable file system for large files on removable media; no NTFS-style permissions.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-fat32",
+   "deck": "terms",
+   "front": "FAT32",
+   "back": "Widely compatible file system; a single file must be smaller than 4 GB.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-ext4",
+   "deck": "terms",
+   "front": "ext4",
+   "back": "Common default journaling file system on Linux.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-apfs",
+   "deck": "terms",
+   "front": "APFS",
+   "back": "Apple file system designed for solid-state storage, with snapshots and encryption.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-end-of-life-eol",
+   "deck": "terms",
+   "front": "End-of-life (EOL)",
+   "back": "The vendor no longer provides regular security updates.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ter-pxe",
+   "deck": "terms",
+   "front": "PXE",
+   "back": "Preboot eXecution Environment: booting a computer from the network.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ter-gpt",
+   "deck": "terms",
+   "front": "GPT",
+   "back": "Modern partition table used with UEFI; supports disks larger than 2 TB.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ter-mbr",
+   "deck": "terms",
+   "front": "MBR",
+   "back": "Legacy partition table; 2 TB limit and four primary partitions.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ter-in-place-upgrade",
+   "deck": "terms",
+   "front": "In-place upgrade",
+   "back": "Upgrading the OS while keeping applications, files and settings.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ter-zero-touch-deployment",
+   "deck": "terms",
+   "front": "Zero-touch deployment",
+   "back": "A device configures itself from policy with no technician at the keyboard.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ter-workgroup",
+   "deck": "terms",
+   "front": "Workgroup",
+   "back": "Peer-to-peer Windows network where each PC keeps its own accounts.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ter-domain",
+   "deck": "terms",
+   "front": "Domain",
+   "back": "Centrally managed Windows network with accounts on domain controllers.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ter-unc-path",
+   "deck": "terms",
+   "front": "UNC path",
+   "back": "Network location written as \\\\server\\share.",
+   "objective": "1.7"
+  },
+  {
+   "id": "ter-metered-connection",
+   "deck": "terms",
+   "front": "Metered connection",
+   "back": "Setting that limits background downloads on capped or costly links.",
+   "objective": "1.7"
+  },
+  {
+   "id": "ter-filevault",
+   "deck": "terms",
+   "front": "FileVault",
+   "back": "macOS full disk encryption.",
+   "objective": "1.8"
+  },
+  {
+   "id": "ter-time-machine",
+   "deck": "terms",
+   "front": "Time Machine",
+   "back": "macOS built-in versioned backup.",
+   "objective": "1.8"
+  },
+  {
+   "id": "ter-keychain",
+   "deck": "terms",
+   "front": "Keychain",
+   "back": "macOS store for passwords, keys and certificates.",
+   "objective": "1.8"
+  },
+  {
+   "id": "ter-systemd",
+   "deck": "terms",
+   "front": "systemd",
+   "back": "Linux service and startup manager.",
+   "objective": "1.9"
+  },
+  {
+   "id": "ter-etc-fstab",
+   "deck": "terms",
+   "front": "/etc/fstab",
+   "back": "Linux file listing file systems to mount at boot.",
+   "objective": "1.9"
+  },
+  {
+   "id": "ter-identity-synchronization",
+   "deck": "terms",
+   "front": "Identity synchronization",
+   "back": "Keeping on-premises and cloud accounts matched.",
+   "objective": "1.11"
+  },
+  {
+   "id": "ter-ticket-escalation",
+   "deck": "terms",
+   "front": "Ticket escalation",
+   "back": "Passing an issue to a higher support tier with notes.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ter-sla",
+   "deck": "terms",
+   "front": "SLA",
+   "back": "Service level agreement: agreed response and resolution targets.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ter-cmdb",
+   "deck": "terms",
+   "front": "CMDB",
+   "back": "Configuration management database of assets and their relationships.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ter-sop",
+   "deck": "terms",
+   "front": "SOP",
+   "back": "Standard operating procedure: the approved way to do a repeat task.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ter-cab",
+   "deck": "terms",
+   "front": "CAB",
+   "back": "Change advisory board that reviews and approves changes.",
+   "objective": "4.2"
+  },
+  {
+   "id": "ter-rollback-plan",
+   "deck": "terms",
+   "front": "Rollback plan",
+   "back": "Steps to restore the previous state if a change fails.",
+   "objective": "4.2"
+  },
+  {
+   "id": "ter-change-freeze",
+   "deck": "terms",
+   "front": "Change freeze",
+   "back": "A period when changes are not permitted.",
+   "objective": "4.2"
+  },
+  {
+   "id": "ter-incremental-backup",
+   "deck": "terms",
+   "front": "Incremental backup",
+   "back": "Changes since the last backup of any type.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ter-differential-backup",
+   "deck": "terms",
+   "front": "Differential backup",
+   "back": "Changes since the last full backup.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ter-synthetic-full",
+   "deck": "terms",
+   "front": "Synthetic full",
+   "back": "A full backup assembled from earlier full and incremental data.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ter-gfs-rotation",
+   "deck": "terms",
+   "front": "GFS rotation",
+   "back": "Grandfather-father-son: monthly, weekly and daily backup sets.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ter-3-2-1-rule",
+   "deck": "terms",
+   "front": "3-2-1 rule",
+   "back": "Three copies, two media types, one offsite.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ter-esd",
+   "deck": "terms",
+   "front": "ESD",
+   "back": "Electrostatic discharge, which can damage components.",
+   "objective": "4.4"
+  },
+  {
+   "id": "ter-sds-msds",
+   "deck": "terms",
+   "front": "SDS / MSDS",
+   "back": "Safety data sheet describing chemical hazards and handling.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ter-ups",
+   "deck": "terms",
+   "front": "UPS",
+   "back": "Battery-backed power supply that keeps equipment running during outages.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ter-brownout",
+   "deck": "terms",
+   "front": "Brownout",
+   "back": "A temporary drop in supply voltage.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ter-chain-of-custody",
+   "deck": "terms",
+   "front": "Chain of custody",
+   "back": "Record of everyone who handled evidence and when.",
+   "objective": "4.6"
+  },
+  {
+   "id": "ter-aup",
+   "deck": "terms",
+   "front": "AUP",
+   "back": "Acceptable use policy for company systems.",
+   "objective": "4.6"
+  },
+  {
+   "id": "ter-eula",
+   "deck": "terms",
+   "front": "EULA",
+   "back": "End-user licence agreement.",
+   "objective": "4.6"
+  },
+  {
+   "id": "ter-active-listening",
+   "deck": "terms",
+   "front": "Active listening",
+   "back": "Letting the customer speak, then restating to confirm understanding.",
+   "objective": "4.7"
+  },
+  {
+   "id": "ter-ps1",
+   "deck": "terms",
+   "front": ".ps1",
+   "back": "PowerShell script file.",
+   "objective": "4.8"
+  },
+  {
+   "id": "ter-sh",
+   "deck": "terms",
+   "front": ".sh",
+   "back": "Shell script file for Linux and macOS.",
+   "objective": "4.8"
+  },
+  {
+   "id": "ter-vbs",
+   "deck": "terms",
+   "front": ".vbs",
+   "back": "VBScript file.",
+   "objective": "4.8"
+  },
+  {
+   "id": "ter-rmm",
+   "deck": "terms",
+   "front": "RMM",
+   "back": "Remote monitoring and management platform.",
+   "objective": "4.9"
+  },
+  {
+   "id": "ter-spice",
+   "deck": "terms",
+   "front": "SPICE",
+   "back": "Remote display protocol used with virtual machines.",
+   "objective": "4.9"
+  },
+  {
+   "id": "ter-hallucination-ai",
+   "deck": "terms",
+   "front": "Hallucination (AI)",
+   "back": "Confident output that is invented or false.",
+   "objective": "4.10"
+  },
+  {
+   "id": "com-ipconfig-all",
+   "deck": "commands",
+   "front": "ipconfig /all",
+   "back": "Show full network configuration, including DNS, DHCP and MAC address.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-ipconfig-release-then-renew",
+   "deck": "commands",
+   "front": "ipconfig /release then /renew",
+   "back": "Drop the DHCP lease and request a new one.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-ipconfig-flushdns",
+   "deck": "commands",
+   "front": "ipconfig /flushdns",
+   "back": "Clear the DNS resolver cache.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-ping-t-host",
+   "deck": "commands",
+   "front": "ping -t host",
+   "back": "Ping continuously until stopped.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-tracert-host",
+   "deck": "commands",
+   "front": "tracert host",
+   "back": "List each router hop to a destination.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-pathping-host",
+   "deck": "commands",
+   "front": "pathping host",
+   "back": "Trace the route and measure packet loss at each hop.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-netstat-ano",
+   "deck": "commands",
+   "front": "netstat -ano",
+   "back": "Connections and listening ports with owning process IDs.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-nslookup-name",
+   "deck": "commands",
+   "front": "nslookup name",
+   "back": "Query a DNS server for a name.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-net-use-z-srv-share",
+   "deck": "commands",
+   "front": "net use Z: \\\\srv\\share",
+   "back": "Map a network drive.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-net-user",
+   "deck": "commands",
+   "front": "net user",
+   "back": "List or manage local user accounts.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-chkdsk-c-f",
+   "deck": "commands",
+   "front": "chkdsk C: /f",
+   "back": "Fix file system errors on a volume.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-chkdsk-c-r",
+   "deck": "commands",
+   "front": "chkdsk C: /r",
+   "back": "Locate bad sectors and recover readable data (includes /f).",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-sfc-scannow",
+   "deck": "commands",
+   "front": "sfc /scannow",
+   "back": "Scan and repair protected Windows system files.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-dism-online-cleanup-image-restorehealth",
+   "deck": "commands",
+   "front": "DISM /Online /Cleanup-Image /RestoreHealth",
+   "back": "Repair the Windows component store.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-diskpart",
+   "deck": "commands",
+   "front": "diskpart",
+   "back": "Command interpreter for disks, partitions and volumes.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-robocopy-src-dst-e",
+   "deck": "commands",
+   "front": "robocopy src dst /E",
+   "back": "Copy a folder tree, including empty subfolders.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-robocopy-src-dst-mir",
+   "deck": "commands",
+   "front": "robocopy src dst /MIR",
+   "back": "Mirror a tree; deletes extra files at the destination.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-gpupdate-force",
+   "deck": "commands",
+   "front": "gpupdate /force",
+   "back": "Re-apply all Group Policy settings now.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-gpresult-r",
+   "deck": "commands",
+   "front": "gpresult /r",
+   "back": "Summarise the policies applied to the user and computer.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-hostname",
+   "deck": "commands",
+   "front": "hostname",
+   "back": "Show the computer name.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-whoami-groups",
+   "deck": "commands",
+   "front": "whoami /groups",
+   "back": "Show the current user's group memberships.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-winver",
+   "deck": "commands",
+   "front": "winver",
+   "back": "Show the Windows version and build.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-tasklist",
+   "deck": "commands",
+   "front": "tasklist",
+   "back": "List running processes and their PIDs.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-taskkill-pid-1234-f",
+   "deck": "commands",
+   "front": "taskkill /PID 1234 /F",
+   "back": "Force a process to end by its ID.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-systeminfo",
+   "deck": "commands",
+   "front": "systeminfo",
+   "back": "Summarise OS, hardware and network details.",
+   "objective": "1.5"
+  },
+  {
+   "id": "com-bootrec-rebuildbcd",
+   "deck": "commands",
+   "front": "bootrec /rebuildbcd",
+   "back": "Find Windows installations and rebuild boot configuration.",
+   "objective": "3.1"
+  },
+  {
+   "id": "com-w32tm-resync",
+   "deck": "commands",
+   "front": "w32tm /resync",
+   "back": "Synchronize the clock with its time source.",
+   "objective": "3.1"
+  },
+  {
+   "id": "com-msconfig",
+   "deck": "commands",
+   "front": "msconfig",
+   "back": "Open System Configuration (boot and startup options).",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-eventvwr-msc",
+   "deck": "commands",
+   "front": "eventvwr.msc",
+   "back": "Open Event Viewer.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-diskmgmt-msc",
+   "deck": "commands",
+   "front": "diskmgmt.msc",
+   "back": "Open Disk Management.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-devmgmt-msc",
+   "deck": "commands",
+   "front": "devmgmt.msc",
+   "back": "Open Device Manager.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-lusrmgr-msc",
+   "deck": "commands",
+   "front": "lusrmgr.msc",
+   "back": "Open Local Users and Groups.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-gpedit-msc",
+   "deck": "commands",
+   "front": "gpedit.msc",
+   "back": "Open Local Group Policy Editor.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-perfmon-msc",
+   "deck": "commands",
+   "front": "perfmon.msc",
+   "back": "Open Performance Monitor.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-taskschd-msc",
+   "deck": "commands",
+   "front": "taskschd.msc",
+   "back": "Open Task Scheduler.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-resmon",
+   "deck": "commands",
+   "front": "resmon",
+   "back": "Open Resource Monitor.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-msinfo32",
+   "deck": "commands",
+   "front": "msinfo32",
+   "back": "Open System Information.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-regedit",
+   "deck": "commands",
+   "front": "regedit",
+   "back": "Open Registry Editor.",
+   "objective": "1.4"
+  },
+  {
+   "id": "com-ls-l",
+   "deck": "commands",
+   "front": "ls -l",
+   "back": "Linux: list files with permissions and owners.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-chmod-755-file",
+   "deck": "commands",
+   "front": "chmod 755 file",
+   "back": "Linux: owner full access; group and others read and execute.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-chown-user-group-file",
+   "deck": "commands",
+   "front": "chown user:group file",
+   "back": "Linux: change ownership.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-grep-text-file",
+   "deck": "commands",
+   "front": "grep text file",
+   "back": "Linux: show lines that contain text.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-df-h",
+   "deck": "commands",
+   "front": "df -h",
+   "back": "Linux: free space on file systems.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-ps-aux",
+   "deck": "commands",
+   "front": "ps aux",
+   "back": "Linux: list all processes.",
+   "objective": "1.9"
+  },
+  {
+   "id": "com-sudo",
+   "deck": "commands",
+   "front": "sudo",
+   "back": "Linux: run a command with elevated rights.",
+   "objective": "1.9"
+  },
+  {
+   "id": "sec-least-privilege",
+   "deck": "security",
+   "front": "Least privilege",
+   "back": "Grant only the access a task requires.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-zero-trust",
+   "deck": "security",
+   "front": "Zero Trust",
+   "back": "Verify every request; location on the network does not imply trust.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-mfa",
+   "deck": "security",
+   "front": "MFA",
+   "back": "Authentication using two or more different factor types.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-totp",
+   "deck": "security",
+   "front": "TOTP",
+   "back": "Time-based one-time password, such as codes in an authenticator app.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-saml",
+   "deck": "security",
+   "front": "SAML",
+   "back": "Standard for passing authentication assertions for single sign-on.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-pam",
+   "deck": "security",
+   "front": "PAM",
+   "back": "Privileged access management.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-dlp",
+   "deck": "security",
+   "front": "DLP",
+   "back": "Data loss prevention.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-mdm",
+   "deck": "security",
+   "front": "MDM",
+   "back": "Mobile device management.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-access-control-vestibule",
+   "deck": "security",
+   "front": "Access control vestibule",
+   "back": "Two interlocking doors that prevent tailgating.",
+   "objective": "2.1"
+  },
+  {
+   "id": "sec-uac",
+   "deck": "security",
+   "front": "UAC",
+   "back": "User Account Control: approval prompt before elevated changes.",
+   "objective": "2.2"
+  },
+  {
+   "id": "sec-bitlocker",
+   "deck": "security",
+   "front": "BitLocker",
+   "back": "Full volume encryption in Windows.",
+   "objective": "2.2"
+  },
+  {
+   "id": "sec-efs",
+   "deck": "security",
+   "front": "EFS",
+   "back": "Per-file encryption on NTFS tied to a user.",
+   "objective": "2.2"
+  },
+  {
+   "id": "sec-wpa3-sae",
+   "deck": "security",
+   "front": "WPA3 SAE",
+   "back": "Password-authenticated key exchange that resists offline guessing.",
+   "objective": "2.3"
+  },
+  {
+   "id": "sec-radius",
+   "deck": "security",
+   "front": "RADIUS",
+   "back": "Central authentication for network access such as Wi-Fi and VPN.",
+   "objective": "2.3"
+  },
+  {
+   "id": "sec-tacacs",
+   "deck": "security",
+   "front": "TACACS+",
+   "back": "TCP-based AAA used for device administration.",
+   "objective": "2.3"
+  },
+  {
+   "id": "sec-kerberos",
+   "deck": "security",
+   "front": "Kerberos",
+   "back": "Ticket-based authentication used by Active Directory.",
+   "objective": "2.3"
+  },
+  {
+   "id": "sec-rootkit",
+   "deck": "security",
+   "front": "Rootkit",
+   "back": "Malware that hides itself while keeping privileged control.",
+   "objective": "2.4"
+  },
+  {
+   "id": "sec-ransomware",
+   "deck": "security",
+   "front": "Ransomware",
+   "back": "Malware that encrypts data and demands payment.",
+   "objective": "2.4"
+  },
+  {
+   "id": "sec-fileless-malware",
+   "deck": "security",
+   "front": "Fileless malware",
+   "back": "Attacks that run in memory using legitimate tools.",
+   "objective": "2.4"
+  },
+  {
+   "id": "sec-edr",
+   "deck": "security",
+   "front": "EDR",
+   "back": "Endpoint detection and response.",
+   "objective": "2.4"
+  },
+  {
+   "id": "sec-xdr",
+   "deck": "security",
+   "front": "XDR",
+   "back": "Detection and response correlated across many layers.",
+   "objective": "2.4"
+  },
+  {
+   "id": "sec-spear-phishing",
+   "deck": "security",
+   "front": "Spear phishing",
+   "back": "Phishing aimed at a specific target.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-whaling",
+   "deck": "security",
+   "front": "Whaling",
+   "back": "Phishing aimed at senior executives.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-smishing",
+   "deck": "security",
+   "front": "Smishing",
+   "back": "Phishing by text message.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-vishing",
+   "deck": "security",
+   "front": "Vishing",
+   "back": "Phishing by voice call.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-evil-twin",
+   "deck": "security",
+   "front": "Evil twin",
+   "back": "Rogue access point imitating a legitimate one.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-on-path-attack",
+   "deck": "security",
+   "front": "On-path attack",
+   "back": "Attacker intercepts traffic between two parties.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-zero-day",
+   "deck": "security",
+   "front": "Zero-day",
+   "back": "Flaw exploited before a fix exists.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-bec",
+   "deck": "security",
+   "front": "BEC",
+   "back": "Business email compromise.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-supply-chain-attack",
+   "deck": "security",
+   "front": "Supply chain attack",
+   "back": "Compromise delivered through a trusted supplier.",
+   "objective": "2.5"
+  },
+  {
+   "id": "sec-quarantine",
+   "deck": "security",
+   "front": "Quarantine",
+   "back": "Isolating an infected system from networks and media.",
+   "objective": "2.6"
+  },
+  {
+   "id": "sec-account-lockout",
+   "deck": "security",
+   "front": "Account lockout",
+   "back": "Blocking sign-in after repeated failed attempts.",
+   "objective": "2.7"
+  },
+  {
+   "id": "sec-data-at-rest",
+   "deck": "security",
+   "front": "Data at rest",
+   "back": "Stored data, protected by disk or file encryption.",
+   "objective": "2.7"
+  },
+  {
+   "id": "sec-remote-wipe",
+   "deck": "security",
+   "front": "Remote wipe",
+   "back": "Erasing a lost device over the network.",
+   "objective": "2.8"
+  },
+  {
+   "id": "sec-degaussing",
+   "deck": "security",
+   "front": "Degaussing",
+   "back": "Magnetically erasing tapes and hard drives; not for SSDs.",
+   "objective": "2.9"
+  },
+  {
+   "id": "sec-certificate-of-destruction",
+   "deck": "security",
+   "front": "Certificate of destruction",
+   "back": "Vendor proof that media was destroyed.",
+   "objective": "2.9"
+  },
+  {
+   "id": "sec-upnp",
+   "deck": "security",
+   "front": "UPnP",
+   "back": "Automatic port opening by devices; disable on SOHO routers.",
+   "objective": "2.10"
+  },
+  {
+   "id": "sec-screened-subnet",
+   "deck": "security",
+   "front": "Screened subnet",
+   "back": "Separate network segment for internet-facing servers.",
+   "objective": "2.10"
+  },
+  {
+   "id": "sec-secure-dns",
+   "deck": "security",
+   "front": "Secure DNS",
+   "back": "Encrypted DNS lookups.",
+   "objective": "2.11"
+  },
+  {
+   "id": "sec-file-hash",
+   "deck": "security",
+   "front": "File hash",
+   "back": "Fingerprint used to verify a download is unchanged.",
+   "objective": "2.11"
+  },
+  {
+   "id": "tro-step-1-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 1 of troubleshooting",
+   "back": "Identify the problem.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-step-2-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 2 of troubleshooting",
+   "back": "Establish a theory of probable cause.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-step-3-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 3 of troubleshooting",
+   "back": "Test the theory to determine the cause.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-step-4-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 4 of troubleshooting",
+   "back": "Establish a plan of action and implement it.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-step-5-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 5 of troubleshooting",
+   "back": "Verify full system functionality and apply preventive measures.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-step-6-of-troubleshooting",
+   "deck": "troubleshooting",
+   "front": "Step 6 of troubleshooting",
+   "back": "Document findings, actions and outcomes.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-bsod",
+   "deck": "troubleshooting",
+   "front": "BSOD",
+   "back": "Blue screen stop error; note the stop code.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-safe-mode",
+   "deck": "troubleshooting",
+   "front": "Safe Mode",
+   "back": "Starts Windows with minimal drivers and services.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-winre",
+   "deck": "troubleshooting",
+   "front": "WinRE",
+   "back": "Windows Recovery Environment for repairing a PC that will not start.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-startup-repair",
+   "deck": "troubleshooting",
+   "front": "Startup Repair",
+   "back": "Automatic fix for common boot problems.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-system-restore",
+   "deck": "troubleshooting",
+   "front": "System Restore",
+   "back": "Returns system files and settings to a restore point; keeps personal files.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-reset-this-pc",
+   "deck": "troubleshooting",
+   "front": "Reset this PC",
+   "back": "Reinstalls Windows, keeping or removing personal files.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-roll-back-driver",
+   "deck": "troubleshooting",
+   "front": "Roll Back Driver",
+   "back": "Device Manager action that restores the previous driver.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-no-os-found",
+   "deck": "troubleshooting",
+   "front": "No OS found",
+   "back": "Check boot order, removable media, drive detection and boot files.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-time-drift",
+   "deck": "troubleshooting",
+   "front": "Time drift",
+   "back": "Clock error that can break Kerberos sign-in.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-slow-profile-load",
+   "deck": "troubleshooting",
+   "front": "Slow profile load",
+   "back": "Often a large roaming profile, slow network or logon scripts.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-usb-controller-resource-warning",
+   "deck": "troubleshooting",
+   "front": "USB controller resource warning",
+   "back": "Too many devices for one controller; redistribute them.",
+   "objective": "3.1"
+  },
+  {
+   "id": "tro-clear-cache",
+   "deck": "troubleshooting",
+   "front": "Clear cache",
+   "back": "Removes temporary app data without removing the app.",
+   "objective": "3.2"
+  },
+  {
+   "id": "tro-force-stop",
+   "deck": "troubleshooting",
+   "front": "Force stop",
+   "back": "Ends a misbehaving mobile app.",
+   "objective": "3.2"
+  },
+  {
+   "id": "tro-sideloading",
+   "deck": "troubleshooting",
+   "front": "Sideloading",
+   "back": "Installing apps from outside the official store.",
+   "objective": "3.3"
+  },
+  {
+   "id": "tro-jailbreak-root",
+   "deck": "troubleshooting",
+   "front": "Jailbreak / root",
+   "back": "Removing built-in mobile restrictions; raises risk.",
+   "objective": "3.3"
+  },
+  {
+   "id": "tro-rogue-antivirus",
+   "deck": "troubleshooting",
+   "front": "Rogue antivirus",
+   "back": "Fake security software that demands payment.",
+   "objective": "3.4"
+  },
+  {
+   "id": "tro-browser-redirection",
+   "deck": "troubleshooting",
+   "front": "Browser redirection",
+   "back": "Check extensions, proxy, hosts file and DNS settings.",
+   "objective": "3.4"
+  }
+ ]
+}

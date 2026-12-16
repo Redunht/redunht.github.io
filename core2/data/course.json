@@ -1,0 +1,73 @@
+{
+  "exam": "220-1202",
+  "name": "CompTIA A+ Core 2",
+  "source": "CompTIA A+ Core 2 (220-1202) V15 exam objectives, document version 4.0. Objective labels below are shortened study labels.",
+  "officialPage": "https://www.comptia.org/en-us/certifications/a/core-2-v15/",
+  "objectivesDocument": "https://lecbyo.files.cmp.optimizely.com/download/cefedfb2b8a511ef809306d06d323538",
+  "domains": [
+    {
+      "id": 1,
+      "name": "Operating Systems",
+      "weight": 28,
+      "objectives": [
+        { "id": "1.1", "title": "Operating system types and file systems" },
+        { "id": "1.2", "title": "OS installation and upgrades" },
+        { "id": "1.3", "title": "Windows editions" },
+        { "id": "1.4", "title": "Windows administrative tools" },
+        { "id": "1.5", "title": "Windows command-line tools" },
+        { "id": "1.6", "title": "Windows Settings and Control Panel" },
+        { "id": "1.7", "title": "Windows networking on a client" },
+        { "id": "1.8", "title": "macOS features and tools" },
+        { "id": "1.9", "title": "Linux features and commands" },
+        { "id": "1.10", "title": "Installing applications" },
+        { "id": "1.11", "title": "Cloud-based productivity tools" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Security",
+      "weight": 28,
+      "objectives": [
+        { "id": "2.1", "title": "Physical and logical security" },
+        { "id": "2.2", "title": "Windows security settings" },
+        { "id": "2.3", "title": "Wireless security and authentication" },
+        { "id": "2.4", "title": "Malware and protection tools" },
+        { "id": "2.5", "title": "Social engineering, threats and vulnerabilities" },
+        { "id": "2.6", "title": "SOHO malware removal procedure" },
+        { "id": "2.7", "title": "Workstation hardening" },
+        { "id": "2.8", "title": "Mobile device security" },
+        { "id": "2.9", "title": "Data destruction and disposal" },
+        { "id": "2.10", "title": "SOHO network security" },
+        { "id": "2.11", "title": "Browser security" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Software Troubleshooting",
+      "weight": 23,
+      "objectives": [
+        { "id": "3.1", "title": "Windows OS problems" },
+        { "id": "3.2", "title": "Mobile OS and application problems" },
+        { "id": "3.3", "title": "Mobile security problems" },
+        { "id": "3.4", "title": "PC security problems" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Operational Procedures",
+      "weight": 21,
+      "objectives": [
+        { "id": "4.1", "title": "Documentation and support systems" },
+        { "id": "4.2", "title": "Change management" },
+        { "id": "4.3", "title": "Backup and recovery" },
+        { "id": "4.4", "title": "Safety procedures" },
+        { "id": "4.5", "title": "Environmental impacts and controls" },
+        { "id": "4.6", "title": "Prohibited content, privacy, licensing and policy" },
+        { "id": "4.7", "title": "Communication and professionalism" },
+        { "id": "4.8", "title": "Scripting basics" },
+        { "id": "4.9", "title": "Remote access technologies" },
+        { "id": "4.10", "title": "Artificial intelligence basics" }
+      ]
+    }
+  ]
+}
