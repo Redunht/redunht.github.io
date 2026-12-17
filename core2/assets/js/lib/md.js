@@ -1,6 +1,6 @@
 // Minimal Markdown renderer for the study notes. Builds DOM nodes, so content is never parsed as HTML.
 // Supports: ### headings, paragraphs, - and 1. lists (one nesting level), tables, fenced code,
-// ```flow diagrams, > callouts, **bold**, `code`, [links](https://...) and links to other Core 2 pages.
+// ```flow and ```zones diagrams, > callouts, **bold**, `code`, [links](https://...) and links to other pages of the course.
 import { h } from './dom.js';
 
 export function inline(text) {
@@ -38,7 +38,13 @@ export function markdown(source) {
       for (i++; i < lines.length && !lines[i].startsWith('```'); i++) body.push(lines[i]);
       i++;
       if (lang === 'flow') out.push(h('ol', { class: 'flow' }, body.filter(Boolean).map(s => h('li', {}, h('span', {}, inline(s))))));
-      else out.push(h('pre', {}, h('code', {}, body.join('\n'))));
+      else if (lang === 'zones') {
+        // "Name: item, item" per line, drawn as stacked boxes.
+        out.push(h('div', { class: 'zones' }, body.filter(Boolean).map(line => {
+          const at = line.indexOf(':');
+          return h('div', { class: 'zone' }, h('strong', {}, line.slice(0, at)), h('div', {}, line.slice(at + 1).split(',').map(t => h('span', {}, inline(t.trim())))));
+        })));
+      } else out.push(h('pre', {}, h('code', {}, body.join('\n'))));
       continue;
     }
 

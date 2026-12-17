@@ -1,3 +1,5 @@
+import { course } from './courses.js';
+
 // Small DOM helpers. Text is always inserted as text nodes, never as HTML.
 
 export function h(tag, attrs, ...children) {
@@ -31,7 +33,7 @@ export function clear(el) {
 
 // Resolved against this file so pages work from any base path (user site, project site, local server).
 export function dataUrl(path) {
-  return new URL(`../../../data/${path}`, import.meta.url).href;
+  return new URL(`../../../../${course.dir}/data/${path}`, import.meta.url).href;
 }
 
 export async function loadJSON(path) {
@@ -45,6 +47,9 @@ export async function loadText(path) {
   if (!res.ok) throw new Error(`Could not load ${path} (HTTP ${res.status})`);
   return res.text();
 }
+
+// Content written as a JavaScript module, such as the PBQ scenarios.
+export const loadModule = path => import(dataUrl(path));
 
 export function shuffle(list, rng = Math.random) {
   const a = [...list];

@@ -1,15 +1,15 @@
-import { h, clear, loadJSON, loadText, shuffle, toast } from '../lib/dom.js';
+import { h, clear, loadJSON, loadModule, loadText, shuffle, toast } from '../lib/dom.js';
 import { renderLayout, pageHead, fail } from '../lib/layout.js';
 import { load, setObjectiveDone, recordCheck, toggleBookmark, addRecent } from '../lib/store.js';
 import { markdown, parseNotes } from '../lib/md.js';
 import { renderQuestion, isCorrect } from '../lib/questions.js';
-import { scenarios } from '../../../data/pbq-scenarios.js';
+import { course as track } from '../lib/courses.js';
 
-const search = h('input', { type: 'search', placeholder: 'Search Core 2 notes…', 'aria-label': 'Search Core 2 notes', autocomplete: 'off' });
+const search = h('input', { type: 'search', placeholder: `Search ${track.name} notes…`, 'aria-label': `Search ${track.name} notes`, autocomplete: 'off' });
 const sidebar = h('div');
 const { main, nav } = renderLayout({ page: 'notes.html', headerTools: h('div', { class: 'search' }, search), sidebar });
 
-let course, checks, notes;          // notes: Map of objective id -> parsed objective
+let course, checks, notes, scenarios;          // notes: Map of objective id -> parsed objective
 let currentDomain = 1;
 
 const domainOf = id => Number(id.split('.')[0]);
@@ -110,8 +110,8 @@ function objective(obj, term) {
     knowledgeCheck(obj.id),
     h('div', { class: 'row' },
       practice ? h('a', { class: 'btn small', href: `pbq.html#objective-${obj.id}` }, `🖥️ ${practice} PBQ${practice === 1 ? '' : 's'} for ${obj.id}`) : null,
-      obj.id === '1.5' ? h('a', { class: 'btn small', href: 'commands.html' }, '⌨️ Practise in the Command Center') : null,
-      obj.id.startsWith('2.') && ['2.1', '2.2', '2.7'].includes(obj.id) ? h('a', { class: 'btn small', href: 'security.html' }, '🔐 Security Simulator') : null));
+      track.windowsLabs && obj.id === '1.5' ? h('a', { class: 'btn small', href: 'commands.html' }, '⌨️ Practise in the Command Center') : null,
+      track.windowsLabs && ['2.1', '2.2', '2.7'].includes(obj.id) ? h('a', { class: 'btn small', href: 'security.html' }, '🔐 Security Simulator') : null));
 }
 
 function sideNav() {
@@ -129,14 +129,14 @@ function showDomain(id, scrollTo) {
   clear(main);
   const setAll = open => main.querySelectorAll('details.section').forEach(d => { d.open = open; });
   main.append(
-    pageHead(`Domain ${domain.id}: ${domain.name}`, `${domain.weight}% of the 220-1202 exam · ${domain.objectives.length} objectives. Open each section, then test yourself.`, 'Course notes'),
+    pageHead(`Domain ${domain.id}: ${domain.name}`, `${domain.weight}% of the ${track.code} exam · ${domain.objectives.length} objectives. Open each section, then test yourself.`, 'Course notes'),
     h('div', { class: 'row' },
       course.domains.map(d => h('a', { class: 'btn small', href: `#domain-${d.id}`, 'aria-current': d.id === id ? 'true' : false }, `D${d.id} · ${d.weight}%`)),
       h('button', { class: 'btn small', onclick: () => setAll(true) }, 'Expand all'),
       h('button', { class: 'btn small', onclick: () => setAll(false) }, 'Collapse all')),
     h('div', { class: 'spacer' }),
     ...domain.objectives.map(o => objective(notes.get(o.id))),
-    h('p', { class: 'dim' }, 'Original study material. Objective labels are shortened; check the ', h('a', { href: course.objectivesDocument, target: '_blank', rel: 'noopener noreferrer' }, 'official CompTIA objectives'), ' for the full wording.'));
+    h('p', { class: 'dim' }, `Original study material. ${track.labelNote}`, h('a', { href: course.objectivesDocument, target: '_blank', rel: 'noopener noreferrer' }, 'official CompTIA objectives'), '.'));
   sideNav();
   if (scrollTo) document.getElementById(scrollTo)?.scrollIntoView();
   else window.scrollTo(0, 0);
@@ -162,8 +162,8 @@ function route() {
     addRecent({ type: 'notes', id: obj, label: `Notes: ${obj} ${notes.get(obj).title}`, href: `notes.html#obj-${obj}` });
     return;
   }
-  const domain = Number(/^domain-([1-4])$/.exec(hash)?.[1]);
-  showDomain(domain || currentDomain);
+  const domain = Number(/^domain-(\d)$/.exec(hash)?.[1]);
+  showDomain(course.domains.some(d => d.id === domain) ? domain : currentDomain);
 }
 
 let timer;
@@ -177,9 +177,8 @@ search.addEventListener('input', () => {
 });
 
 try {
-  const [courseData, checkData, ...files] = await Promise.all([loadJSON('course.json'), loadJSON('checks.json'), ...[1, 2, 3, 4].map(n => loadText(`notes/domain${n}.md`))]);
-  course = courseData;
-  checks = checkData;
+  [course, checks, { scenarios }] = await Promise.all([loadJSON('course.json'), loadJSON('checks.json'), loadModule('pbq-scenarios.js')]);
+  const files = await Promise.all(course.domains.map(d => loadText(`notes/domain${d.id}.md`)));
   notes = new Map(files.flatMap(parseNotes).map(o => [o.id, o]));
   // Following a link to the current hash again should still scroll there.
   nav.addEventListener('click', e => {

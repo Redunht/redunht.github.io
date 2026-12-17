@@ -1,9 +1,10 @@
 import { h, clear, loadJSON, shuffle } from '../lib/dom.js';
+import { course as track } from '../lib/courses.js';
 import { renderLayout, pageHead, fail } from '../lib/layout.js';
 import { load, setCard, toggleBookmark, addRecent } from '../lib/store.js';
 
 const { main } = renderLayout({ page: 'flashcards.html' });
-const DECKS = { terms: 'Terms and definitions', commands: 'Command memorization', security: 'Security terminology', troubleshooting: 'Windows troubleshooting' };
+const DECKS = track.decks;
 const STATUS = { know: 'Know it', practice: 'Need practice', again: 'Review again' };
 const FILTERS = { all: 'All cards', unrated: 'Not yet rated', again: 'Review again', practice: 'Need practice', know: 'Know it', bookmarked: 'Bookmarked' };
 
@@ -113,7 +114,7 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') move(-1);
 });
 
-main.append(pageHead('Flashcards', 'Terms, commands, security and troubleshooting vocabulary. Your ratings are saved in this browser.', 'Core 2 tool'));
+main.append(pageHead('Flashcards', `${track.deckIntro} Your ratings are saved in this browser.`, `${track.name} tool`));
 try {
   cards = (await loadJSON('flashcards.json')).cards;
   const hash = location.hash.slice(1);

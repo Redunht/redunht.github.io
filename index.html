@@ -3,26 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CompTIA A+ study tools</title>
+<title>CompTIA A+ and Security+ study tools</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core2/assets/css/core2.css">
 <style>
-body { margin: 0; padding: 40px 20px; background: #0a0e17; color: #e2e8f0; font: 16px/1.6 system-ui, sans-serif; }
-main { max-width: 640px; margin: auto; }
-a { color: #22d3ee; }
-li { margin: 8px 0; }
+.home { max-width: 1060px; margin: auto; padding: 48px 20px 64px; }
+.home h1 { font-size: 34px; }
+.home .card { display: flex; flex-direction: column; gap: 8px; }
+.home .badge, .home .btn { align-self: flex-start; }
+.home .card ul { flex: 1; margin: 0; padding-left: 18px; }
 </style>
 </head>
 <body>
-<main>
-<h1>CompTIA A+ study tools</h1>
+<main class="home">
+<h1>CompTIA study tools</h1>
+<p class="dim">Three separate courses. Each has its own notes, practice and progress, saved only in this browser.</p>
+<div class="spacer"></div>
+<div class="grid">
+<section class="card">
+<span class="badge">220-1201</span>
+<h2>A+ Core 1</h2>
 <ul>
-<li><a href="messer/">Core 1 (220-1201) notes</a></li>
-<li><a href="core2/">Core 2 (220-1202) study site</a></li>
-<li><a href="practice/">Practice exams</a></li>
-<li><a href="subnetting/">Subnetting</a></li>
-<li><a href="emailsim/">Email simulator</a></li>
+<li><a href="messer/index.html">Course notes</a></li>
+<li><a href="messer/pbq.html">PBQ simulator</a></li>
+<li><a href="practice/index.html">Practice questions</a></li>
+<li><a href="subnetting/index.html">Subnetting</a></li>
 <li><a href="pbq/mobo.html">Motherboard PBQ</a></li>
 <li><a href="pbq/wan.html">WAN PBQ</a></li>
 </ul>
+<a class="btn primary" href="core1/index.html">Open Core 1</a>
+</section>
+<section class="card">
+<span class="badge">220-1202</span>
+<h2>A+ Core 2</h2>
+<ul>
+<li><a href="core2/notes.html">Course notes</a></li>
+<li><a href="core2/pbq.html">PBQ simulator</a></li>
+<li><a href="core2/commands.html">Windows Command Center</a></li>
+<li><a href="core2/security.html">Security simulator</a></li>
+<li><a href="core2/exam.html">Practice exams</a></li>
+<li><a href="core2/flashcards.html">Flashcards</a></li>
+</ul>
+<a class="btn primary" href="core2/index.html">Open Core 2</a>
+</section>
+<section class="card">
+<span class="badge">SY0-801 · V8</span>
+<h2>Security+</h2>
+<ul>
+<li><a href="secplus/notes.html">Course notes</a></li>
+<li><a href="secplus/incident.html">Incident and threat lab</a></li>
+<li><a href="secplus/architecture.html">Architecture lab</a></li>
+<li><a href="secplus/governance.html">Risk and governance lab</a></li>
+<li><a href="secplus/exam.html">Practice exams</a></li>
+<li><a href="secplus/flashcards.html">Flashcards</a></li>
+</ul>
+<a class="btn primary" href="secplus/index.html">Open Security+</a>
+</section>
+</div>
+<div class="spacer"></div>
+<p class="dim">Also here: <a href="emailsim/index.html">email simulator</a>. This is an independent study site, not affiliated with CompTIA.</p>
 </main>
 </body>
 </html>

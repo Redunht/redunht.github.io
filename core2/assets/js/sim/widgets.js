@@ -3,7 +3,7 @@
 import { h, clear, shuffle } from '../lib/dom.js';
 import { PASS_MARK, scoreOrder } from './rules.js';
 
-const result = (percent, checks, penalties = []) => ({ percent, passed: percent >= PASS_MARK && !penalties.some(p => p.critical), checks, penalties });
+export const result = (percent, checks, penalties = []) => ({ percent, passed: percent >= PASS_MARK && !penalties.some(p => p.critical), checks, penalties });
 
 /* ---------- matching ---------- */
 
@@ -203,6 +203,10 @@ export function gradeField(field, value) {
     const long = text.trim().split(/\s+/).length >= (field.minWords || 1);
     return { share: banned ? 0 : (long ? found / field.keywords.length : Math.min(0.5, found / field.keywords.length)), banned };
   }
+  if (field.type === 'number') {
+    const n = Number(String(value ?? '').replace(/[$,%\s]/g, ''));
+    return { share: String(value ?? '').trim() && Math.abs(n - field.answer) <= (field.tolerance || 0) ? 1 : 0, banned: false };
+  }
   return { share: value === field.answer ? 1 : 0, banned: false };
 }
 
@@ -220,6 +224,8 @@ export function formWidget(scenario) {
       control = h('div', { id, 'data-field': f.id }, shuffle(f.options).map(o => h('label', { class: 'check' },
         h('input', { type: 'checkbox', value: o, onchange: e => { values[f.id] = e.target.checked ? [...values[f.id], o] : values[f.id].filter(x => x !== o); } }),
         h('span', {}, o))));
+    } else if (f.type === 'number') {
+      control = h('input', { id, type: 'text', inputmode: 'decimal', autocomplete: 'off', 'data-field': f.id, oninput: e => { values[f.id] = e.target.value; } });
     } else {
       control = h('textarea', { id, 'data-field': f.id, rows: f.type === 'textarea' ? '4' : '2', maxlength: '600', oninput: e => { values[f.id] = e.target.value; } });
     }

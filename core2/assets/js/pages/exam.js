@@ -1,4 +1,5 @@
 import { h, clear, loadJSON } from '../lib/dom.js';
+import { course as track } from '../lib/courses.js';
 import { renderLayout, pageHead, fail } from '../lib/layout.js';
 import { load, update, recordExam, addRecent } from '../lib/store.js';
 import { renderQuestion } from '../lib/questions.js';
@@ -234,7 +235,7 @@ function results(record) {
 /* ---------- start ---------- */
 
 main.append(
-  pageHead('Practice Exams', 'Randomized practice with domain scores and explanations.', 'Core 2 tool'),
+  pageHead('Practice Exams', 'Randomized practice with domain scores and explanations.', `${track.name} tool`),
   h('p', { class: 'sim-note' }, 'Practice material written for this site. These are not actual CompTIA exam questions.'),
   view);
 try {

@@ -1,7 +1,7 @@
-// Core 2 progress, saved in this browser only.
-// Core 1 stores nothing in localStorage; the namespaced key keeps the two apart if it ever does.
+// Progress for the current course, saved in this browser only. Each course has its own key.
+import { course } from './courses.js';
 
-export const KEY = 'aplus.core2.v1';
+export const KEY = course.storageKey;
 
 export function emptyProgress() {
   return {
@@ -14,6 +14,7 @@ export function emptyProgress() {
     bookmarks: { cards: [], objectives: [] },
     challenges: {},   // command challenge id -> true
     security: {},     // security task id -> true
+    answers: {},      // Core 1 practice question id -> answered correctly (written by core1/progress.js)
     recent: []        // { type, id, label, href, at }, newest first
   };
 }

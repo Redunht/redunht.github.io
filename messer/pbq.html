@@ -283,8 +283,9 @@ body {
 <header id="header">
   <div class="logo-text">Professor Messer's <span class="logo-sub">PBQ Simulator</span></div>
   <div class="core-switch" role="group" aria-label="Choose exam">
-    <a href="index.html" aria-current="true">Core 1</a>
+    <a href="../core1/index.html" aria-current="true">Core 1</a>
     <a href="../core2/index.html">Core 2</a>
+    <a href="../secplus/index.html">Security+</a>
   </div>
   <a href="index.html" style="margin-left: auto; color: var(--accent); text-decoration: none; font-size: 14px; display: flex; align-items: center; gap: 6px;"><span>←</span> Back to Notes</a>
 </header>
@@ -757,6 +758,7 @@ body {
   </div>
 </div>
 
+<script src="../core1/progress.js"></script>
 <script>
 // Tab Switching
 function showPBQ(id, element) {
@@ -889,6 +891,7 @@ function checkAnswers(pbqType) {
   }
 
   feedback.style.display = 'block';
+  if (allFilled) window.core1Progress?.pbq(pbqType, allCorrect);
   
   if (!allFilled) {
     feedback.className = 'feedback-msg feedback-error';

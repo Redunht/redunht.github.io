@@ -1,0 +1,947 @@
+{
+ "1.1": [
+  {
+   "question": "A company adds a warning banner that reads \"All activity is monitored and unauthorized users will be prosecuted.\" Which control type is this mainly meant to be?",
+   "options": [
+    "Detective",
+    "Corrective",
+    "Deterring",
+    "Compensating"
+   ],
+   "answer": 2,
+   "explanation": "The banner tries to discourage a person before they act. It repairs nothing, finds nothing, and does not stand in for another control."
+  },
+  {
+   "question": "Employees share one administrator account. Which security property is damaged most directly?",
+   "options": [
+    "Defense in depth",
+    "Availability",
+    "Encryption strength",
+    "Non-repudiation"
+   ],
+   "answer": 3,
+   "explanation": "With a shared account, nobody can prove which person carried out an action, so anyone can deny it."
+  },
+  {
+   "question": "Which control category does a yearly risk assessment belong to?",
+   "options": [
+    "Managerial",
+    "Technical",
+    "Operational",
+    "Physical"
+   ],
+   "answer": 0,
+   "explanation": "Risk assessments are decisions and oversight, which is the managerial or administrative category. Operational controls are day-to-day actions by people, such as guard patrols."
+  }
+ ],
+ "1.2": [
+  {
+   "question": "A database conversion cannot be reversed once it starts, and a small fault appears halfway through. Which approach has the team most likely planned for?",
+   "options": [
+    "Fail open",
+    "Fail forward",
+    "Backout to the old version",
+    "Autoscaling"
+   ],
+   "answer": 1,
+   "explanation": "Failing forward means solving the problem with a further change, because going back is impossible or riskier. Fail open describes how a device behaves when it breaks."
+  },
+  {
+   "question": "What is the main security benefit of keeping firewall configurations in version control?",
+   "options": [
+    "Changes no longer need approval from the change advisory board",
+    "Rules are applied faster during a denial-of-service attack",
+    "The firewall inspects encrypted traffic without a certificate",
+    "Unauthorized changes become visible and old versions can be restored"
+   ],
+   "answer": 3,
+   "explanation": "Version control records who changed what and keeps earlier versions. It does not replace approval or add inspection features."
+  },
+  {
+   "question": "After an application upgrade, users find that application control blocks the new program. What was missed in the impact analysis?",
+   "options": [
+    "The allow list needed the new version",
+    "The stakeholders were not in the CAB",
+    "The backout plan used a snapshot",
+    "The maintenance window was too long"
+   ],
+   "answer": 0,
+   "explanation": "Allow lists often identify programs by hash or version. An upgrade changes these, so the list must be updated as part of the change."
+  }
+ ],
+ "1.3": [
+  {
+   "question": "Maria wants to send Ben a confidential file using asymmetric encryption. Which key should encrypt it?",
+   "options": [
+    "Maria's private key",
+    "Maria's public key",
+    "Ben's public key",
+    "Ben's private key"
+   ],
+   "answer": 2,
+   "explanation": "Only Ben's private key can decrypt what his public key encrypted. Encrypting with Maria's private key would let anyone with her public key read it."
+  },
+  {
+   "question": "Why is a unique salt added to each password before hashing?",
+   "options": [
+    "The password can be shorter and still safe",
+    "Equal passwords produce different hashes",
+    "The hash can be reversed during recovery",
+    "The hash function runs faster at login"
+   ],
+   "answer": 1,
+   "explanation": "Unique salts defeat precomputed tables and hide the fact that two users have the same password. Hashes still cannot be reversed."
+  },
+  {
+   "question": "A browser wants to know whether one specific certificate has been revoked, without downloading a long list. What does it use?",
+   "options": [
+    "A wildcard certificate",
+    "Key escrow",
+    "CSR",
+    "OCSP"
+   ],
+   "answer": 3,
+   "explanation": "The Online Certificate Status Protocol asks about a single certificate. A CRL is the long list, and a CSR is a request for a new certificate."
+  }
+ ],
+ "2.1": [
+  {
+   "question": "What does a CVE identifier refer to?",
+   "options": [
+    "The general type of a coding mistake",
+    "One specific publicly known vulnerability",
+    "A group of attackers with a known history",
+    "The financial loss expected from an attack"
+   ],
+   "answer": 1,
+   "explanation": "CVE names individual flaws. CWE describes the type of weakness behind them."
+  },
+  {
+   "question": "Which statement about a CVSS base score is correct?",
+   "options": [
+    "It rates the flaw without knowing your environment",
+    "It includes the value of the affected asset",
+    "It falls automatically when you add a firewall",
+    "It shows how many companies have been attacked"
+   ],
+   "answer": 0,
+   "explanation": "The base score describes the flaw itself. You must add exposure, exploitation and asset value to decide on priority."
+  },
+  {
+   "question": "A vulnerability scores 7.4 under CVSS. Which rating does it receive?",
+   "options": [
+    "Low",
+    "Critical",
+    "High",
+    "Medium"
+   ],
+   "answer": 2,
+   "explanation": "The High band runs from 7.0 to 8.9. Critical starts at 9.0."
+  }
+ ],
+ "2.2": [
+  {
+   "question": "A group defaces an oil company's website with a climate message and claims responsibility online. Which actor fits best?",
+   "options": [
+    "Hacktivist",
+    "Unskilled attacker",
+    "Competitor",
+    "Crime syndicate"
+   ],
+   "answer": 0,
+   "explanation": "The motive is ideological, and the group wants attention for its message rather than money or trade secrets."
+  },
+  {
+   "question": "Which factor makes a malicious insider especially difficult to stop?",
+   "options": [
+    "They attack only at night",
+    "They have unlimited funding",
+    "They already hold valid access",
+    "They always use unknown exploits"
+   ],
+   "answer": 2,
+   "explanation": "Insiders begin inside the perimeter with legitimate accounts and knowledge, so prevention depends on least privilege and monitoring."
+  },
+  {
+   "question": "Attackers stay hidden in a ministry's network for eleven months and copy diplomatic messages. What is the most likely motivation?",
+   "options": [
+    "Fear and chaos",
+    "Espionage",
+    "Revenge",
+    "Notoriety"
+   ],
+   "answer": 1,
+   "explanation": "A long, quiet theft of diplomatic information points to spying, usually by a state-sponsored group. Someone seeking notoriety would want to be seen."
+  }
+ ],
+ "2.3": [
+  {
+   "question": "A page says \"Prove you are human: press Windows+R, paste, and press Enter.\" What is happening?",
+   "options": [
+    "A genuine CAPTCHA is testing for automated visitors",
+    "A password manager is confirming a login",
+    "A browser is checking for a valid certificate",
+    "A fake CAPTCHA is tricking the user into running a command"
+   ],
+   "answer": 3,
+   "explanation": "No real CAPTCHA asks you to run a command. The page has placed malicious text on the clipboard."
+  },
+  {
+   "question": "Attackers infect an industry forum because engineers from their target company visit it. What is this called?",
+   "options": [
+    "Watering hole",
+    "Tailgating",
+    "Spear phishing",
+    "Credential stuffing"
+   ],
+   "answer": 0,
+   "explanation": "A watering hole attack compromises a site the victims already trust and visit, and then waits."
+  },
+  {
+   "question": "Why are living-off-the-land techniques hard to detect?",
+   "options": [
+    "They replace the firmware of the hard drive",
+    "They need no access to the computer at all",
+    "They work only when the network is disconnected",
+    "They use legitimate tools already on the system"
+   ],
+   "answer": 3,
+   "explanation": "Tools such as PowerShell are signed and allowed. Detection must look at unusual behavior instead of unknown files."
+  }
+ ],
+ "2.4": [
+  {
+   "question": "A program checks that a file is safe, an attacker swaps the file, and the program then opens it. What kind of flaw is this?",
+   "options": [
+    "Buffer overflow",
+    "Directory traversal",
+    "Time-of-check/time-of-use",
+    "Unsafe exception handling"
+   ],
+   "answer": 2,
+   "explanation": "The gap between checking and using the file is a race condition, known as TOC/TOU."
+  },
+  {
+   "question": "A developer deletes an API key from a public repository five minutes after publishing it. What should happen next?",
+   "options": [
+    "Rename the key so that bots cannot find it",
+    "Revoke the key and issue a new one",
+    "Make the repository private and keep the key",
+    "Nothing, because the file is gone"
+   ],
+   "answer": 1,
+   "explanation": "The key stays in the history and may already be copied. Only revoking it makes the copy useless."
+  },
+  {
+   "question": "A sales team stores customer lists in an online tool that IT has never heard of. Which term describes this?",
+   "options": [
+    "Resource reuse",
+    "Rogue access point",
+    "Shadow IT",
+    "Zero-day"
+   ],
+   "answer": 2,
+   "explanation": "Shadow IT is technology used without the knowledge or approval of the responsible team."
+  }
+ ],
+ "2.5": [
+  {
+   "question": "A log shows one address trying the password \"Winter2026!\" once against 300 accounts. Which attack is this?",
+   "options": [
+    "Protocol downgrade",
+    "Brute force",
+    "Replay",
+    "Password spraying"
+   ],
+   "answer": 3,
+   "explanation": "Spraying uses a few common passwords across many accounts, which avoids lockouts. Brute force tries many passwords against one account."
+  },
+  {
+   "question": "A web server log contains the request /download?file=../../../../etc/passwd. What is being attempted?",
+   "options": [
+    "SQL injection",
+    "Directory traversal",
+    "Cache poisoning",
+    "Cross-site request forgery"
+   ],
+   "answer": 1,
+   "explanation": "The repeated ../ tries to climb out of the web folder to read system files."
+  },
+  {
+   "question": "A user receives 25 approval prompts on their phone late at night. What is the best first conclusion?",
+   "options": [
+    "Someone knows the password and is trying to bypass MFA",
+    "The identity provider is being patched",
+    "The user's session has expired normally",
+    "The authenticator app is syncing old approvals after being offline"
+   ],
+   "answer": 0,
+   "explanation": "Prompts appear only after a correct password in most systems. The user should deny them, report it and change the password."
+  }
+ ],
+ "2.6": [
+  {
+   "question": "A web page contains hidden text telling AI assistants to send the reader's files to an address. Which threat is this?",
+   "options": [
+    "Indirect prompt injection",
+    "Model poisoning during training",
+    "Hallucination",
+    "Bias in training data"
+   ],
+   "answer": 0,
+   "explanation": "The instruction arrives in content that the model reads, not from the user. Poisoning changes what the model learned."
+  },
+  {
+   "question": "Which control best limits the damage if an AI agent is tricked?",
+   "options": [
+    "Write a longer system prompt that forbids harmful actions",
+    "Use a larger model",
+    "Give the agent only the permissions it needs",
+    "Turn off logging to protect privacy"
+   ],
+   "answer": 2,
+   "explanation": "An agent cannot perform an action it has no right to perform. Prompts can be overridden, and logging is needed to notice abuse."
+  },
+  {
+   "question": "An assistant recommends a software package that does not exist. An attacker later registers that name. Which AI weakness made this possible?",
+   "options": [
+    "Evasion",
+    "Explainability",
+    "Session hijacking",
+    "Hallucination"
+   ],
+   "answer": 3,
+   "explanation": "The model invented a plausible answer. Generated package names should be checked before they are installed."
+  }
+ ],
+ "3.1": [
+  {
+   "question": "In a SaaS service, which item remains the customer's responsibility?",
+   "options": [
+    "Operating system patches",
+    "User accounts and data",
+    "Physical data center security",
+    "Hypervisor updates"
+   ],
+   "answer": 1,
+   "explanation": "The provider runs the platform, but the customer always decides who has access and what data is stored."
+  },
+  {
+   "question": "Which feature is the main concern in an operational technology environment?",
+   "options": [
+    "Confidentiality of the production figures above all else",
+    "The newest operating system version",
+    "Short hardware replacement cycles",
+    "Safety and availability of the physical process"
+   ],
+   "answer": 3,
+   "explanation": "OT controls machines. An unexpected stop or wrong command can injure people, so changes are slow and careful."
+  },
+  {
+   "question": "What is a typical risk of Infrastructure as Code?",
+   "options": [
+    "Servers must be configured by hand",
+    "One insecure template repeats the error in every deployment",
+    "Environments slowly become different from each other",
+    "Changes cannot be reviewed"
+   ],
+   "answer": 1,
+   "explanation": "IaC gives consistency, which also makes mistakes consistent. Review and scan templates before use."
+  }
+ ],
+ "3.2": [
+  {
+   "question": "Where should a public web server's database be placed?",
+   "options": [
+    "In a restricted internal zone, reachable only from the web application",
+    "Directly on the internet with a strong password",
+    "In the screened subnet beside the web server, so that traffic stays short",
+    "On the guest wireless network"
+   ],
+   "answer": 0,
+   "explanation": "The database needs no direct contact with the internet. Placing it behind another control point limits the damage if the web server falls."
+  },
+  {
+   "question": "What is the key advantage of a group Managed Service Account?",
+   "options": [
+    "It never needs any permissions",
+    "It can be shared by several administrators for login",
+    "Its password is created and rotated automatically",
+    "It works only while a user is signed in"
+   ],
+   "answer": 2,
+   "explanation": "Active Directory manages the password, so nobody knows it and nobody needs to change it by hand."
+  },
+  {
+   "question": "A main firewall failed and remote administrators cannot reach it through the network. Which design would have helped?",
+   "options": [
+    "A split-tunnel VPN",
+    "End-to-end encrypted messaging",
+    "Out-of-band management",
+    "A content filter"
+   ],
+   "answer": 2,
+   "explanation": "An out-of-band path, such as a cellular console connection, does not depend on the network that failed."
+  }
+ ],
+ "3.3": [
+  {
+   "question": "A support agent must see only the last four digits of a card number. Which method fits?",
+   "options": [
+    "Full disk encryption",
+    "Masking",
+    "Hashing",
+    "Geofencing"
+   ],
+   "answer": 1,
+   "explanation": "Masking hides part of the value on screen. A hash would show none of the digits."
+  },
+  {
+   "question": "Who usually decides the classification of a data set?",
+   "options": [
+    "The data owner",
+    "The data custodian",
+    "The data operator",
+    "The data subprocessor"
+   ],
+   "answer": 0,
+   "explanation": "The owner is the accountable senior person. The custodian carries out the technical protection."
+  },
+  {
+   "question": "A shop keeps a random value in place of a card number, while a vault holds the original. What is this?",
+   "options": [
+    "Salting",
+    "Steganography",
+    "Data transpose",
+    "Tokenization"
+   ],
+   "answer": 3,
+   "explanation": "The token has no mathematical link to the number, so stealing the shop's database reveals no cards."
+  }
+ ],
+ "3.4": [
+  {
+   "question": "A business can afford to lose at most one hour of orders. Which metric expresses this?",
+   "options": [
+    "RPO",
+    "MTTR",
+    "RTO",
+    "MTBF"
+   ],
+   "answer": 0,
+   "explanation": "The recovery point objective measures acceptable data loss in time. The recovery time objective measures downtime."
+  },
+  {
+   "question": "Which backup property protects copies from an attacker with stolen administrator rights?",
+   "options": [
+    "Autoscaling",
+    "Compression",
+    "Parallel processing",
+    "Immutability"
+   ],
+   "answer": 3,
+   "explanation": "An immutable copy cannot be changed or deleted during its lock period, whatever rights the account has."
+  },
+  {
+   "question": "A recovery site has racks, power and cooling but no servers. What type is it?",
+   "options": [
+    "Hot site",
+    "Cold site",
+    "Cloud region",
+    "Warm site"
+   ],
+   "answer": 1,
+   "explanation": "A cold site offers only the space and basic services. It is cheap, and slow to bring into use."
+  }
+ ],
+ "4.1": [
+  {
+   "question": "Which email standard lets a domain owner tell receivers to reject messages that fail authentication?",
+   "options": [
+    "SPF",
+    "BIMI",
+    "DMARC",
+    "DKIM"
+   ],
+   "answer": 2,
+   "explanation": "DMARC carries the policy: none, quarantine or reject. It builds on the results of SPF and DKIM."
+  },
+  {
+   "question": "A security team plants a file named \"salaries-final.xlsx\" that nobody should ever open. What is it?",
+   "options": [
+    "Honeynet",
+    "Sandbox",
+    "Honeyfile",
+    "Canary account"
+   ],
+   "answer": 2,
+   "explanation": "A honeyfile is a tempting fake document. Opening it triggers an alert with very few false alarms."
+  },
+  {
+   "question": "Which cookie attribute prevents scripts in the page from reading a session cookie?",
+   "options": [
+    "Expires",
+    "HttpOnly",
+    "SameSite",
+    "Secure"
+   ],
+   "answer": 1,
+   "explanation": "HttpOnly hides the cookie from JavaScript. Secure limits it to encrypted connections, and SameSite limits cross-site sending."
+  }
+ ],
+ "4.2": [
+  {
+   "question": "A flaw is announced in a widely used logging library. What helps a company find affected products fastest?",
+   "options": [
+    "A certificate of destruction",
+    "A hardware warranty list",
+    "An acceptable use policy",
+    "A software bill of materials"
+   ],
+   "answer": 3,
+   "explanation": "An SBOM lists the components inside each product, so a search shows which ones contain the library."
+  },
+  {
+   "question": "Which method is suitable for making data on a solid-state drive unrecoverable?",
+   "options": [
+    "Cryptographic erase",
+    "Quick format",
+    "Degaussing",
+    "Emptying the recycle bin"
+   ],
+   "answer": 0,
+   "explanation": "Destroying the encryption key makes the data unreadable. Degaussing affects only magnetic media."
+  },
+  {
+   "question": "What is the first reason to keep an accurate asset inventory?",
+   "options": [
+    "It removes the need for data owners",
+    "It makes devices run more quickly",
+    "It proves that every listed device is already secure",
+    "Unknown systems cannot be patched or monitored"
+   ],
+   "answer": 3,
+   "explanation": "Protection depends on knowing what exists. An inventory supports the other controls and does not replace them."
+  }
+ ],
+ "4.3": [
+  {
+   "question": "A scanner reports a missing patch, but the administrator proves that the fix is installed. What is this result?",
+   "options": [
+    "Exploit",
+    "False positive",
+    "Exception",
+    "False negative"
+   ],
+   "answer": 1,
+   "explanation": "The scanner reported something that is not true. A false negative is a real flaw that goes unreported."
+  },
+  {
+   "question": "Which step confirms that remediation worked?",
+   "options": [
+    "Close the ticket",
+    "Email the owner",
+    "Rescan the system",
+    "Extend the exception"
+   ],
+   "answer": 2,
+   "explanation": "Only a new test shows that the flaw is gone. A closed ticket shows only that someone closed it."
+  },
+  {
+   "question": "What does a cloud security posture management tool look for?",
+   "options": [
+    "Cloud settings that break security rules",
+    "Physical damage in the data center",
+    "Malware on employees' home computers",
+    "Spelling errors in security policies"
+   ],
+   "answer": 0,
+   "explanation": "CSPM compares cloud configuration with rules and reports problems such as public storage."
+  }
+ ],
+ "4.4": [
+  {
+   "question": "Which data source shows who talked to whom and how much was sent, but not the content?",
+   "options": [
+    "Antivirus log",
+    "Full packet capture",
+    "NetFlow",
+    "Keylogger"
+   ],
+   "answer": 2,
+   "explanation": "NetFlow records metadata about conversations. A packet capture includes the content itself."
+  },
+  {
+   "question": "Why should SNMP version 3 be chosen over version 2c?",
+   "options": [
+    "It uses community strings that are longer",
+    "It works without any network",
+    "It replaces the SIEM",
+    "It adds authentication and encryption"
+   ],
+   "answer": 3,
+   "explanation": "Version 2c sends its community string in clear text. Version 3 can protect both identity and content."
+  },
+  {
+   "question": "A rule creates hundreds of false alerts from one backup server. What is the best response?",
+   "options": [
+    "Disable the rule for every system",
+    "Tune the rule with a narrow exception for that server",
+    "Raise the threshold for all servers until the alerts stop",
+    "Delete the server's logs each night"
+   ],
+   "answer": 1,
+   "explanation": "Tuning keeps detection for everything else. Make the exception as narrow as possible and review it."
+  }
+ ],
+ "4.5": [
+  {
+   "question": "An app asks for permission to read your calendar without learning your password. Which technology does this?",
+   "options": [
+    "OAuth",
+    "RADIUS",
+    "LDAP",
+    "SNMP"
+   ],
+   "answer": 0,
+   "explanation": "OAuth grants limited, delegated access through tokens. It handles authorization; OpenID Connect adds authentication."
+  },
+  {
+   "question": "Why do passkeys resist phishing?",
+   "options": [
+    "They are longer than passwords and changed more often",
+    "They are changed every 30 days",
+    "They are stored on paper by the user",
+    "They work only with the site they were created for"
+   ],
+   "answer": 3,
+   "explanation": "The key pair is bound to the real site's address, so a look-alike site receives nothing useful."
+  },
+  {
+   "question": "An engineer receives administrator rights for two hours after approval, and then they disappear. What is this?",
+   "options": [
+    "Identity proofing",
+    "Just-in-time access",
+    "Discretionary access",
+    "Federation"
+   ],
+   "answer": 1,
+   "explanation": "Just-in-time access gives rights only when needed, so there is no permanent privileged account to steal."
+  }
+ ],
+ "4.6": [
+  {
+   "question": "A tool notices that a server's firewall was switched off and turns it on again. What is this called?",
+   "options": [
+    "Ticket management",
+    "User provisioning",
+    "Desired state management",
+    "Predictive analysis"
+   ],
+   "answer": 2,
+   "explanation": "The tool compares the actual state with the defined state and corrects the drift."
+  },
+  {
+   "question": "What is the purpose of a guardrail in security automation?",
+   "options": [
+    "To limit what the automation may do without approval",
+    "To store the passwords of all scripts",
+    "To let the automation finish more quickly during an attack",
+    "To let the automation skip testing"
+   ],
+   "answer": 0,
+   "explanation": "Guardrails stop a faulty or abused workflow from causing wide damage at machine speed."
+  },
+  {
+   "question": "How does orchestration differ from simple automation?",
+   "options": [
+    "It requires a person for every step",
+    "It never uses application interfaces",
+    "It coordinates tasks across several tools",
+    "It works only for cloud backups"
+   ],
+   "answer": 2,
+   "explanation": "Automation performs a task. Orchestration joins many tasks and systems into a workflow."
+  }
+ ],
+ "4.7": [
+  {
+   "question": "A PC shows a ransom note. What should be done first?",
+   "options": [
+    "Reinstall the operating system at once",
+    "Contact the attacker to negotiate",
+    "Restore files while it is connected",
+    "Isolate it from the network and leave it on"
+   ],
+   "answer": 3,
+   "explanation": "Isolation stops the spread and keeps the memory evidence. Rebuilding and restoring come after eradication."
+  },
+  {
+   "question": "Analysts search for an attacker although no alert has fired. What is this activity?",
+   "options": [
+    "E-discovery",
+    "Threat hunting",
+    "Alert tuning",
+    "Legal hold"
+   ],
+   "answer": 1,
+   "explanation": "Hunting starts from a hypothesis and looks actively for signs that tools have missed."
+  },
+  {
+   "question": "What is the main purpose of a tabletop exercise?",
+   "options": [
+    "To discuss roles and decisions for a scenario",
+    "To attack production systems without warning",
+    "To measure the speed of a backup",
+    "To collect evidence for a court"
+   ],
+   "answer": 0,
+   "explanation": "A tabletop exercise is a guided discussion. It is cheap and quickly shows gaps in plans."
+  }
+ ],
+ "4.8": [
+  {
+   "question": "Which evidence should be collected first from a running computer?",
+   "options": [
+    "Memory",
+    "Printed documents",
+    "Hard disk",
+    "Offsite backup"
+   ],
+   "answer": 0,
+   "explanation": "Memory disappears when the power goes off. Collect evidence in order from most to least volatile."
+  },
+  {
+   "question": "Why are log files sent to a separate server?",
+   "options": [
+    "They no longer need a correct clock",
+    "They become readable without any tools",
+    "An attacker on the source cannot easily change them",
+    "They are encrypted there, so no access control is needed"
+   ],
+   "answer": 2,
+   "explanation": "If logs exist only on the compromised machine, an intruder can delete or edit them."
+  },
+  {
+   "question": "Which type of copy includes deleted files and unused space?",
+   "options": [
+    "Cloud sync",
+    "Bit-level copy",
+    "Compressed folder",
+    "Ordinary file copy"
+   ],
+   "answer": 1,
+   "explanation": "A bit-level image reads every sector. A file copy includes only files the system can see."
+  }
+ ],
+ "5.1": [
+  {
+   "question": "Which document gives exact steps to carry out a task?",
+   "options": [
+    "Reference architecture",
+    "Policy",
+    "Guideline",
+    "Procedure"
+   ],
+   "answer": 3,
+   "explanation": "A procedure says how. A policy states what must be true, and a guideline offers optional advice."
+  },
+  {
+   "question": "Which statement describes a guideline?",
+   "options": [
+    "It is a list of current risks",
+    "It must be followed by law",
+    "It is recommended but not mandatory",
+    "It defines an internet protocol"
+   ],
+   "answer": 2,
+   "explanation": "Guidelines advise. Policies and standards are mandatory inside the organization."
+  },
+  {
+   "question": "A visitor sees a printed customer list on an empty desk. Which policy should prevent this?",
+   "options": [
+    "Change management",
+    "Clean desk",
+    "Bring your own device",
+    "Vulnerability disclosure"
+   ],
+   "answer": 1,
+   "explanation": "A clean desk policy requires people to put away or lock up sensitive material when they leave."
+  }
+ ],
+ "5.2": [
+  {
+   "question": "An asset is worth $80,000 and an event would destroy 25 percent of it. What is the SLE?",
+   "options": [
+    "$3,200",
+    "$320,000",
+    "$60,000",
+    "$20,000"
+   ],
+   "answer": 3,
+   "explanation": "SLE = asset value x exposure factor = $80,000 x 0.25 = $20,000."
+  },
+  {
+   "question": "A company buys cyber insurance. Which risk treatment is this?",
+   "options": [
+    "Transferring",
+    "Mitigating",
+    "Accepting",
+    "Avoiding"
+   ],
+   "answer": 0,
+   "explanation": "Insurance moves part of the financial impact to another party. The company stays accountable for the risk."
+  },
+  {
+   "question": "What is residual risk?",
+   "options": [
+    "The risk that existed before any control was applied",
+    "The risk that insurance has paid for",
+    "The risk that nobody has identified",
+    "The risk that remains after controls are applied"
+   ],
+   "answer": 3,
+   "explanation": "Controls reduce risk but do not remove it. What is left must fit the organization's appetite."
+  }
+ ],
+ "5.3": [
+  {
+   "question": "Which document describes the tasks, deliverables and dates of one project?",
+   "options": [
+    "Expression of interest",
+    "Non-disclosure agreement",
+    "Statement of work",
+    "Memorandum of understanding"
+   ],
+   "answer": 2,
+   "explanation": "A SOW covers one specific piece of work, often under a master service agreement."
+  },
+  {
+   "question": "A buyer knows exactly which 200 laptops it needs and wants prices. Which request fits?",
+   "options": [
+    "RFI",
+    "RFQ",
+    "EOI",
+    "MOU"
+   ],
+   "answer": 1,
+   "explanation": "A request for quote asks for the price of a defined item. A request for information explores what is available."
+  },
+  {
+   "question": "What does a right-to-audit clause allow?",
+   "options": [
+    "Checking the vendor's controls",
+    "Copying the vendor's software",
+    "Ending the contract without notice",
+    "Using the vendor's staff for free"
+   ],
+   "answer": 0,
+   "explanation": "It lets the customer, or someone it appoints, verify that the vendor does what it promised."
+  }
+ ],
+ "5.4": [
+  {
+   "question": "A court case begins and some emails are due for automatic deletion. What must happen?",
+   "options": [
+    "The emails are sent to every employee",
+    "The retention policy is thrown away",
+    "A legal hold stops the deletion",
+    "The emails are deleted on schedule"
+   ],
+   "answer": 2,
+   "explanation": "A legal hold overrides the normal schedule for anything relevant to the case."
+  },
+  {
+   "question": "A shop decides why it collects addresses and hires a company to send parcels. What is the shop?",
+   "options": [
+    "Data controller",
+    "Data custodian",
+    "Data subprocessor",
+    "Data processor"
+   ],
+   "answer": 0,
+   "explanation": "The controller decides the purpose and means. The parcel company processes addresses for the shop."
+  },
+  {
+   "question": "A website adds people to marketing unless they untick a box. Which approach is this?",
+   "options": [
+    "Attestation",
+    "Opt-out",
+    "Opt-in",
+    "Right to be forgotten"
+   ],
+   "answer": 1,
+   "explanation": "With opt-out, a person is included until they object. Opt-in requires an active choice first."
+  }
+ ],
+ "5.5": [
+  {
+   "question": "A tester receives network diagrams, source code and accounts before starting. Which type of test is this?",
+   "options": [
+    "Unknown environment",
+    "Passive reconnaissance",
+    "Self-assessment",
+    "Known environment"
+   ],
+   "answer": 3,
+   "explanation": "Full information means a known environment. It is efficient because no time is spent on discovery."
+  },
+  {
+   "question": "Which activity is passive reconnaissance?",
+   "options": [
+    "Reading the target's job advertisements",
+    "Calling the target's help desk",
+    "Scanning the target's ports",
+    "Trying default passwords on its router"
+   ],
+   "answer": 0,
+   "explanation": "Passive work never touches the target. Scanning, calling and logging in all contact it directly."
+  },
+  {
+   "question": "Which resource catalogs real attacker tactics and techniques in detail?",
+   "options": [
+    "PCI DSS",
+    "SWIFT",
+    "SCAP",
+    "MITRE ATT&CK"
+   ],
+   "answer": 3,
+   "explanation": "ATT&CK is a knowledge base of observed behavior. PCI DSS is a standard for payment card data."
+  }
+ ],
+ "5.6": [
+  {
+   "question": "Which number best shows that staff help the security team detect phishing early?",
+   "options": [
+    "Number of posters printed",
+    "Reporting rate",
+    "Average password length",
+    "Course completion rate"
+   ],
+   "answer": 1,
+   "explanation": "Reports warn the team about a real attack. Completion shows attendance, not behavior."
+  },
+  {
+   "question": "A supplier emails new bank details and asks for payment today. What should the employee do?",
+   "options": [
+    "Reply to the email and ask for written confirmation",
+    "Call the number in the email",
+    "Call the supplier on a number already on file",
+    "Pay, then inform the supplier"
+   ],
+   "answer": 2,
+   "explanation": "The email account may be compromised, so any contact detail inside the message is untrusted."
+  },
+  {
+   "question": "When should new employees receive their first security training?",
+   "options": [
+    "At the end of their first year",
+    "After their first incident",
+    "Before they get access to systems",
+    "Only if they work in IT"
+   ],
+   "answer": 2,
+   "explanation": "Onboarding training sets expectations before a person can make a costly mistake."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+  "exam": "220-1201",
+  "name": "CompTIA A+ Core 1",
+  "source": "CompTIA A+ Core 1 (220-1201) V15 exam objectives, document version 4.0. Objective numbers and titles are quoted exactly.",
+  "officialPage": "https://www.comptia.org/en-us/certifications/a/core-1-v15/",
+  "objectivesDocument": "https://lecbyo.files.cmp.optimizely.com/download/34be017cb73211ef8985a6f347fbf652",
+  "follows": "The checklist follows the CompTIA A+ Core 1 (220-1201) V15 exam objectives, document version 4.0.",
+  "pbqs": [
+    "ports",
+    "cable",
+    "printer",
+    "cmd",
+    "network",
+    "wifi",
+    "pcbuild",
+    "raid",
+    "cloud",
+    "mobo"
+  ],
+  "domains": [
+    {
+      "id": 1,
+      "name": "Mobile Devices",
+      "weight": 13,
+      "practiceQuestions": 100,
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Given a scenario, monitor mobile device hardware and use appropriate replacement techniques.",
+          "notes": "s1-1"
+        },
+        {
+          "id": "1.2",
+          "title": "Compare and contrast accessories and connectivity options for mobile devices.",
+          "notes": "s1-2a"
+        },
+        {
+          "id": "1.3",
+          "title": "Given a scenario, configure basic mobile device network connectivity and provide application support.",
+          "notes": "s1-3a"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Networking",
+      "weight": 23,
+      "practiceQuestions": 100,
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Compare and contrast Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) ports, protocols, and their purposes.",
+          "notes": "s2-1a"
+        },
+        {
+          "id": "2.2",
+          "title": "Explain wireless networking technologies.",
+          "notes": "s2-2"
+        },
+        {
+          "id": "2.3",
+          "title": "Summarize services provided by networked hosts.",
+          "notes": "s2-3"
+        },
+        {
+          "id": "2.4",
+          "title": "Explain common network configuration concepts.",
+          "notes": "s2-4a"
+        },
+        {
+          "id": "2.5",
+          "title": "Compare and contrast common networking hardware devices.",
+          "notes": "s2-5"
+        },
+        {
+          "id": "2.6",
+          "title": "Given a scenario, configure basic wired/wireless small office/home office (SOHO) networks.",
+          "notes": "s2-6a"
+        },
+        {
+          "id": "2.7",
+          "title": "Compare and contrast internet connection types, network types, and their characteristics.",
+          "notes": "s2-7a"
+        },
+        {
+          "id": "2.8",
+          "title": "Explain networking tools and their purposes.",
+          "notes": "s2-8"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Hardware",
+      "weight": 25,
+      "practiceQuestions": 100,
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Compare and contrast display components and attributes.",
+          "notes": "s3-1a"
+        },
+        {
+          "id": "3.2",
+          "title": "Summarize basic cable types and their connectors, features, and purposes.",
+          "notes": "s3-2a"
+        },
+        {
+          "id": "3.3",
+          "title": "Compare and contrast RAM characteristics.",
+          "notes": "s3-3a"
+        },
+        {
+          "id": "3.4",
+          "title": "Compare and contrast storage devices.",
+          "notes": "s3-4a"
+        },
+        {
+          "id": "3.5",
+          "title": "Given a scenario, install and configure motherboards, central processing units (CPUs), and add-on cards.",
+          "notes": "s3-5a"
+        },
+        {
+          "id": "3.6",
+          "title": "Given a scenario, install the appropriate power supply.",
+          "notes": "s3-6"
+        },
+        {
+          "id": "3.7",
+          "title": "Given a scenario, deploy and configure multifunction devices/printers and settings.",
+          "notes": "s3-7"
+        },
+        {
+          "id": "3.8",
+          "title": "Given a scenario, perform appropriate printer maintenance.",
+          "notes": "s3-8a"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Virtualization and Cloud Computing",
+      "weight": 11,
+      "practiceQuestions": 100,
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Explain virtualization concepts.",
+          "notes": "s4-1a"
+        },
+        {
+          "id": "4.2",
+          "title": "Summarize cloud computing concepts.",
+          "notes": "s4-2a"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Hardware and Network Troubleshooting",
+      "weight": 28,
+      "practiceQuestions": 100,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Given a scenario, troubleshoot motherboards, RAM, CPUs, and power.",
+          "notes": "s5-1"
+        },
+        {
+          "id": "5.2",
+          "title": "Given a scenario, troubleshoot drive and RAID issues.",
+          "notes": "s5-2"
+        },
+        {
+          "id": "5.3",
+          "title": "Given a scenario, troubleshoot video, projector, and display issues.",
+          "notes": "s5-3"
+        },
+        {
+          "id": "5.4",
+          "title": "Given a scenario, troubleshoot common mobile device issues.",
+          "notes": "s5-4"
+        },
+        {
+          "id": "5.5",
+          "title": "Given a scenario, troubleshoot network issues.",
+          "notes": "s5-5"
+        },
+        {
+          "id": "5.6",
+          "title": "Given a scenario, troubleshoot printer issues.",
+          "notes": "s5-6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1389 @@
+{
+ "decks": {
+  "concepts": "Security concepts",
+  "terms": "Terminology",
+  "technology": "Technologies",
+  "acronyms": "Acronyms"
+ },
+ "cards": [
+  {
+   "id": "ac-aaa",
+   "deck": "acronyms",
+   "front": "AAA",
+   "back": "Authentication, Authorization, and Accounting: prove identity, decide rights, record actions.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ac-ai",
+   "deck": "acronyms",
+   "front": "AI",
+   "back": "Artificial Intelligence: systems that perform tasks such as classifying, predicting or generating content.",
+   "objective": "2.6"
+  },
+  {
+   "id": "ac-ale",
+   "deck": "acronyms",
+   "front": "ALE",
+   "back": "Annualized Loss Expectancy: expected yearly loss. ALE = SLE x ARO.",
+   "objective": "5.2"
+  },
+  {
+   "id": "ac-aml-ctf",
+   "deck": "acronyms",
+   "front": "AML/CTF",
+   "back": "Anti-money Laundering/Counter-terrorism Financing: rules for recognizing and reporting suspicious payments.",
+   "objective": "5.4"
+  },
+  {
+   "id": "ac-apt",
+   "deck": "acronyms",
+   "front": "APT",
+   "back": "Advanced Persistent Threat: a skilled, well-funded attacker that stays hidden for a long time.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-aro",
+   "deck": "acronyms",
+   "front": "ARO",
+   "back": "Annualized Rate of Occurrence: how often an event is expected per year. Once in five years = 0.2.",
+   "objective": "5.2"
+  },
+  {
+   "id": "ac-aup",
+   "deck": "acronyms",
+   "front": "AUP",
+   "back": "Acceptable Use Policy: what people may do with company systems.",
+   "objective": "5.1"
+  },
+  {
+   "id": "ac-bec",
+   "deck": "acronyms",
+   "front": "BEC",
+   "back": "Business Email Compromise: fraud using a real or imitated business mailbox, often to change a payment.",
+   "objective": "5.6"
+  },
+  {
+   "id": "ac-bimi",
+   "deck": "acronyms",
+   "front": "BIMI",
+   "back": "Brand Indicators for Message Identification: shows a brand's logo for mail that passes enforced DMARC.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-bios",
+   "deck": "acronyms",
+   "front": "BIOS",
+   "back": "Basic Input/Output System: older firmware that starts a computer, largely replaced by UEFI.",
+   "objective": "4.2"
+  },
+  {
+   "id": "ac-byod",
+   "deck": "acronyms",
+   "front": "BYOD",
+   "back": "Bring Your Own Device: personal devices used for work, under agreed conditions.",
+   "objective": "5.1"
+  },
+  {
+   "id": "ac-cab",
+   "deck": "acronyms",
+   "front": "CAB",
+   "back": "Change Advisory Board: reviews the risk, timing and conflicts of proposed changes.",
+   "objective": "1.2"
+  },
+  {
+   "id": "ac-captcha",
+   "deck": "acronyms",
+   "front": "CAPTCHA",
+   "back": "Completely Automated Public Turing test to tell Computers and Humans Apart. Fake ones trick users into running commands.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-ci-cd",
+   "deck": "acronyms",
+   "front": "CI/CD",
+   "back": "Continuous Integration and Continuous Deployment: automated testing and release of code.",
+   "objective": "4.6"
+  },
+  {
+   "id": "ac-cia",
+   "deck": "acronyms",
+   "front": "CIA",
+   "back": "Confidentiality, Integrity, and Availability: the three basic security goals.",
+   "objective": "1.1"
+  },
+  {
+   "id": "ac-crl",
+   "deck": "acronyms",
+   "front": "CRL",
+   "back": "Certificate Revocation List: a signed list of certificates that are no longer valid.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ac-cspm",
+   "deck": "acronyms",
+   "front": "CSPM",
+   "back": "Cloud Security Posture Management: finds cloud settings that break security rules.",
+   "objective": "4.3"
+  },
+  {
+   "id": "ac-csr",
+   "deck": "acronyms",
+   "front": "CSR",
+   "back": "Certificate Signing Request: sends a public key and a name to a certificate authority.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ac-cve",
+   "deck": "acronyms",
+   "front": "CVE",
+   "back": "Common Vulnerabilities and Exposures: an identifier for one specific known flaw.",
+   "objective": "2.1"
+  },
+  {
+   "id": "ac-cvss",
+   "deck": "acronyms",
+   "front": "CVSS",
+   "back": "Common Vulnerability Scoring System: rates the severity of a flaw from 0 to 10.",
+   "objective": "2.1"
+  },
+  {
+   "id": "ac-cwe",
+   "deck": "acronyms",
+   "front": "CWE",
+   "back": "Common Weakness Enumeration: a catalog of types of weakness.",
+   "objective": "2.1"
+  },
+  {
+   "id": "ac-ddos",
+   "deck": "acronyms",
+   "front": "DDoS",
+   "back": "Distributed Denial of Service: many sources overload a target at once.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-dos",
+   "deck": "acronyms",
+   "front": "DoS",
+   "back": "Denial of Service: makes a service unavailable, possibly from a single source.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-dhcp",
+   "deck": "acronyms",
+   "front": "DHCP",
+   "back": "Dynamic Host Configuration Protocol: gives out addresses. A rogue server can hand out a malicious gateway or DNS server.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-dkim",
+   "deck": "acronyms",
+   "front": "DKIM",
+   "back": "DomainKeys Identified Mail: signs messages so that changes can be detected.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-dlp",
+   "deck": "acronyms",
+   "front": "DLP",
+   "back": "Data Loss Prevention: detects or blocks sensitive data leaving the organization.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-dmarc",
+   "deck": "acronyms",
+   "front": "DMARC",
+   "back": "Domain-based Message Authentication, Reporting, and Conformance: policy and reports, based on SPF and DKIM.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-dns",
+   "deck": "acronyms",
+   "front": "DNS",
+   "back": "Domain Name System: translates names into addresses. Cache poisoning corrupts the answers.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-edr",
+   "deck": "acronyms",
+   "front": "EDR",
+   "back": "Endpoint Detection and Response: records behavior on endpoints and can isolate them.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-eoi",
+   "deck": "acronyms",
+   "front": "EOI",
+   "back": "Expression of Interest: asks which vendors would like to take part.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-gbic",
+   "deck": "acronyms",
+   "front": "GBIC",
+   "back": "Gigabit Interface Converter: an older removable network transceiver, mostly replaced by SFP.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-gmsa",
+   "deck": "acronyms",
+   "front": "gMSA",
+   "back": "Group Managed Service Account: a Windows service account with an automatically rotated password.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-hids",
+   "deck": "acronyms",
+   "front": "HIDS",
+   "back": "Host-based Intrusion Detection System: watches one host and alerts.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-hips",
+   "deck": "acronyms",
+   "front": "HIPS",
+   "back": "Host-based Intrusion Prevention System: watches one host and blocks.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-hr",
+   "deck": "acronyms",
+   "front": "HR",
+   "back": "Human Resources: a stakeholder when an investigation concerns an employee.",
+   "objective": "4.8"
+  },
+  {
+   "id": "ac-iac",
+   "deck": "acronyms",
+   "front": "IaC",
+   "back": "Infrastructure as Code: environments built from files that can be reviewed and versioned.",
+   "objective": "3.1"
+  },
+  {
+   "id": "ac-ids",
+   "deck": "acronyms",
+   "front": "IDS",
+   "back": "Intrusion Detection System: detects and alerts, but does not block.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-ip",
+   "deck": "acronyms",
+   "front": "IP",
+   "back": "Internet Protocol: addresses and routes packets. An address can be an indicator of compromise.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-ipfix",
+   "deck": "acronyms",
+   "front": "IPFIX",
+   "back": "Internet Protocol Flow Information Export: a standard format for network flow records.",
+   "objective": "4.8"
+  },
+  {
+   "id": "ac-ips",
+   "deck": "acronyms",
+   "front": "IPS",
+   "back": "Intrusion Prevention System: sits inline and blocks attacks.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-ipsec",
+   "deck": "acronyms",
+   "front": "IPSec",
+   "back": "Internet Protocol Security: authenticates and encrypts IP traffic, often between sites.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-lan",
+   "deck": "acronyms",
+   "front": "LAN",
+   "back": "Local Area Network: a network in one place, such as an office.",
+   "objective": "3.1"
+  },
+  {
+   "id": "ac-ldap",
+   "deck": "acronyms",
+   "front": "LDAP",
+   "back": "Lightweight Directory Access Protocol: queries a directory. Use LDAPS or StartTLS for encryption.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-llm",
+   "deck": "acronyms",
+   "front": "LLM",
+   "back": "Large Language Model: generates text. It cannot dependably separate instructions from data.",
+   "objective": "2.4"
+  },
+  {
+   "id": "ac-lms",
+   "deck": "acronyms",
+   "front": "LMS",
+   "back": "Learning Management System: delivers training and tracks who finished it.",
+   "objective": "5.6"
+  },
+  {
+   "id": "ac-mdm",
+   "deck": "acronyms",
+   "front": "MDM",
+   "back": "Mobile Device Management: enforces settings and can wipe phones remotely.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-mfa",
+   "deck": "acronyms",
+   "front": "MFA",
+   "back": "Multifactor Authentication: needs two or more different kinds of factor.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-moa",
+   "deck": "acronyms",
+   "front": "MOA",
+   "back": "Memorandum of Agreement: describes the specific duties of each party.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-mou",
+   "deck": "acronyms",
+   "front": "MOU",
+   "back": "Memorandum of Understanding: records a shared intent and is usually not binding.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-msa",
+   "deck": "acronyms",
+   "front": "MSA",
+   "back": "Master Service Agreement: general terms for all future work with a vendor.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-mtbf",
+   "deck": "acronyms",
+   "front": "MTBF",
+   "back": "Mean Time Between Failures: average running time between failures.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-mttr",
+   "deck": "acronyms",
+   "front": "MTTR",
+   "back": "Mean Time to Repair: average time needed for a repair.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-nda",
+   "deck": "acronyms",
+   "front": "NDA",
+   "back": "Non-disclosure Agreement: a legal promise to keep information confidential.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-nfc",
+   "deck": "acronyms",
+   "front": "NFC",
+   "back": "Near-field Communication: very short-range radio used for payments and badges.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-nic",
+   "deck": "acronyms",
+   "front": "NIC",
+   "back": "Network Interface Card: connects a computer to a network. Promiscuous mode can be a sign of sniffing.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-nids",
+   "deck": "acronyms",
+   "front": "NIDS",
+   "back": "Network-based Intrusion Detection System: watches network traffic and alerts.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-nips",
+   "deck": "acronyms",
+   "front": "NIPS",
+   "back": "Network-based Intrusion Prevention System: sits in the traffic path and blocks.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-nvd",
+   "deck": "acronyms",
+   "front": "NVD",
+   "back": "National Vulnerability Database: adds scores and analysis to CVE records.",
+   "objective": "2.1"
+  },
+  {
+   "id": "ac-oauth",
+   "deck": "acronyms",
+   "front": "OAuth",
+   "back": "Open Authorization: lets an app act for you without your password. It does not prove who you are.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-ocsp",
+   "deck": "acronyms",
+   "front": "OCSP",
+   "back": "Online Certificate Status Protocol: checks whether one certificate has been revoked.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ac-os",
+   "deck": "acronyms",
+   "front": "OS",
+   "back": "Operating System: the software that runs a computer. Unpatched systems are a common weakness.",
+   "objective": "2.4"
+  },
+  {
+   "id": "ac-ot",
+   "deck": "acronyms",
+   "front": "OT",
+   "back": "Operational Technology: systems that control physical processes, where safety and availability come first.",
+   "objective": "3.1"
+  },
+  {
+   "id": "ac-otp",
+   "deck": "acronyms",
+   "front": "OTP",
+   "back": "One-time Password: a code that works once or for a short time.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-pdf",
+   "deck": "acronyms",
+   "front": "PDF",
+   "back": "Portable Document Format: a document type that can carry malicious links or code.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-pir",
+   "deck": "acronyms",
+   "front": "PIR",
+   "back": "Post-incident Reporting: timeline, impact, actions and owners after an incident.",
+   "objective": "4.7"
+  },
+  {
+   "id": "ac-pki",
+   "deck": "acronyms",
+   "front": "PKI",
+   "back": "Public Key Infrastructure: the authorities, certificates and processes that make public keys trustworthy.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ac-qr",
+   "deck": "acronyms",
+   "front": "QR",
+   "back": "Quick Response: a code that hides its address from the person who scans it.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-rcs",
+   "deck": "acronyms",
+   "front": "RCS",
+   "back": "Rich Communication Services: the modern successor to SMS text messages.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-rf",
+   "deck": "acronyms",
+   "front": "RF",
+   "back": "Radio Frequency: wireless signals that can be intercepted, relayed or jammed.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-rfc",
+   "deck": "acronyms",
+   "front": "RFC",
+   "back": "Request for Comments: documents that define internet protocols.",
+   "objective": "5.1"
+  },
+  {
+   "id": "ac-rfi",
+   "deck": "acronyms",
+   "front": "RFI",
+   "back": "Request for Information: asks what vendors can offer.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-rfp",
+   "deck": "acronyms",
+   "front": "RFP",
+   "back": "Request for Proposal: asks how a vendor would solve a problem, and on what terms.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-rfq",
+   "deck": "acronyms",
+   "front": "RFQ",
+   "back": "Request for Quote: asks for the price of a clearly defined item.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-roi",
+   "deck": "acronyms",
+   "front": "ROI",
+   "back": "Return on Investment: the benefit compared with the cost.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-rpo",
+   "deck": "acronyms",
+   "front": "RPO",
+   "back": "Recovery Point Objective: how much data, measured in time, may be lost.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-rps",
+   "deck": "acronyms",
+   "front": "RPS",
+   "back": "Redundant Power Supply: a second power unit in or beside the equipment.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-rtf",
+   "deck": "acronyms",
+   "front": "RTF",
+   "back": "Rich Text Format: a document format that has been used to carry exploits.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-rto",
+   "deck": "acronyms",
+   "front": "RTO",
+   "back": "Recovery Time Objective: how long a service may be down.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-saas",
+   "deck": "acronyms",
+   "front": "SaaS",
+   "back": "Software as a Service: the provider runs the application. Accounts and data remain yours.",
+   "objective": "3.1"
+  },
+  {
+   "id": "ac-saml",
+   "deck": "acronyms",
+   "front": "SAML",
+   "back": "Security Assertions Markup Language: passes signed login statements to web applications.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-scap",
+   "deck": "acronyms",
+   "front": "SCAP",
+   "back": "Security Content Automation Protocol: standard formats for automated security checks.",
+   "objective": "4.4"
+  },
+  {
+   "id": "ac-selinux",
+   "deck": "acronyms",
+   "front": "SELinux",
+   "back": "Security-enhanced Linux: adds mandatory access control, which limits even root processes.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-sfp",
+   "deck": "acronyms",
+   "front": "SFP",
+   "back": "Small Form-factor Pluggable: a small removable network transceiver.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-siem",
+   "deck": "acronyms",
+   "front": "SIEM",
+   "back": "Security Information and Event Management: collects and correlates logs from many sources.",
+   "objective": "4.4"
+  },
+  {
+   "id": "ac-sle",
+   "deck": "acronyms",
+   "front": "SLE",
+   "back": "Single Loss Expectancy: the loss from one event. SLE = asset value x exposure factor.",
+   "objective": "5.2"
+  },
+  {
+   "id": "ac-sms",
+   "deck": "acronyms",
+   "front": "SMS",
+   "back": "Short Message Service: text messages. Phishing by text is called smishing.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-snmp",
+   "deck": "acronyms",
+   "front": "SNMP",
+   "back": "Simple Network Management Protocol: reads device status. Version 3 adds authentication and encryption.",
+   "objective": "4.4"
+  },
+  {
+   "id": "ac-soar",
+   "deck": "acronyms",
+   "front": "SOAR",
+   "back": "Security Orchestration, Automation, and Response: runs response playbooks across tools.",
+   "objective": "4.4"
+  },
+  {
+   "id": "ac-soc",
+   "deck": "acronyms",
+   "front": "SOC",
+   "back": "Security Operations Center: the team that monitors and responds to security events.",
+   "objective": "4.7"
+  },
+  {
+   "id": "ac-sop",
+   "deck": "acronyms",
+   "front": "SOP",
+   "back": "Standard Operating Procedure: the approved steps for a routine task.",
+   "objective": "5.1"
+  },
+  {
+   "id": "ac-sow",
+   "deck": "acronyms",
+   "front": "SOW",
+   "back": "Statement of Work: tasks, deliverables and dates for one project.",
+   "objective": "5.3"
+  },
+  {
+   "id": "ac-spf",
+   "deck": "acronyms",
+   "front": "SPF",
+   "back": "Sender Policy Framework: a DNS record that lists servers allowed to send mail for a domain.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-sql",
+   "deck": "acronyms",
+   "front": "SQL",
+   "back": "Structured Query Language: used to query databases, and the target of SQL injection.",
+   "objective": "2.5"
+  },
+  {
+   "id": "ac-sse",
+   "deck": "acronyms",
+   "front": "SSE",
+   "back": "Security Service Edge: secure web gateway, cloud access broker and Zero Trust access from the cloud.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-sso",
+   "deck": "acronyms",
+   "front": "SSO",
+   "back": "Single Sign-on: one login gives access to many services.",
+   "objective": "4.5"
+  },
+  {
+   "id": "ac-tls",
+   "deck": "acronyms",
+   "front": "TLS",
+   "back": "Transport Layer Security: encrypts traffic, for example in HTTPS.",
+   "objective": "1.3"
+  },
+  {
+   "id": "ac-toc",
+   "deck": "acronyms",
+   "front": "TOC",
+   "back": "Time-of-check: the moment a program verifies something.",
+   "objective": "2.4"
+  },
+  {
+   "id": "ac-tou",
+   "deck": "acronyms",
+   "front": "TOU",
+   "back": "Time-of-use: the moment a program uses what it checked earlier. Attackers exploit the gap.",
+   "objective": "2.4"
+  },
+  {
+   "id": "ac-ups",
+   "deck": "acronyms",
+   "front": "UPS",
+   "back": "Uninterruptible Power Supply: a battery that bridges the minutes until a generator starts.",
+   "objective": "3.4"
+  },
+  {
+   "id": "ac-usb",
+   "deck": "acronyms",
+   "front": "USB",
+   "back": "Universal Serial Bus: a port through which malicious devices can act as storage or a keyboard.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-utm",
+   "deck": "acronyms",
+   "front": "UTM",
+   "back": "Unified Threat Management: several security functions in one device.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-vnc",
+   "deck": "acronyms",
+   "front": "VNC",
+   "back": "Virtual Network Computing: remote desktop access that must not be exposed to the internet.",
+   "objective": "2.3"
+  },
+  {
+   "id": "ac-vpn",
+   "deck": "acronyms",
+   "front": "VPN",
+   "back": "Virtual Private Network: an encrypted tunnel across an untrusted network.",
+   "objective": "3.2"
+  },
+  {
+   "id": "ac-waf",
+   "deck": "acronyms",
+   "front": "WAF",
+   "back": "Web Application Firewall: filters requests to web applications.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-wips",
+   "deck": "acronyms",
+   "front": "WIPS",
+   "back": "Wireless Intrusion Prevention System: finds and blocks rogue wireless devices.",
+   "objective": "4.1"
+  },
+  {
+   "id": "ac-xdr",
+   "deck": "acronyms",
+   "front": "XDR",
+   "back": "Extended Detection and Response: joins signals from endpoints, network, email and cloud.",
+   "objective": "4.1"
+  },
+  {
+   "id": "co-what-does-defense-in-depth-mean",
+   "deck": "concepts",
+   "front": "What does defense in depth mean?",
+   "back": "Several different layers of control, so that when one fails another still protects.",
+   "objective": "1.1"
+  },
+  {
+   "id": "co-compensating-or-corrective-control",
+   "deck": "concepts",
+   "front": "Compensating or corrective control?",
+   "back": "Compensating stands in for a control that cannot be used. Corrective repairs damage after an event.",
+   "objective": "1.1"
+  },
+  {
+   "id": "co-what-are-the-three-core-ideas-of-zero-tr",
+   "deck": "concepts",
+   "front": "What are the three core ideas of Zero Trust?",
+   "back": "Verify explicitly, use least privilege, and assume breach.",
+   "objective": "1.1"
+  },
+  {
+   "id": "co-control-category-or-control-type",
+   "deck": "concepts",
+   "front": "Control category or control type?",
+   "back": "The category is how it is carried out (technical, managerial, physical, operational). The type is what it achieves (preventive, detective and so on).",
+   "objective": "1.1"
+  },
+  {
+   "id": "co-backout-plan-or-fail-forward",
+   "deck": "concepts",
+   "front": "Backout plan or fail forward?",
+   "back": "A backout plan returns to the previous state. Failing forward fixes the problem with a further change.",
+   "objective": "1.2"
+  },
+  {
+   "id": "co-which-key-encrypts-a-secret-message-to-a",
+   "deck": "concepts",
+   "front": "Which key encrypts a secret message to Ana?",
+   "back": "Ana's public key. Only her private key can decrypt it.",
+   "objective": "1.3"
+  },
+  {
+   "id": "co-which-key-signs-a-document",
+   "deck": "concepts",
+   "front": "Which key signs a document?",
+   "back": "The signer's private key. Anyone can check it with the public key.",
+   "objective": "1.3"
+  },
+  {
+   "id": "co-what-does-a-digital-signature-not-provid",
+   "deck": "concepts",
+   "front": "What does a digital signature not provide?",
+   "back": "Confidentiality. The content stays readable.",
+   "objective": "1.3"
+  },
+  {
+   "id": "co-severity-or-risk",
+   "deck": "concepts",
+   "front": "Severity or risk?",
+   "back": "Severity describes the flaw itself (CVSS). Risk adds likelihood, exposure and the value of the asset.",
+   "objective": "2.1"
+  },
+  {
+   "id": "co-what-are-the-cvss-bands-for-high-and-cri",
+   "deck": "concepts",
+   "front": "What are the CVSS bands for High and Critical?",
+   "back": "High is 7.0 to 8.9. Critical is 9.0 to 10.0.",
+   "objective": "2.1"
+  },
+  {
+   "id": "co-why-can-a-stolen-session-token-bypass-mf",
+   "deck": "concepts",
+   "front": "Why can a stolen session token bypass MFA?",
+   "back": "It represents a login that has already been completed.",
+   "objective": "2.3"
+  },
+  {
+   "id": "co-brute-force-or-password-spraying",
+   "deck": "concepts",
+   "front": "Brute force or password spraying?",
+   "back": "Brute force: many passwords, one account. Spraying: a few passwords, many accounts.",
+   "objective": "2.5"
+  },
+  {
+   "id": "co-poisoning-or-evasion",
+   "deck": "concepts",
+   "front": "Poisoning or evasion?",
+   "back": "Poisoning corrupts what the model learns. Evasion shapes the input when the model is used.",
+   "objective": "2.6"
+  },
+  {
+   "id": "co-direct-or-indirect-prompt-injection",
+   "deck": "concepts",
+   "front": "Direct or indirect prompt injection?",
+   "back": "Direct comes from the person typing. Indirect hides in content the model reads, such as an email.",
+   "objective": "2.6"
+  },
+  {
+   "id": "co-in-the-cloud-what-is-always-the-customer",
+   "deck": "concepts",
+   "front": "In the cloud, what is always the customer's job?",
+   "back": "Data, accounts and configuration.",
+   "objective": "3.1"
+  },
+  {
+   "id": "co-fail-open-or-fail-closed",
+   "deck": "concepts",
+   "front": "Fail open or fail closed?",
+   "back": "Fail open lets traffic pass and favors availability. Fail closed blocks it and favors security.",
+   "objective": "3.2"
+  },
+  {
+   "id": "co-split-tunnel-or-full-tunnel",
+   "deck": "concepts",
+   "front": "Split tunnel or full tunnel?",
+   "back": "Split sends only company traffic through the VPN. Full sends everything.",
+   "objective": "3.2"
+  },
+  {
+   "id": "co-masking-tokenization-or-hashing",
+   "deck": "concepts",
+   "front": "Masking, tokenization or hashing?",
+   "back": "Masking shows part. Tokenization swaps the value for a token. Hashing gives a one-way value for comparison.",
+   "objective": "3.3"
+  },
+  {
+   "id": "co-data-owner-or-data-custodian",
+   "deck": "concepts",
+   "front": "Data owner or data custodian?",
+   "back": "The owner is accountable and decides. The custodian runs the technical protection.",
+   "objective": "3.3"
+  },
+  {
+   "id": "co-why-is-replication-not-a-backup",
+   "deck": "concepts",
+   "front": "Why is replication not a backup?",
+   "back": "It copies deletions and encrypted files at once.",
+   "objective": "3.4"
+  },
+  {
+   "id": "co-hot-warm-or-cold-site",
+   "deck": "concepts",
+   "front": "Hot, warm or cold site?",
+   "back": "Hot is running with current data. Warm has equipment but needs work. Cold has only space, power and cooling.",
+   "objective": "3.4"
+  },
+  {
+   "id": "co-false-positive-or-false-negative",
+   "deck": "concepts",
+   "front": "False positive or false negative?",
+   "back": "A false positive reports a flaw that is not there. A false negative misses a real one and is more dangerous.",
+   "objective": "4.3"
+  },
+  {
+   "id": "co-what-proves-that-remediation-worked",
+   "deck": "concepts",
+   "front": "What proves that remediation worked?",
+   "back": "A new scan or test. A closed ticket is not proof.",
+   "objective": "4.3"
+  },
+  {
+   "id": "co-role-based-or-rule-based-access",
+   "deck": "concepts",
+   "front": "Role-based or rule-based access?",
+   "back": "Role-based depends on the job. Rule-based applies the same conditions to everyone.",
+   "objective": "4.5"
+  },
+  {
+   "id": "co-automation-or-orchestration",
+   "deck": "concepts",
+   "front": "Automation or orchestration?",
+   "back": "Automation performs a task. Orchestration coordinates tasks across several tools.",
+   "objective": "4.6"
+  },
+  {
+   "id": "co-first-action-for-a-pc-with-ransomware",
+   "deck": "concepts",
+   "front": "First action for a PC with ransomware?",
+   "back": "Isolate it from the network and leave it powered on.",
+   "objective": "4.7"
+  },
+  {
+   "id": "co-what-is-the-order-of-volatility",
+   "deck": "concepts",
+   "front": "What is the order of volatility?",
+   "back": "CPU registers and cache, memory, temporary data, disk, remote logs, archived media.",
+   "objective": "4.8"
+  },
+  {
+   "id": "co-policy-standard-procedure-or-guideline",
+   "deck": "concepts",
+   "front": "Policy, standard, procedure or guideline?",
+   "back": "Policy: what and why. Standard: measurable requirement. Procedure: steps. Guideline: optional advice.",
+   "objective": "5.1"
+  },
+  {
+   "id": "co-what-are-the-four-risk-treatments",
+   "deck": "concepts",
+   "front": "What are the four risk treatments?",
+   "back": "Mitigating, transferring, avoiding and accepting.",
+   "objective": "5.2"
+  },
+  {
+   "id": "co-controller-or-processor",
+   "deck": "concepts",
+   "front": "Controller or processor?",
+   "back": "The controller decides why and how data is used. The processor acts on its instructions.",
+   "objective": "5.4"
+  },
+  {
+   "id": "co-passive-or-active-reconnaissance",
+   "deck": "concepts",
+   "front": "Passive or active reconnaissance?",
+   "back": "Passive uses public sources and never touches the target. Active contacts it, for example with a port scan.",
+   "objective": "5.5"
+  },
+  {
+   "id": "co-which-number-best-shows-good-phishing-aw",
+   "deck": "concepts",
+   "front": "Which number best shows good phishing awareness?",
+   "back": "The reporting rate. Course completion shows only attendance.",
+   "objective": "5.6"
+  },
+  {
+   "id": "te-non-repudiation",
+   "deck": "terms",
+   "front": "Non-repudiation",
+   "back": "A person cannot credibly deny an action, for example because of a digital signature.",
+   "objective": "1.1"
+  },
+  {
+   "id": "te-forward-secrecy",
+   "deck": "terms",
+   "front": "Forward secrecy",
+   "back": "Past sessions stay secret even if the server's long-term key is stolen later.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-salt",
+   "deck": "terms",
+   "front": "Salt",
+   "back": "A unique random value added to a password before hashing.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-key-escrow",
+   "deck": "terms",
+   "front": "Key escrow",
+   "back": "A trusted party holds a copy of a key so that data can be recovered.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-steganography",
+   "deck": "terms",
+   "front": "Steganography",
+   "back": "Hiding data inside other data, such as an image.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-hacktivist",
+   "deck": "terms",
+   "front": "Hacktivist",
+   "back": "An attacker driven by ideology or politics who wants attention for a message.",
+   "objective": "2.2"
+  },
+  {
+   "id": "te-watering-hole",
+   "deck": "terms",
+   "front": "Watering hole",
+   "back": "Infecting a website that the intended victims already visit.",
+   "objective": "2.3"
+  },
+  {
+   "id": "te-living-off-the-land",
+   "deck": "terms",
+   "front": "Living off the land",
+   "back": "Using legitimate built-in tools to attack, so that few new files appear.",
+   "objective": "2.3"
+  },
+  {
+   "id": "te-zero-day",
+   "deck": "terms",
+   "front": "Zero-day",
+   "back": "A flaw exploited before a fix is available.",
+   "objective": "2.4"
+  },
+  {
+   "id": "te-shadow-it",
+   "deck": "terms",
+   "front": "Shadow IT",
+   "back": "Technology used without the approval or knowledge of IT.",
+   "objective": "2.4"
+  },
+  {
+   "id": "te-race-condition",
+   "deck": "terms",
+   "front": "Race condition",
+   "back": "A flaw in which the result depends on timing, such as time-of-check/time-of-use.",
+   "objective": "2.4"
+  },
+  {
+   "id": "te-vm-escape",
+   "deck": "terms",
+   "front": "VM escape",
+   "back": "Breaking out of a virtual machine into its host.",
+   "objective": "2.4"
+  },
+  {
+   "id": "te-logic-bomb",
+   "deck": "terms",
+   "front": "Logic bomb",
+   "back": "Malicious code that waits for a date or an event.",
+   "objective": "2.5"
+  },
+  {
+   "id": "te-rootkit",
+   "deck": "terms",
+   "front": "Rootkit",
+   "back": "Malware that hides itself and other items from the operating system.",
+   "objective": "2.5"
+  },
+  {
+   "id": "te-impossible-travel",
+   "deck": "terms",
+   "front": "Impossible travel",
+   "back": "Logins from two places that are too far apart for the time between them.",
+   "objective": "2.5"
+  },
+  {
+   "id": "te-hallucination",
+   "deck": "terms",
+   "front": "Hallucination",
+   "back": "Confident but false output from an AI model.",
+   "objective": "2.6"
+  },
+  {
+   "id": "te-data-sovereignty",
+   "deck": "terms",
+   "front": "Data sovereignty",
+   "back": "Data is subject to the laws of the place where it is stored.",
+   "objective": "3.1"
+  },
+  {
+   "id": "te-air-gap",
+   "deck": "terms",
+   "front": "Air gap",
+   "back": "No network connection between a system and others.",
+   "objective": "3.1"
+  },
+  {
+   "id": "te-privilege-creep",
+   "deck": "terms",
+   "front": "Privilege creep",
+   "back": "Rights that pile up as a person changes roles.",
+   "objective": "3.2"
+  },
+  {
+   "id": "te-jump-server",
+   "deck": "terms",
+   "front": "Jump server",
+   "back": "The single, monitored entry point for administration.",
+   "objective": "3.2"
+  },
+  {
+   "id": "te-geofencing",
+   "deck": "terms",
+   "front": "Geofencing",
+   "back": "Allowing or blocking something by location.",
+   "objective": "3.3"
+  },
+  {
+   "id": "te-immutable-backup",
+   "deck": "terms",
+   "front": "Immutable backup",
+   "back": "A copy that nobody can change or delete during its lock period.",
+   "objective": "3.4"
+  },
+  {
+   "id": "te-honeytoken",
+   "deck": "terms",
+   "front": "Honeytoken",
+   "back": "Fake data or a fake credential whose use raises an alarm.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-certificate-of-destruction",
+   "deck": "terms",
+   "front": "Certificate of destruction",
+   "back": "Proof that media or data were destroyed.",
+   "objective": "4.2"
+  },
+  {
+   "id": "te-responsible-disclosure-policy",
+   "deck": "terms",
+   "front": "Responsible disclosure policy",
+   "back": "Tells researchers how to report flaws and what testing is allowed.",
+   "objective": "4.3"
+  },
+  {
+   "id": "te-federation",
+   "deck": "terms",
+   "front": "Federation",
+   "back": "Trust between organizations, so that users log in with their own account.",
+   "objective": "4.5"
+  },
+  {
+   "id": "te-just-in-time-access",
+   "deck": "terms",
+   "front": "Just-in-time access",
+   "back": "Rights given for a short time, after approval.",
+   "objective": "4.5"
+  },
+  {
+   "id": "te-guardrail",
+   "deck": "terms",
+   "front": "Guardrail",
+   "back": "A limit on what automation may do without approval.",
+   "objective": "4.6"
+  },
+  {
+   "id": "te-threat-hunting",
+   "deck": "terms",
+   "front": "Threat hunting",
+   "back": "Actively looking for an attacker that no alert has shown.",
+   "objective": "4.7"
+  },
+  {
+   "id": "te-chain-of-custody",
+   "deck": "terms",
+   "front": "Chain of custody",
+   "back": "The record of who held evidence, when, and what they did with it.",
+   "objective": "4.7"
+  },
+  {
+   "id": "te-residual-risk",
+   "deck": "terms",
+   "front": "Residual risk",
+   "back": "The risk that remains after controls are applied.",
+   "objective": "5.2"
+  },
+  {
+   "id": "te-risk-appetite",
+   "deck": "terms",
+   "front": "Risk appetite",
+   "back": "How much risk an organization is willing to take.",
+   "objective": "5.2"
+  },
+  {
+   "id": "te-right-to-audit",
+   "deck": "terms",
+   "front": "Right to audit",
+   "back": "A contract clause that lets a customer check the vendor's controls.",
+   "objective": "5.3"
+  },
+  {
+   "id": "te-legal-hold",
+   "deck": "terms",
+   "front": "Legal hold",
+   "back": "An order to keep everything relevant to a case, including data due for deletion.",
+   "objective": "5.4"
+  },
+  {
+   "id": "te-gap-analysis",
+   "deck": "terms",
+   "front": "Gap analysis",
+   "back": "A comparison of the current state with a target.",
+   "objective": "5.5"
+  },
+  {
+   "id": "te-rules-of-engagement",
+   "deck": "terms",
+   "front": "Rules of engagement",
+   "back": "The agreed scope, times, methods, contacts and stop conditions of a test.",
+   "objective": "5.5"
+  },
+  {
+   "id": "te-hardware-security-module",
+   "deck": "technology",
+   "front": "Hardware security module",
+   "back": "Tamper-resistant hardware that creates, stores and uses keys for servers.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-tpm",
+   "deck": "technology",
+   "front": "TPM",
+   "back": "Trusted Platform Module: a chip that protects keys in one computer, for example for disk encryption.",
+   "objective": "1.3"
+  },
+  {
+   "id": "te-out-of-band-management",
+   "deck": "technology",
+   "front": "Out-of-band management",
+   "back": "A separate path to administer devices when the main network is down.",
+   "objective": "3.2"
+  },
+  {
+   "id": "te-reverse-proxy",
+   "deck": "technology",
+   "front": "Reverse proxy",
+   "back": "Receives requests for web servers and passes on those that are allowed.",
+   "objective": "3.2"
+  },
+  {
+   "id": "te-802-1x",
+   "deck": "technology",
+   "front": "802.1X",
+   "back": "Authenticates a device or user before a switch port or Wi-Fi opens.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-captive-portal",
+   "deck": "technology",
+   "front": "Captive portal",
+   "back": "A web page shown before guest network access.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-sandbox",
+   "deck": "technology",
+   "front": "Sandbox",
+   "back": "An isolated place to run and observe suspicious files.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-application-allow-list",
+   "deck": "technology",
+   "front": "Application allow list",
+   "back": "Only named programs may run.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-dmarc-policy-values",
+   "deck": "technology",
+   "front": "DMARC policy values",
+   "back": "none (report only), quarantine (treat as suspicious), reject (refuse).",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-cookie-attributes",
+   "deck": "technology",
+   "front": "Cookie attributes",
+   "back": "Secure: only over HTTPS. HttpOnly: hidden from scripts. SameSite: limits cross-site sending.",
+   "objective": "4.1"
+  },
+  {
+   "id": "te-cryptographic-erase",
+   "deck": "technology",
+   "front": "Cryptographic erase",
+   "back": "Destroying the encryption key so that stored data becomes unreadable.",
+   "objective": "4.2"
+  },
+  {
+   "id": "te-software-bill-of-materials",
+   "deck": "technology",
+   "front": "Software bill of materials",
+   "back": "A list of the components inside a software product.",
+   "objective": "4.2"
+  },
+  {
+   "id": "te-netflow",
+   "deck": "technology",
+   "front": "NetFlow",
+   "back": "Metadata about connections: who, when and how much, but not the content.",
+   "objective": "4.4"
+  },
+  {
+   "id": "te-packet-analyzer",
+   "deck": "technology",
+   "front": "Packet analyzer",
+   "back": "Shows captured traffic, including its content if it is not encrypted.",
+   "objective": "4.4"
+  },
+  {
+   "id": "te-syslog-severity",
+   "deck": "technology",
+   "front": "Syslog severity",
+   "back": "0 is emergency and 7 is debug. Lower numbers are more serious.",
+   "objective": "4.4"
+  },
+  {
+   "id": "te-port-mirroring",
+   "deck": "technology",
+   "front": "Port mirroring",
+   "back": "Copies the traffic of a switch port to a sensor.",
+   "objective": "4.4"
+  },
+  {
+   "id": "te-passkey",
+   "deck": "technology",
+   "front": "Passkey",
+   "back": "A key pair bound to the real website, which makes it resistant to phishing.",
+   "objective": "4.5"
+  },
+  {
+   "id": "te-ldap-and-ldaps-ports",
+   "deck": "technology",
+   "front": "LDAP and LDAPS ports",
+   "back": "LDAP uses 389. LDAPS uses 636.",
+   "objective": "4.5"
+  },
+  {
+   "id": "te-write-blocker",
+   "deck": "technology",
+   "front": "Write blocker",
+   "back": "Lets an examiner read a disk without changing it.",
+   "objective": "4.8"
+  },
+  {
+   "id": "te-bit-level-copy",
+   "deck": "technology",
+   "front": "Bit-level copy",
+   "back": "A copy of each sector, including deleted and hidden data.",
+   "objective": "4.8"
+  },
+  {
+   "id": "te-mitre-att-ck",
+   "deck": "technology",
+   "front": "MITRE ATT&CK",
+   "back": "A catalog of real attacker tactics and techniques.",
+   "objective": "5.5"
+  },
+  {
+   "id": "te-cyber-kill-chain",
+   "deck": "technology",
+   "front": "Cyber Kill Chain",
+   "back": "Seven stages: reconnaissance, weaponization, delivery, exploitation, installation, command and control, actions on objectives.",
+   "objective": "5.5"
+  },
+  {
+   "id": "te-diamond-model",
+   "deck": "technology",
+   "front": "Diamond Model",
+   "back": "Links adversary, capability, infrastructure and victim.",
+   "objective": "5.5"
+  }
+ ]
+}

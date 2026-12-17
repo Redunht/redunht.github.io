@@ -816,6 +816,8 @@
       COMPTIA A+ TRAINER
     </div>
     <div class="sys-info">
+      <a href="../core1/index.html" style="color:var(--cyan)">CORE 1 DASHBOARD</a>
+      <a href="../secplus/index.html" style="color:var(--cyan)">SECURITY+</a>
       <span>NODE: <b>EXAM-01</b></span>
       <span>STATUS: <b id="sys-status">READY</b></span>
       <span>SESSION: <b id="session-id">--</b></span>
@@ -928,6 +930,7 @@
     </div><!-- /main -->
   </div><!-- /layout -->
 
+  <script src="../core1/progress.js"></script>
   <script>
     /* ════════════════════════════════════════════════════════════════════
        EXAM DATA
@@ -8599,6 +8602,7 @@
       const correct = state.selectedAnswer === q.correct_answer_position;
 
       state.answers[q.id] = { selected: state.selectedAnswer, correct };
+      window.core1Progress?.answer(q.id, correct);
       state.submitted = true;
 
       // Update sys status

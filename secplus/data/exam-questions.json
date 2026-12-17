@@ -1,0 +1,1834 @@
+{
+ "1.1": [
+  {
+   "scenario": "A factory runs a controller that the vendor no longer updates. Replacing it will take a year. The team puts it on an isolated network segment with strict monitoring.",
+   "question": "Which control type does the isolated segment represent?",
+   "options": [
+    "Corrective",
+    "Compensating",
+    "Directive",
+    "Deterring"
+   ],
+   "answer": 1,
+   "explanation": "Patching is the preferred control, but it is not possible. Isolation stands in for it, which is the definition of compensating."
+  },
+  {
+   "question": "A hospital wants to protect the integrity of patient records. Which TWO controls support integrity most directly? (Choose two.)",
+   "options": [
+    "Digital signatures on records",
+    "An uninterruptible power supply",
+    "A second internet connection",
+    "Privacy screens on monitors",
+    "File hash monitoring"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "Signatures and hashes reveal changes. The extra connection and power supply support availability, and privacy screens support confidentiality."
+  },
+  {
+   "scenario": "Laptops on the office network can open the payroll system without any login because they are \"inside\".",
+   "question": "Which principle does this design break?",
+   "options": [
+    "Data sovereignty",
+    "High availability",
+    "Key escrow",
+    "Zero Trust"
+   ],
+   "answer": 3,
+   "explanation": "Zero Trust gives no credit for location. Every request must be verified by identity, device and context."
+  },
+  {
+   "question": "A security guard checks badges at the entrance of a data center. What are the category and type of this control?",
+   "options": [
+    "Operational and preventive",
+    "Technical and compensating",
+    "Technical and corrective",
+    "Managerial and detective"
+   ],
+   "answer": 0,
+   "explanation": "People carrying out a procedure is an operational control, and refusing entry prevents the event. Some materials class guards as physical, but none of the other pairs here fits."
+  },
+  {
+   "question": "Which AAA function is provided by a log that records each command an administrator enters?",
+   "options": [
+    "Availability",
+    "Authorization",
+    "Authentication",
+    "Accounting"
+   ],
+   "answer": 3,
+   "explanation": "Accounting records what a user did. Authentication proves identity, and authorization decides what is allowed."
+  }
+ ],
+ "1.2": [
+  {
+   "scenario": "A technician opens a firewall port at noon to help a vendor and forgets to write it down. Two weeks later the port is used in an attack.",
+   "question": "Which process would most likely have prevented this?",
+   "options": [
+    "A stronger encryption algorithm on the firewall",
+    "A faster internet connection for the vendor",
+    "Change management with an owner and an end date",
+    "A yearly penetration test by an outside company"
+   ],
+   "answer": 2,
+   "explanation": "A recorded, approved change with an owner and an expiry date would have been reviewed and removed. A yearly test could miss a two-week window."
+  },
+  {
+   "scenario": "A critical flaw is being exploited, and the next change advisory board meeting is in five days.",
+   "question": "What should the team do?",
+   "options": [
+    "Use the emergency change process and document it",
+    "Ask each user to patch their own system",
+    "Patch at once and tell nobody",
+    "Wait for the meeting to follow the rules"
+   ],
+   "answer": 0,
+   "explanation": "Emergency changes have a faster approval path, but they are still authorized, recorded and reviewed."
+  },
+  {
+   "question": "Which TWO items should exist before a major server upgrade begins? (Choose two.)",
+   "options": [
+    "An agreed maintenance window",
+    "A closed incident report",
+    "A signed certificate of destruction",
+    "A tested backout plan",
+    "A list of retired employees"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "The team needs an agreed time and a proven way back. The other items belong to disposal, incident response and offboarding."
+  },
+  {
+   "question": "After a server restart during a change, logs stop arriving at the SIEM. Which step should catch this?",
+   "options": [
+    "The request for information",
+    "Post-change validation of security functions",
+    "The expression of interest",
+    "The business impact analysis made before the change"
+   ],
+   "answer": 1,
+   "explanation": "Validation must confirm that security agents and logging came back, not only that the application works."
+  },
+  {
+   "question": "Why should network diagrams be updated as part of a change?",
+   "options": [
+    "Diagrams replace the firewall rules",
+    "Attackers cannot read updated diagrams",
+    "Responders rely on them during an incident",
+    "It shortens the maintenance window"
+   ],
+   "answer": 2,
+   "explanation": "An outdated diagram misleads people at the worst possible time, when they must isolate or repair systems quickly."
+  }
+ ],
+ "1.3": [
+  {
+   "scenario": "A company must keep research data secret for 25 years. It is worried that traffic recorded today could be decrypted by future quantum computers.",
+   "question": "Which step addresses this concern best?",
+   "options": [
+    "Plan a move to post-quantum key exchange",
+    "Use a self-signed certificate on each server",
+    "Store a hash of the data instead",
+    "Replace AES-256 with a longer password"
+   ],
+   "answer": 0,
+   "explanation": "\"Harvest now, decrypt later\" threatens today's public key exchange. NIST published post-quantum standards in 2024 for this reason. A hash cannot be turned back into the data."
+  },
+  {
+   "question": "Which property lets past sessions stay secret even if a server's private key is stolen later?",
+   "options": [
+    "Steganography",
+    "Non-repudiation",
+    "Key escrow",
+    "Forward secrecy"
+   ],
+   "answer": 3,
+   "explanation": "Ephemeral key exchange creates a fresh key for each session, so the server's long-term key cannot unlock recordings."
+  },
+  {
+   "scenario": "A company uses one certificate for *.example.com on 40 servers. An attacker steals the private key from a test server.",
+   "question": "What is the main problem?",
+   "options": [
+    "The certificate turns into a self-signed one",
+    "Every subdomain that uses the certificate is affected",
+    "The certificate authority's root key is exposed",
+    "Only the test server is affected"
+   ],
+   "answer": 1,
+   "explanation": "A wildcard shares one key across all servers, so a theft from the weakest one affects the rest. The certificate must be revoked and replaced everywhere."
+  },
+  {
+   "question": "Which TWO are provided by a digital signature? (Choose two.)",
+   "options": [
+    "High availability",
+    "Confidentiality",
+    "Non-repudiation",
+    "Data compression",
+    "Integrity"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": "A signature shows that the content is unchanged and who signed it. The message itself stays readable."
+  },
+  {
+   "question": "A server must store the private keys of a certificate authority so that they cannot be exported. Which tool fits?",
+   "options": [
+    "Load balancer",
+    "Object storage bucket",
+    "Hardware security module",
+    "Password manager"
+   ],
+   "answer": 2,
+   "explanation": "An HSM creates and uses keys inside tamper-resistant hardware."
+  }
+ ],
+ "2.1": [
+  {
+   "scenario": "Finding A: CVSS 9.8 on an isolated lab server. Finding B: CVSS 8.1 on the internet-facing VPN gateway, listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "question": "Which finding should be fixed first?",
+   "options": [
+    "Neither, because a firewall exists",
+    "Finding B, because it is exposed and being exploited",
+    "Finding A, because a higher CVSS score always goes first",
+    "Both can wait for the yearly audit"
+   ],
+   "answer": 1,
+   "explanation": "Severity is one input. Active exploitation and internet exposure make finding B the larger risk."
+  },
+  {
+   "question": "A threat feed sends 10,000 addresses per day, and most of them are six months old. What is the main problem?",
+   "options": [
+    "Lack of timeliness",
+    "Wrong file format",
+    "Too little volume",
+    "Lack of encryption"
+   ],
+   "answer": 0,
+   "explanation": "Addresses change owners quickly. Old indicators cause false alerts and waste the analysts' time."
+  },
+  {
+   "question": "Which pair describes risk?",
+   "options": [
+    "Source and destination",
+    "Confidentiality and integrity",
+    "Recovery time and recovery point",
+    "Likelihood and impact"
+   ],
+   "answer": 3,
+   "explanation": "Risk combines how likely an event is with how much harm it would cause."
+  },
+  {
+   "question": "Which step of the intelligence life cycle decides what questions need to be answered?",
+   "options": [
+    "Sharing",
+    "Processing",
+    "Planning",
+    "Collection"
+   ],
+   "answer": 2,
+   "explanation": "Planning sets the requirements. Without it, a team collects data that nobody needs."
+  },
+  {
+   "question": "What does CWE describe, in contrast to CVE?",
+   "options": [
+    "The price of an exploit",
+    "The exact version of an affected product",
+    "The date of the next patch",
+    "The type of weakness behind a flaw"
+   ],
+   "answer": 3,
+   "explanation": "CWE is a catalog of weakness types, such as SQL injection. CVE lists individual flaws in products."
+  }
+ ],
+ "2.2": [
+  {
+   "scenario": "A finance employee emails a customer list to the wrong address by accident.",
+   "question": "How should this threat actor be classified?",
+   "options": [
+    "External and unskilled",
+    "Internal and unintentional",
+    "Internal and hacktivist",
+    "External and state-sponsored"
+   ],
+   "answer": 1,
+   "explanation": "The employee works inside the organization and had no harmful intent. DLP and training help against this kind of event."
+  },
+  {
+   "question": "Which clue points most strongly to a state-sponsored actor?",
+   "options": [
+    "Custom tools and patient, hidden access",
+    "A demand for a small payment",
+    "A public boast an hour after the attack",
+    "A copied script with spelling mistakes"
+   ],
+   "answer": 0,
+   "explanation": "Large resources, high skill and long-term stealth are typical. Attribution still remains uncertain."
+  },
+  {
+   "scenario": "Attackers encrypt a hospital's files, threaten to publish records, and demand payment in cryptocurrency.",
+   "question": "Which actor and motivation fit best?",
+   "options": [
+    "Organized crime with a financial motive",
+    "A competitor seeking notoriety",
+    "Hacktivists with an ethical motive",
+    "An unskilled attacker acting from curiosity"
+   ],
+   "answer": 0,
+   "explanation": "Encryption plus a threat to publish is double extortion, a business model of criminal groups."
+  },
+  {
+   "question": "Which TWO controls reduce the risk of a malicious insider most directly? (Choose two.)",
+   "options": [
+    "A public bug bounty program",
+    "Separation of duties",
+    "A perimeter firewall upgrade",
+    "A faster internet connection",
+    "Regular access reviews"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": "Insiders already have access, so limiting and checking that access works best. The others focus on outsiders or performance."
+  },
+  {
+   "question": "Which motivation fits a researcher who reports a flaw under a company's disclosure policy?",
+   "options": [
+    "Extortion",
+    "Ethical",
+    "Espionage",
+    "Revenge"
+   ],
+   "answer": 1,
+   "explanation": "The researcher acts within agreed rules to get the flaw fixed."
+  }
+ ],
+ "2.3": [
+  {
+   "scenario": "Parking machines in a city have new stickers with a QR code. Drivers who scan it reach a page that asks for card details. The city did not place the stickers.",
+   "question": "Why does a QR code suit this attack well?",
+   "options": [
+    "Phones block all other links",
+    "QR codes contain the victim's password",
+    "People cannot read the address before scanning",
+    "Security tools treat every QR code as encrypted"
+   ],
+   "answer": 2,
+   "explanation": "The code hides the destination. Check the address shown by the phone before opening it, or use the official app."
+  },
+  {
+   "scenario": "A user passed MFA, then a malicious browser extension sent their session token to an attacker. The attacker opened the mailbox without a password.",
+   "question": "Why did MFA not stop this?",
+   "options": [
+    "The attacker guessed the code before it had expired",
+    "MFA works only on mobile phones",
+    "The mailbox used the wrong certificate",
+    "The token represents a login that was already completed"
+   ],
+   "answer": 3,
+   "explanation": "Whoever holds the session token is treated as logged in. Short sessions, device binding and control over extensions reduce the risk."
+  },
+  {
+   "question": "A company outsources IT to a managed service provider, and the provider is compromised. Which vector is this for the company?",
+   "options": [
+    "Image-based",
+    "External media",
+    "Supply chain",
+    "Near-field communication"
+   ],
+   "answer": 2,
+   "explanation": "The attacker reaches the company through a trusted supplier with legitimate access."
+  },
+  {
+   "question": "Which TWO are common weaknesses of IoT cameras? (Choose two.)",
+   "options": [
+    "Full support for group policy",
+    "Default passwords",
+    "Automatic network segmentation",
+    "Infrequent firmware updates",
+    "Mandatory hardware tokens"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Many devices ship with known credentials and get few fixes. Change the password, update them and put them on their own segment."
+  },
+  {
+   "question": "An attacker drops USB devices in a parking lot. One of them acts as a keyboard when plugged in. Why does antivirus often miss it?",
+   "options": [
+    "The device encrypts its files before scanning",
+    "The computer sees an ordinary keyboard typing",
+    "The computer has no USB drivers",
+    "The device has no electronic parts"
+   ],
+   "answer": 1,
+   "explanation": "The device types commands instead of storing a suspicious file. USB control and user awareness are better defenses."
+  }
+ ],
+ "2.4": [
+  {
+   "scenario": "A company runs an old billing application on an operating system that no longer gets updates. The replacement arrives in six months.",
+   "question": "What is the best action for the next six months?",
+   "options": [
+    "Give all users administrator rights on it",
+    "Publish it on the internet for easier access",
+    "Leave it, because it still works",
+    "Isolate the system and monitor it closely"
+   ],
+   "answer": 3,
+   "explanation": "New flaws will not be fixed. Compensating controls such as segmentation reduce the chance that someone reaches it."
+  },
+  {
+   "question": "What makes a vulnerability a zero-day?",
+   "options": [
+    "It is exploited before a fix is available",
+    "It has a CVSS score of zero",
+    "It was fixed on the same day",
+    "It affects systems only at midnight"
+   ],
+   "answer": 0,
+   "explanation": "Defenders had zero days to prepare. The name says nothing about the severity."
+  },
+  {
+   "question": "A guest virtual machine runs code on the host that controls it. What happened?",
+   "options": [
+    "Race condition",
+    "Sideloading",
+    "VM escape",
+    "Resource reuse"
+   ],
+   "answer": 2,
+   "explanation": "Escape breaks the boundary between guest and host, and so threatens all the other guests."
+  },
+  {
+   "scenario": "An application checks permissions. If the check crashes, the program logs an error and lets the user continue.",
+   "question": "Which weakness is this?",
+   "options": [
+    "Unsafe exception handling",
+    "Shadow IT",
+    "Public object storage",
+    "Weak key length"
+   ],
+   "answer": 0,
+   "explanation": "Security checks should fail closed. An error must lead to denial, not to access."
+  },
+  {
+   "question": "A cloud review finds several problems. Which TWO are misconfigurations? (Choose two.)",
+   "options": [
+    "A storage bucket that anyone can read",
+    "A worn cable in the provider's data center",
+    "A new encryption standard from NIST",
+    "A flaw in the provider's hypervisor",
+    "A management port open to the whole internet"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "The customer chose both settings and can correct them. The other items are outside the customer's configuration."
+  }
+ ],
+ "2.5": [
+  {
+   "scenario": "09:02 login success, user kim, Toronto. 09:14 login success, user kim, Singapore. Kim says that no VPN was used.",
+   "question": "What should the analyst do first?",
+   "options": [
+    "Delete the log entries",
+    "Close the alert as a false positive",
+    "Wait for a third login",
+    "Revoke sessions and reset the credentials"
+   ],
+   "answer": 3,
+   "explanation": "Nobody travels that far in 12 minutes. Kim has ruled out a VPN, so treat the account as compromised."
+  },
+  {
+   "scenario": "A word processor starts a command shell, which starts PowerShell with a long encoded command.",
+   "question": "What does this process chain most likely show?",
+   "options": [
+    "A printer driver update",
+    "A malicious document running code",
+    "A scheduled backup",
+    "An automatic update of the word processor"
+   ],
+   "answer": 1,
+   "explanation": "Document editors rarely start shells. The encoded command hides its purpose, a common sign of a malicious attachment."
+  },
+  {
+   "scenario": "Users type the correct bank address but reach a fake site. Their computers received the wrong IP address from the company's DNS server.",
+   "question": "Which attack fits?",
+   "options": [
+    "Buffer overflow",
+    "Password spraying",
+    "Shoulder surfing",
+    "DNS cache poisoning"
+   ],
+   "answer": 3,
+   "explanation": "False records in the resolver's cache send everybody who asks it to the attacker's address."
+  },
+  {
+   "question": "A workstation is suspected of cryptomining. Which TWO signs support this? (Choose two.)",
+   "options": [
+    "A screen saver that starts on time",
+    "A new desk number in the directory",
+    "A shorter password than last month",
+    "Regular connections to an unknown mining pool",
+    "Constant high processor use when idle"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "Mining uses processing power and reports to a pool. Excessive resource consumption is an indicator of compromise."
+  },
+  {
+   "scenario": "A log shows this request: GET /item?id=5' OR '1'='1",
+   "question": "Which web attack does this request show?",
+   "options": [
+    "Cross-site request forgery",
+    "SQL injection",
+    "Replay",
+    "Directory traversal"
+   ],
+   "answer": 1,
+   "explanation": "The quote tries to end the value, and the added condition is always true. The application should use parameterized queries."
+  },
+  {
+   "question": "Files on a share are renamed with a new extension, 200 per second, by one user's account. What is the most likely cause?",
+   "options": [
+    "Ransomware",
+    "A DNS outage",
+    "A worn-out disk",
+    "Adware"
+   ],
+   "answer": 0,
+   "explanation": "Fast mass renaming shows encryption in progress. Isolate the source computer and disable the account at once."
+  },
+  {
+   "question": "A disgruntled administrator leaves a script that deletes data 30 days after their account is disabled. What is it?",
+   "options": [
+    "Spyware",
+    "Worm",
+    "Logic bomb",
+    "Rootkit"
+   ],
+   "answer": 2,
+   "explanation": "A logic bomb waits for a condition, such as a date or the removal of an account."
+  }
+ ],
+ "2.6": [
+  {
+   "scenario": "Attackers submit thousands of fake reports that label a scam domain as safe. A filter learns from user reports and begins to allow it.",
+   "question": "Which attack on the filter's learning is this?",
+   "options": [
+    "Poisoning",
+    "Hallucination",
+    "Jailbreaking",
+    "Session hijacking"
+   ],
+   "answer": 0,
+   "explanation": "The attacker corrupted the data that the model learns from. Validate and limit training input."
+  },
+  {
+   "scenario": "Malware authors change unimportant bytes until a machine-learning scanner labels the file as clean.",
+   "question": "What is this called?",
+   "options": [
+    "Indirect prompt injection",
+    "Bias",
+    "Poisoning",
+    "Evasion"
+   ],
+   "answer": 3,
+   "explanation": "The model itself is unchanged. The input is shaped so that the model misjudges it."
+  },
+  {
+   "scenario": "An employee pastes confidential source code into a public AI chatbot to find a bug.",
+   "question": "Which risk is most direct?",
+   "options": [
+    "Denial of service",
+    "Model theft",
+    "Data loss",
+    "VM escape"
+   ],
+   "answer": 2,
+   "explanation": "The code has left the company's control. Offer an approved tool, set clear rules and use DLP."
+  },
+  {
+   "question": "A team connects an AI assistant to email and file storage. Which TWO controls limit harm from prompt injection? (Choose two.)",
+   "options": [
+    "Human approval before messages are sent",
+    "Unlimited tool access for accuracy",
+    "A friendlier tone in the prompt",
+    "Removing all logs of its actions",
+    "Read access only to the folders it needs"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "Both limit what an injected instruction can achieve. Wording can be bypassed, and logs are needed to investigate."
+  },
+  {
+   "question": "A bank cannot say why its AI model refused a loan. Which concern is this?",
+   "options": [
+    "Availability",
+    "Explainability",
+    "Jailbreaking",
+    "Code execution"
+   ],
+   "answer": 1,
+   "explanation": "Decisions that nobody can explain are hard to audit, correct or defend to a regulator."
+  }
+ ],
+ "3.1": [
+  {
+   "scenario": "A company rents virtual machines from a cloud provider. An attacker uses a flaw in the guest operating system that was patched by the vendor two months ago.",
+   "question": "Who was responsible for installing the patch?",
+   "options": [
+    "The cloud provider",
+    "The hardware vendor",
+    "The customer",
+    "The internet provider"
+   ],
+   "answer": 2,
+   "explanation": "With IaaS, the customer manages the guest operating system and everything above it."
+  },
+  {
+   "scenario": "An agency must keep citizens' data under national law, but it also wants to use a foreign cloud provider.",
+   "question": "Which issue should be settled first?",
+   "options": [
+    "Autoscaling",
+    "Port mirroring",
+    "Load balancing",
+    "Data sovereignty"
+   ],
+   "answer": 3,
+   "explanation": "Data is subject to the law of the place where it is stored, and possibly of the provider's home country. Region and contract must fit."
+  },
+  {
+   "question": "Malware reaches a computer on an air-gapped network. Which route is most likely?",
+   "options": [
+    "A DNS query",
+    "Removable media",
+    "A phishing link in a browser",
+    "A public Wi-Fi network"
+   ],
+   "answer": 1,
+   "explanation": "With no network path, files arrive on USB drives or maintenance laptops. Control and scan them."
+  },
+  {
+   "question": "Which concern is typical of a microservices design?",
+   "options": [
+    "Many interfaces that each need authentication",
+    "No traffic between components",
+    "One large program that cannot be divided",
+    "No way to scale a single part"
+   ],
+   "answer": 0,
+   "explanation": "The services call each other through many APIs, so there is more to authenticate, encrypt and monitor."
+  },
+  {
+   "question": "What remains the customer's responsibility when using serverless functions? (Choose two.)",
+   "options": [
+    "Validation of input data",
+    "Replacing failed hardware",
+    "Cooling the data center",
+    "Permissions given to the function",
+    "Patching the host operating system"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "The provider runs the platform. Your code, its permissions and its data handling are still yours."
+  }
+ ],
+ "3.2": [
+  {
+   "scenario": "A company replaces its VPN. Users now reach only the applications they need, after a check of identity and device health for each session.",
+   "question": "Which approach is this?",
+   "options": [
+    "Zero Trust access",
+    "A flat network",
+    "Port mirroring",
+    "Fail open"
+   ],
+   "answer": 0,
+   "explanation": "Access is granted per application and checked against identity and device state, instead of opening the whole network."
+  },
+  {
+   "scenario": "A firewall protects medical records. Management says that exposure would be worse than an outage.",
+   "question": "How should the firewall behave if it fails?",
+   "options": [
+    "Fail forward",
+    "Fail closed",
+    "Fail over to the guest network",
+    "Fail open"
+   ],
+   "answer": 1,
+   "explanation": "Failing closed blocks traffic, so confidentiality is kept at the cost of availability."
+  },
+  {
+   "question": "An intrusion prevention system must block attacks and not only report them. Where does it belong?",
+   "options": [
+    "On the backup network only",
+    "On a mirrored switch port",
+    "On an administrator's laptop",
+    "Inline in the traffic path"
+   ],
+   "answer": 3,
+   "explanation": "Only a device in the path can drop a packet. A mirrored port delivers copies, which suits an IDS."
+  },
+  {
+   "question": "Which service combines a secure web gateway, a cloud access broker and Zero Trust access in the cloud?",
+   "options": [
+    "Group Managed Service Account",
+    "Security-enhanced Linux",
+    "Security Service Edge",
+    "Out-of-band management"
+   ],
+   "answer": 2,
+   "explanation": "SSE delivers these functions from the cloud, so users are protected wherever they work."
+  },
+  {
+   "scenario": "An employee has worked in four departments over eight years and still has the access rights from each of them.",
+   "question": "Which problem is this, and what addresses it?",
+   "options": [
+    "Shadow IT, addressed by a content filter",
+    "VM escape, addressed by patching the host",
+    "Privilege creep, addressed by access reviews",
+    "Split tunneling, addressed by a full tunnel"
+   ],
+   "answer": 2,
+   "explanation": "Rights pile up when people move. Regular reviews and automatic changes on transfer remove what is no longer needed."
+  },
+  {
+   "question": "Which TWO steps reduce the attack surface of a public server? (Choose two.)",
+   "options": [
+    "Install extra sample applications",
+    "Disable services that are not used",
+    "Add a second public IP address",
+    "Allow administration only from a jump server",
+    "Show detailed error messages to visitors"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Fewer services and fewer paths to administration leave less to attack. The others add exposure or reveal information."
+  }
+ ],
+ "3.3": [
+  {
+   "scenario": "Developers need realistic customer records in a test system. They do not need to know who the customers are.",
+   "question": "Which approach fits best?",
+   "options": [
+    "Encrypt the test server's disk only",
+    "Deidentify the records before copying them",
+    "Give developers access to production",
+    "Copy production data and ask for care"
+   ],
+   "answer": 1,
+   "explanation": "Removing the link to real people protects privacy while keeping the data useful. Disk encryption does not hide data from the developers."
+  },
+  {
+   "scenario": "A laptop with full disk encryption is stolen while it is unlocked and running.",
+   "question": "Why might the thief still read the files?",
+   "options": [
+    "Encryption stops working outside the office",
+    "Disk encryption protects only data in transit",
+    "The thief can reverse the hash",
+    "The data is accessible while the system is unlocked"
+   ],
+   "answer": 3,
+   "explanation": "Full disk encryption protects a device that is off or locked. Automatic locking and remote wipe add protection."
+  },
+  {
+   "question": "Which data is best described as unstructured?",
+   "options": [
+    "Scanned contracts and chat messages",
+    "A spreadsheet of stock codes by column",
+    "A customer table with fixed columns",
+    "A database of invoice numbers"
+   ],
+   "answer": 0,
+   "explanation": "Unstructured data has no fixed fields, so it is harder to find, label and protect."
+  },
+  {
+   "question": "Which TWO actions belong to the creation stage of the data life cycle? (Choose two.)",
+   "options": [
+    "Restoring it from an old archive",
+    "Classifying the data",
+    "Applying a label",
+    "Shredding the media",
+    "Recording its destruction"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Labels work best from the start, because later stages depend on them. Destroying and recording belong to disposal."
+  },
+  {
+   "question": "A hospital allows its records app to open only inside the building. Which method is used?",
+   "options": [
+    "Clustering",
+    "Geofencing",
+    "Salting",
+    "Tokenization"
+   ],
+   "answer": 1,
+   "explanation": "Geofencing uses location as a condition for access."
+  }
+ ],
+ "3.4": [
+  {
+   "scenario": "Backups run every night at 01:00. The RPO is two hours. A disk fails at 16:00.",
+   "question": "What does this show?",
+   "options": [
+    "The backup schedule cannot meet the RPO",
+    "Faster disks are needed to meet the RPO",
+    "The RTO is too short",
+    "The disk has a high MTBF"
+   ],
+   "answer": 0,
+   "explanation": "Fifteen hours of work are lost, but only two were acceptable. Backups or replication must run at least every two hours."
+  },
+  {
+   "scenario": "Ransomware encrypts a file server and, minutes later, its replica.",
+   "question": "What would have allowed recovery?",
+   "options": [
+    "A second replica in the same room",
+    "A RAID 1 mirror",
+    "A faster replication link",
+    "An immutable backup kept separately"
+   ],
+   "answer": 3,
+   "explanation": "Replication and mirroring copy the damage. A separate copy that cannot be changed survives."
+  },
+  {
+   "question": "Which test proves most convincingly that a recovery site can take over?",
+   "options": [
+    "Questionnaire",
+    "Capacity report",
+    "Failover",
+    "Tabletop discussion"
+   ],
+   "answer": 2,
+   "explanation": "A failover moves the real workload. It is also the most disruptive test, so it needs careful planning."
+  },
+  {
+   "question": "A data center wants to survive a power cut of eight hours. Which TWO items are needed together? (Choose two.)",
+   "options": [
+    "Second firewall",
+    "Generator",
+    "UPS",
+    "Cold site",
+    "Surge protector"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "The UPS carries the load for the minutes until the generator runs. The generator then supplies power for hours."
+  },
+  {
+   "question": "Why should a recovery site be far from the main site?",
+   "options": [
+    "Distance makes replication faster",
+    "It removes the need for backups",
+    "One regional event should not affect both",
+    "Equipment lasts longer at a distance"
+   ],
+   "answer": 2,
+   "explanation": "A storm, flood or grid failure can cover a wide area. Distance usually makes replication slower."
+  }
+ ],
+ "4.1": [
+  {
+   "scenario": "A company publishes SPF and DKIM. Attackers still send messages that show the company's name in the From field, and receivers deliver them.",
+   "question": "What is missing?",
+   "options": [
+    "A second mail server",
+    "An enforced DMARC policy",
+    "A BIMI logo",
+    "A longer SPF record"
+   ],
+   "answer": 1,
+   "explanation": "SPF and DKIM do not tell receivers what to do when the visible From domain does not match. DMARC with quarantine or reject does."
+  },
+  {
+   "scenario": "Rule 1: allow any to any. Rule 2: deny any to database. Rule 3: deny any to management.",
+   "question": "What is the effect of this firewall rule order?",
+   "options": [
+    "The most specific rule wins",
+    "Rule 2 overrides rule 1",
+    "All traffic is denied",
+    "Rules 2 and 3 are never reached"
+   ],
+   "answer": 3,
+   "explanation": "The first match decides, and rule 1 matches everything. Specific rules belong above general ones."
+  },
+  {
+   "question": "Which tool can quarantine a laptop remotely after it detects suspicious behavior?",
+   "options": [
+    "EDR",
+    "NetFlow collector",
+    "SPF record",
+    "Captive portal"
+   ],
+   "answer": 0,
+   "explanation": "Endpoint detection and response records behavior on the device and can isolate it from the network."
+  },
+  {
+   "scenario": "A login page receives 4,000 attempts per minute from a few addresses.",
+   "question": "Which control reduces the problem most quickly?",
+   "options": [
+    "A longer warranty",
+    "Rate limiting",
+    "Full disk encryption",
+    "Code signing"
+   ],
+   "answer": 1,
+   "explanation": "Rate limiting slows or blocks a source that sends too many requests. MFA should protect the accounts as well."
+  },
+  {
+   "question": "Which TWO are deception technologies? (Choose two.)",
+   "options": [
+    "Captive portal",
+    "Canary account",
+    "Content filter",
+    "Group Policy",
+    "Honeytoken"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": "Both are fake items that nobody should ever use, so any activity is suspicious."
+  },
+  {
+   "scenario": "A contractor's laptop has no antivirus and an old operating system. The company wants to check this before it joins the network.",
+   "question": "Which solution fits?",
+   "options": [
+    "A honeynet in the screened subnet",
+    "A dynamic code analysis tool",
+    "A web application firewall for internal users",
+    "Network access control with a posture check"
+   ],
+   "answer": 3,
+   "explanation": "Network access control can test the condition of a device and send it to a quarantine network until it is fixed."
+  },
+  {
+   "question": "On which side must input validation run to be dependable?",
+   "options": [
+    "On the visitor's router",
+    "In the DNS resolver",
+    "On the server",
+    "In the visitor's browser"
+   ],
+   "answer": 2,
+   "explanation": "An attacker controls the browser and can skip its checks. Client-side validation only improves usability."
+  }
+ ],
+ "4.2": [
+  {
+   "scenario": "A cloud server is deleted, but its DNS record stays. Someone else later receives the same address and shows a fake login page under the company's name.",
+   "question": "Which stage of asset management was incomplete?",
+   "options": [
+    "Decommissioning",
+    "Planning",
+    "Procurement",
+    "Assignment"
+   ],
+   "answer": 0,
+   "explanation": "Retiring an asset includes removing DNS records, rules, certificates and accounts that point to it."
+  },
+  {
+   "question": "What should a company check about support before buying 500 network cameras?",
+   "options": [
+    "How long security updates are promised",
+    "Which color the housing has",
+    "How many offices the vendor rents",
+    "Whether the box can be recycled"
+   ],
+   "answer": 0,
+   "explanation": "Devices without updates become a risk long before they stop working."
+  },
+  {
+   "question": "Which TWO details belong in an asset inventory for security use? (Choose two.)",
+   "options": [
+    "Data classification",
+    "The buyer's birthday",
+    "The delivery driver's name",
+    "Owner",
+    "The color of the cable"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "Owner and classification show who is responsible and how well the asset must be protected."
+  },
+  {
+   "question": "Old magnetic backup tapes must be made unreadable before they leave the building. Which method works on the magnetic media?",
+   "options": [
+    "Renaming the files",
+    "A quick format",
+    "Degaussing",
+    "Removing the label"
+   ],
+   "answer": 2,
+   "explanation": "A strong magnetic field destroys the recorded data. It would not work on solid-state drives."
+  },
+  {
+   "question": "A discovery scan finds 14 devices that are not in the inventory. What should happen first?",
+   "options": [
+    "Add them to the inventory as approved devices",
+    "Shut down the whole network",
+    "Delete the scan results",
+    "Identify the devices and their owners"
+   ],
+   "answer": 3,
+   "explanation": "Unknown devices may be shadow IT, rogue hardware or simple record errors. Find out before acting."
+  }
+ ],
+ "4.3": [
+  {
+   "scenario": "A scan without login finds 12 issues on a server. A scan with login finds 148 on the same server.",
+   "question": "What explains the difference?",
+   "options": [
+    "The server was replaced between scans",
+    "The credentialed scan sees installed software and settings",
+    "The second scan created new vulnerabilities",
+    "The first scan was run as a penetration test with exploits"
+   ],
+   "answer": 1,
+   "explanation": "Logging in shows patch levels and local settings that cannot be seen from the network."
+  },
+  {
+   "scenario": "A flaw in a medical device cannot be patched for eight months. The owner accepts the delay.",
+   "question": "What should the exception record include?",
+   "options": [
+    "An owner, a compensating control and an end date",
+    "The password of the device",
+    "The CVSS score and the date on which the flaw was published",
+    "A promise that no attack will happen"
+   ],
+   "answer": 0,
+   "explanation": "An exception is a controlled, temporary decision. Without an end date it becomes permanent."
+  },
+  {
+   "question": "Which result is most dangerous?",
+   "options": [
+    "True negative",
+    "Duplicate finding",
+    "False positive",
+    "False negative"
+   ],
+   "answer": 3,
+   "explanation": "A real flaw exists and nobody knows. A false positive costs time, but leaves no hidden hole."
+  },
+  {
+   "question": "A researcher finds a flaw in a company's website and looks for a safe way to report it. What should the company have published?",
+   "options": [
+    "Its administrator accounts",
+    "Its complete source code",
+    "A responsible disclosure policy",
+    "Its risk register"
+   ],
+   "answer": 2,
+   "explanation": "The policy explains how to report, what testing is allowed and how the company will respond."
+  },
+  {
+   "question": "Which TWO factors should raise the priority of a vulnerability? (Choose two.)",
+   "options": [
+    "It is reachable from the internet",
+    "The server is switched off",
+    "It has a short name",
+    "It was found on a Friday",
+    "Attackers are already using it"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "Exposure and active exploitation both raise the likelihood. A system that is off has almost none."
+  },
+  {
+   "question": "IPAM lists 220 active addresses, but the scanner covered 180. What should the team conclude?",
+   "options": [
+    "The scanner found 40 false positives",
+    "Some systems have never been scanned",
+    "The network has 40 spare licenses",
+    "IPAM is a type of malware"
+   ],
+   "answer": 1,
+   "explanation": "Comparing the two sources reveals gaps in coverage. Add the missing systems to the scan scope."
+  }
+ ],
+ "4.4": [
+  {
+   "scenario": "Events from a firewall and a server show the same attack, but their times differ by seven minutes.",
+   "question": "What should be corrected?",
+   "options": [
+    "The dashboard color",
+    "Log retention",
+    "The syslog severity level",
+    "Time synchronization"
+   ],
+   "answer": 3,
+   "explanation": "Correlation needs accurate time. All sources should use the same NTP service and a common time zone in the SIEM."
+  },
+  {
+   "question": "A normally busy server sends no logs for six hours. How should this be treated?",
+   "options": [
+    "As a reason to delete the rule",
+    "As a possible problem that needs checking",
+    "As proof that nothing happened",
+    "As a sign that the server has less work than usual"
+   ],
+   "answer": 1,
+   "explanation": "Silence may mean a failed agent or an attacker who stopped logging. Alert on missing sources too."
+  },
+  {
+   "question": "Which tool runs a playbook that blocks an address, opens a ticket and informs the team?",
+   "options": [
+    "Packet analyzer",
+    "SCAP",
+    "SOAR",
+    "NetFlow"
+   ],
+   "answer": 2,
+   "explanation": "Orchestration connects several tools in one automated response."
+  },
+  {
+   "question": "An analyst must see the exact commands in an unencrypted session. Which source is needed?",
+   "options": [
+    "Packet capture",
+    "SNMP trap",
+    "NetFlow",
+    "Vulnerability scan"
+   ],
+   "answer": 0,
+   "explanation": "A capture contains the content. NetFlow shows only addresses, ports, times and volume."
+  },
+  {
+   "question": "Which TWO changes improve an alert that produces too many false positives? (Choose two.)",
+   "options": [
+    "Turn off alerts for all servers",
+    "Require a successful login after the failures",
+    "Delete logs older than one hour",
+    "Exclude one known scanner by account and address",
+    "Send each alert to every employee"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Both changes keep real attacks visible. Switching off alerts or deleting logs hides them."
+  },
+  {
+   "question": "What is the purpose of SCAP?",
+   "options": [
+    "A secure channel for sending logs to a SIEM",
+    "Standard formats for automated security checks",
+    "Recording video of the entrance",
+    "Assigning addresses to computers"
+   ],
+   "answer": 1,
+   "explanation": "The Security Content Automation Protocol lets tools exchange vulnerability and configuration checks."
+  }
+ ],
+ "4.5": [
+  {
+   "scenario": "An employee leaves on Friday. On Monday, their mail app on a private phone still shows new messages, although the account was disabled.",
+   "question": "What was forgotten?",
+   "options": [
+    "Moving the mailbox to another server",
+    "Extending the password length",
+    "Revoking active sessions and tokens",
+    "Creating an emergency account"
+   ],
+   "answer": 2,
+   "explanation": "Disabling an account may not end sessions that are already open. Revoke tokens as part of offboarding."
+  },
+  {
+   "scenario": "A military system allows access only if a person's clearance matches the document's label. Owners cannot change this.",
+   "question": "Which access control model is used?",
+   "options": [
+    "Time-based",
+    "Role-based",
+    "Discretionary",
+    "Mandatory"
+   ],
+   "answer": 3,
+   "explanation": "Labels set by a central authority decide. With discretionary control, the owner would decide."
+  },
+  {
+   "question": "Two companies let staff use their own company login for a shared project portal. What makes this possible?",
+   "options": [
+    "Federation",
+    "Key escrow",
+    "Privilege creep",
+    "Port mirroring"
+   ],
+   "answer": 0,
+   "explanation": "Federation extends trust between organizations, often with SAML or OpenID Connect."
+  },
+  {
+   "question": "Which TWO factors combine into true multifactor authentication? (Choose two.)",
+   "options": [
+    "A security question",
+    "A password",
+    "A PIN for the same account",
+    "A hardware security key",
+    "A second password"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Passwords, questions and PINs are all things you know. The hardware key adds something you have."
+  },
+  {
+   "scenario": "A help desk receives a call: \"I lost my phone, please reset my MFA.\" The caller knows the employee's name and department.",
+   "question": "What should the help desk do first?",
+   "options": [
+    "Disable MFA for the whole department",
+    "Ask the caller for their password",
+    "Verify identity through an approved method",
+    "Reset MFA, because the details match"
+   ],
+   "answer": 2,
+   "explanation": "Names and departments are easy to find. Help desk resets are a common target for impersonation."
+  },
+  {
+   "question": "How should an emergency access account be treated?",
+   "options": [
+    "Stored securely, with an alert on every use",
+    "Shared by email with all managers",
+    "Used for daily administration, so that it stays tested",
+    "Given a short password for speed"
+   ],
+   "answer": 0,
+   "explanation": "It exists for when normal access fails. Any use should be rare, visible and reviewed."
+  },
+  {
+   "question": "Which password approach follows current NIST guidance?",
+   "options": [
+    "Eight characters with no other checks",
+    "Changes every 30 days without any reason",
+    "One strong password for all services",
+    "Long passwords, checked against known breaches"
+   ],
+   "answer": 3,
+   "explanation": "Length and breach checks help more than calendar changes, which lead to predictable patterns."
+  }
+ ],
+ "4.6": [
+  {
+   "scenario": "An automated playbook isolates each computer that triggers a rule. A faulty rule update isolates 900 computers in three minutes.",
+   "question": "Which design element was missing?",
+   "options": [
+    "A detection rule with a higher severity level",
+    "A guardrail that limits the number of actions",
+    "A chatbot to answer questions",
+    "A longer password for users"
+   ],
+   "answer": 1,
+   "explanation": "A limit such as \"ask for approval after five computers\" would have stopped the mistake early."
+  },
+  {
+   "scenario": "New employees wait four days for accounts, and former employees keep access for weeks.",
+   "question": "Which automation helps most?",
+   "options": [
+    "Predictive analysis of network load",
+    "Automatic translation of policies",
+    "A larger help desk mailbox",
+    "Provisioning linked to the HR system"
+   ],
+   "answer": 3,
+   "explanation": "HR events can create, change and remove access at once, which solves both problems."
+  },
+  {
+   "question": "A detection tool learns what is normal during a month when an attacker is already present. What is the risk?",
+   "options": [
+    "The attack becomes part of the baseline",
+    "The tool deletes the operating system",
+    "The baseline becomes encrypted",
+    "The attacker is blocked too quickly"
+   ],
+   "answer": 0,
+   "explanation": "The tool may treat malicious activity as normal. Check the learning period and use other detection methods as well."
+  },
+  {
+   "question": "Where in a CI/CD pipeline should secrets scanning run?",
+   "options": [
+    "After the repository becomes public",
+    "Only after release to customers",
+    "As early as possible, at the commit",
+    "Once a year, during the audit"
+   ],
+   "answer": 2,
+   "explanation": "Stopping a secret before it enters the repository avoids having to revoke it later."
+  },
+  {
+   "question": "Which TWO are risks of automation itself? (Choose two.)",
+   "options": [
+    "The automation account is a valuable target",
+    "Response times become shorter",
+    "Analysts have more time for hard cases",
+    "An error spreads at machine speed",
+    "Tasks are done in the same way each time"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "The last three are benefits. Protect the account with least privilege and test the logic."
+  }
+ ],
+ "4.7": [
+  {
+   "scenario": "Analysts remove malware from a server and restore it. Two days later the same malware returns.",
+   "question": "Which step was most likely incomplete?",
+   "options": [
+    "Renewing the server's warranty",
+    "Finding and closing the entry point",
+    "Choosing the exercise room",
+    "Writing the press release"
+   ],
+   "answer": 1,
+   "explanation": "Eradication includes the cause. If the original weakness stays open, the attacker returns."
+  },
+  {
+   "scenario": "A disk is handed from an administrator to an investigator and then to a lawyer.",
+   "question": "What must be kept up to date?",
+   "options": [
+    "Chain of custody",
+    "Change calendar",
+    "Risk appetite",
+    "Service-level agreement"
+   ],
+   "answer": 0,
+   "explanation": "The record shows who had the evidence, when and why. Gaps can make it useless in court."
+  },
+  {
+   "question": "Which TWO actions belong to containment? (Choose two.)",
+   "options": [
+    "Holding a lessons-learned meeting",
+    "Buying an awareness course",
+    "Writing the incident response policy",
+    "Moving a host to a quarantine network",
+    "Disabling a compromised account"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "Containment limits the spread. Lessons learned come afterwards, and policies belong to preparation."
+  },
+  {
+   "question": "What is the aim of a lessons-learned meeting?",
+   "options": [
+    "Collect the memory of the computer",
+    "Decide which systems must be restored first",
+    "Decide which employee to dismiss",
+    "Improve the response without assigning blame"
+   ],
+   "answer": 3,
+   "explanation": "Open discussion gives honest information, which improves preparation for the next incident."
+  },
+  {
+   "question": "Under the GDPR, when must a supervisory authority normally be told about a notifiable personal data breach?",
+   "options": [
+    "Within 72 days of becoming aware",
+    "Within 72 hours of becoming aware",
+    "At the next yearly audit",
+    "Only if customers complain"
+   ],
+   "answer": 1,
+   "explanation": "The period starts with awareness, so legal and privacy staff must be involved early."
+  },
+  {
+   "scenario": "Journalists call several employees during an incident.",
+   "question": "What should employees do?",
+   "options": [
+    "Deny that anything happened",
+    "Share what they personally know",
+    "Refer them to the approved spokesperson",
+    "Post an explanation on social media"
+   ],
+   "answer": 2,
+   "explanation": "One channel avoids false or harmful statements and protects the investigation."
+  }
+ ],
+ "4.8": [
+  {
+   "scenario": "An analyst asks which systems a compromised server contacted last night and how much data it sent.",
+   "question": "Which source answers this fastest?",
+   "options": [
+    "Door access records",
+    "Vulnerability scan results",
+    "NetFlow records",
+    "The HR database"
+   ],
+   "answer": 2,
+   "explanation": "Flow records show destinations, times and volumes. Door records track people, not traffic."
+  },
+  {
+   "scenario": "A contract is dated March 3, but its metadata shows that the file was created on May 20.",
+   "question": "What should the investigator conclude?",
+   "options": [
+    "The date needs checking against other sources",
+    "The file contains malware",
+    "Metadata is always wrong",
+    "The contract was certainly forged on May 20"
+   ],
+   "answer": 0,
+   "explanation": "Metadata is a useful lead, but a copied file or a wrong clock can also explain it. Confirm with email or server logs."
+  },
+  {
+   "question": "Why is a hash taken when evidence is collected?",
+   "options": [
+    "To make the evidence smaller",
+    "To keep other people from reading the evidence",
+    "To identify the attacker",
+    "To show later that it has not changed"
+   ],
+   "answer": 3,
+   "explanation": "If the hash still matches, the copy is identical to what was collected."
+  },
+  {
+   "question": "A file server was accessed at 02:00 with a valid account. Which TWO sources help show who was behind it? (Choose two.)",
+   "options": [
+    "The server's purchase invoice",
+    "The vendor's marketing brochure",
+    "The company's acceptable use policy",
+    "Endpoint logs from that source computer",
+    "Authentication logs with the source address"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "The login record gives the source, and the endpoint log shows what ran there."
+  },
+  {
+   "question": "A virtual server may be compromised. Which capture quickly saves its state before anything changes?",
+   "options": [
+    "Screenshot of the desktop",
+    "Snapshot",
+    "Copy of the user manual",
+    "List of installed fonts"
+   ],
+   "answer": 1,
+   "explanation": "A snapshot preserves the machine at that moment and can include memory if the option is chosen."
+  },
+  {
+   "question": "An investigation concerns an employee. Which stakeholder should be involved before interviews take place?",
+   "options": [
+    "The marketing agency",
+    "The hardware vendor",
+    "Human Resources",
+    "The cleaning company"
+   ],
+   "answer": 2,
+   "explanation": "HR and legal make sure that the process respects employment law and the employee's rights."
+  }
+ ],
+ "5.1": [
+  {
+   "scenario": "A document states: \"Laptops must use AES-256 full disk encryption and lock after five minutes.\"",
+   "question": "What kind of document is this?",
+   "options": [
+    "Guideline",
+    "Standard",
+    "Request for comments",
+    "Policy"
+   ],
+   "answer": 1,
+   "explanation": "It sets specific, measurable and mandatory requirements. A policy would state the general goal."
+  },
+  {
+   "question": "Who should approve the information security policy?",
+   "options": [
+    "The antivirus vendor",
+    "The newest technician",
+    "Any employee who has time",
+    "Senior management"
+   ],
+   "answer": 3,
+   "explanation": "Management has the authority and accountability. Security staff write and advise."
+  },
+  {
+   "question": "An analyst receives an alert at night and follows documented steps to handle it. What is being used?",
+   "options": [
+    "Runbook",
+    "Reference architecture",
+    "Audit charter",
+    "Risk register"
+   ],
+   "answer": 0,
+   "explanation": "A runbook gives the steps for an operational task or alert."
+  },
+  {
+   "question": "An organization wants staff to use private phones for work. Which TWO topics should the BYOD policy cover? (Choose two.)",
+   "options": [
+    "Removal of company data when someone leaves",
+    "The company's dividend plans",
+    "The price of the office furniture",
+    "Minimum security settings for the phone",
+    "The employee's choice of ringtone"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "The policy must protect company data on a device the company does not own."
+  },
+  {
+   "question": "What is a baseline?",
+   "options": [
+    "The most secure setting that is possible",
+    "The minimum configuration every system must meet",
+    "The contract with a cloud provider",
+    "A list of all past incidents"
+   ],
+   "answer": 1,
+   "explanation": "A baseline sets the floor. Systems with higher risk may need more."
+  }
+ ],
+ "5.2": [
+  {
+   "scenario": "A server failure costs $15,000 each time and happens about once every three years. A protection plan costs $9,000 per year.",
+   "question": "What does the ALE suggest?",
+   "options": [
+    "The loss cannot be calculated",
+    "The plan is worth buying, because one failure costs $15,000",
+    "The plan costs more than the $5,000 expected yearly loss",
+    "The plan saves $6,000 every year"
+   ],
+   "answer": 2,
+   "explanation": "ARO is about 0.33, so the ALE is $15,000 x 0.33, or about $5,000. Paying $9,000 is hard to justify on these numbers."
+  },
+  {
+   "scenario": "A company decides not to launch a service in a region because the legal risk is too high.",
+   "question": "Which risk treatment has the company chosen?",
+   "options": [
+    "Transferring",
+    "Accepting",
+    "Mitigating",
+    "Avoiding"
+   ],
+   "answer": 3,
+   "explanation": "Not doing the activity removes the risk that comes with it."
+  },
+  {
+   "question": "Which analysis uses labels such as low, medium and high?",
+   "options": [
+    "Qualitative",
+    "Static",
+    "Quantitative",
+    "Forensic"
+   ],
+   "answer": 0,
+   "explanation": "Qualitative analysis uses judgment and scales. Quantitative analysis uses money and frequency."
+  },
+  {
+   "question": "Which TWO fields belong in a risk register? (Choose two.)",
+   "options": [
+    "Treatment status",
+    "Administrator password",
+    "Office floor plan",
+    "Customer's favorite product",
+    "Risk owner"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "A register tracks responsibility and progress. Passwords never belong in it."
+  },
+  {
+   "scenario": "A manager knows about a flaw, does nothing and tells nobody. Later they say the risk was \"accepted\".",
+   "question": "Why is this not valid risk acceptance?",
+   "options": [
+    "It was not reported to the attacker's internet provider",
+    "The flaw had no CVE number",
+    "Only an attacker can accept a risk",
+    "It was not documented by someone with authority"
+   ],
+   "answer": 3,
+   "explanation": "Acceptance is a conscious, recorded decision by the owner, followed by regular review."
+  },
+  {
+   "question": "What does a business impact analysis identify?",
+   "options": [
+    "The strength of each password",
+    "The cause of a past incident",
+    "Critical processes and how long they can stop",
+    "Technical flaws that a scanner finds on each server"
+   ],
+   "answer": 2,
+   "explanation": "The result guides the recovery objectives and the order of restoration."
+  }
+ ],
+ "5.3": [
+  {
+   "scenario": "Before showing a supplier its network design, a company wants a legal promise of confidentiality.",
+   "question": "Which agreement is needed first?",
+   "options": [
+    "MOU",
+    "NDA",
+    "SOW",
+    "SLA"
+   ],
+   "answer": 1,
+   "explanation": "A non-disclosure agreement protects the information. The service details come later."
+  },
+  {
+   "scenario": "The person choosing a new vendor owns shares in one of the bidders.",
+   "question": "What should they do?",
+   "options": [
+    "Declare the conflict of interest and step aside",
+    "Ask for a larger discount",
+    "Stay on the panel but promise to judge all bidders fairly",
+    "Choose that bidder to save time"
+   ],
+   "answer": 0,
+   "explanation": "Even a fair decision would look biased. Declaring it protects the process and the person."
+  },
+  {
+   "question": "A vendor promises 99.9 percent uptime and pays a refund if it fails. Which agreement contains this?",
+   "options": [
+    "SLA",
+    "NDA",
+    "RFI",
+    "EOI"
+   ],
+   "answer": 0,
+   "explanation": "A service-level agreement defines measurable service and what happens if it is missed."
+  },
+  {
+   "question": "A company wants to leave its provider, but its data is in a format only that provider can read. What is this?",
+   "options": [
+    "Due diligence",
+    "Data transpose",
+    "Vendor lock-in",
+    "Right to audit"
+   ],
+   "answer": 2,
+   "explanation": "Dependence makes leaving costly. Agree on export formats and exit terms before signing."
+  },
+  {
+   "question": "Which TWO belong in rules of engagement for a security test? (Choose two.)",
+   "options": [
+    "The tester's lunch menu",
+    "A list of unrelated customers",
+    "Systems that are in scope",
+    "Emergency contact and stop conditions",
+    "A guarantee that no flaws exist"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Scope, timing, methods and contacts keep a test safe and legal."
+  }
+ ],
+ "5.4": [
+  {
+   "scenario": "A customer asks a shop to erase all data about them. Tax law requires the invoices to be kept for several more years.",
+   "question": "What should the shop do?",
+   "options": [
+    "Sell the data before erasing it",
+    "Erase what it may, and keep and restrict the invoices",
+    "Refuse the request completely, because invoices must be kept",
+    "Erase everything, including the invoices"
+   ],
+   "answer": 1,
+   "explanation": "The right to erasure has limits. The shop keeps only what the law requires and tells the customer why."
+  },
+  {
+   "question": "Employees confirm in a portal that they have read the new policy. What is this called?",
+   "options": [
+    "Penetration test",
+    "Legal hold",
+    "Risk transfer",
+    "Acknowledgement"
+   ],
+   "answer": 3,
+   "explanation": "An acknowledgement records that a person has received and read the rules."
+  },
+  {
+   "question": "Which TWO are possible consequences of non-compliance? (Choose two.)",
+   "options": [
+    "Faster network speed",
+    "Automatic certification",
+    "Lower insurance cost",
+    "Contract penalties",
+    "Loss of a license to operate"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "Breaking rules can lead to fines, sanctions, lost contracts, lost licenses and damaged reputation."
+  },
+  {
+   "question": "A company passes its compliance audit and is breached a month later. What does this show?",
+   "options": [
+    "Security controls have no value",
+    "The auditors must have missed the flaw that was used",
+    "Compliance prevents all attacks",
+    "Compliance is a minimum, not complete security"
+   ],
+   "answer": 3,
+   "explanation": "Rules set a floor and an audit looks at a point or period in time. Risk management must go further."
+  },
+  {
+   "question": "A bank trains staff to notice customers who split large cash deposits into small ones. Which subject is this?",
+   "options": [
+    "Anti-money laundering",
+    "Right to be forgotten",
+    "Secure coding",
+    "Data sovereignty"
+   ],
+   "answer": 0,
+   "explanation": "Splitting deposits to avoid reporting limits is a warning sign that staff must report."
+  }
+ ],
+ "5.5": [
+  {
+   "scenario": "A tester finds a server that is not on the agreed list but looks vulnerable.",
+   "question": "What should the tester do?",
+   "options": [
+    "Test it, because it looks important",
+    "Stop and ask the client before touching it",
+    "Fix it without telling anyone",
+    "Publish the address online"
+   ],
+   "answer": 1,
+   "explanation": "Authorization covers only the agreed scope. The server may even belong to another company."
+  },
+  {
+   "question": "A company compares its current controls with ISO/IEC 27001 and lists what is missing. What is this?",
+   "options": [
+    "Bug bounty",
+    "Threat feed",
+    "Gap analysis",
+    "Failover test"
+   ],
+   "answer": 2,
+   "explanation": "A gap analysis compares the present state with a target and shows the distance between them."
+  },
+  {
+   "question": "Red and blue teams work side by side and share each result to improve detection. Which type of test is this?",
+   "options": [
+    "Integrated",
+    "Physical",
+    "Unknown environment",
+    "Passive"
+   ],
+   "answer": 0,
+   "explanation": "Offensive and defensive teams that work together are often called a purple team."
+  },
+  {
+   "question": "Why does an independent audit carry more weight than a self-assessment?",
+   "options": [
+    "The audit takes less time",
+    "The auditor has no stake in the result",
+    "The audit covers every system",
+    "The auditor never makes mistakes"
+   ],
+   "answer": 1,
+   "explanation": "Independence reduces bias. An external audit still has a limited scope."
+  },
+  {
+   "question": "Which TWO are stages of the Cyber Kill Chain? (Choose two.)",
+   "options": [
+    "Procurement",
+    "Accreditation",
+    "Command and control",
+    "Weaponization",
+    "Sanitization"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "The seven stages are reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives."
+  }
+ ],
+ "5.6": [
+  {
+   "scenario": "A finance assistant gets a video call from the \"director\", who demands an urgent secret transfer. The picture and voice look right.",
+   "question": "What is the best response?",
+   "options": [
+    "Send half the amount first",
+    "Ask the caller to speak more slowly",
+    "Verify through a known separate channel",
+    "Transfer, because the face was visible"
+   ],
+   "answer": 2,
+   "explanation": "Deepfakes can copy a face and a voice. A call back to a known number and a second approver stop the fraud."
+  },
+  {
+   "scenario": "In a phishing test, the click rate fell from 20 to 8 percent, but only 3 percent of staff reported the message.",
+   "question": "What should the next campaign focus on?",
+   "options": [
+    "Punishing the people who clicked",
+    "Sending the same message each day",
+    "Ending the tests as complete",
+    "Making reporting easy and expected"
+   ],
+   "answer": 3,
+   "explanation": "Few reports mean that a real attack would be noticed late. Punishment makes people hide mistakes."
+  },
+  {
+   "question": "An employee fails three phishing tests. Which training fits best?",
+   "options": [
+    "Short corrective training with support",
+    "No further access to any training",
+    "Public naming in a company email",
+    "The complete onboarding course for all staff"
+   ],
+   "answer": 0,
+   "explanation": "Corrective training should address the specific problem and keep the person willing to report mistakes."
+  },
+  {
+   "question": "Administrators handle powerful accounts. Which type of awareness training do they need in addition?",
+   "options": [
+    "Only the general yearly video",
+    "Less training than other staff",
+    "Training on office furniture",
+    "Targeted training for their role"
+   ],
+   "answer": 3,
+   "explanation": "People with special risk need content that matches their work."
+  },
+  {
+   "question": "Which TWO habits protect someone working in a café? (Choose two.)",
+   "options": [
+    "Turning off disk encryption",
+    "Using an unknown charging cable",
+    "Lending the laptop to other guests",
+    "Locking the screen when looking away",
+    "Avoiding confidential calls in public"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "Shoulder surfing and overheard calls are the everyday risks. Unknown cables may contain electronics."
+  }
+ ]
+}

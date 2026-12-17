@@ -1,18 +1,25 @@
-import { h, clear, loadJSON } from '../lib/dom.js';
+import { h, clear, loadJSON, loadModule } from '../lib/dom.js';
 import { renderLayout, pageHead, fail } from '../lib/layout.js';
 import { load, recordPbq, addRecent } from '../lib/store.js';
-import { scenarios } from '../../../data/pbq-scenarios.js';
+import { course as track } from '../lib/courses.js';
 import { APPS, STANDARD_APPS, createState } from '../sim/apps.js';
 import { createDesktop } from '../sim/desktop.js';
 import { createTerminal } from '../sim/terminal.js';
 import { matchWidget, orderWidget, treeWidget, formWidget } from '../sim/widgets.js';
+import { logsWidget, rulesWidget } from '../sim/secops.js';
+import { table } from '../sim/ui.js';
 import { score, PASS_MARK } from '../sim/rules.js';
 
-const { main } = renderLayout({ page: 'pbq.html' });
-const TYPES = { desktop: 'Windows desktop', terminal: 'Command line', match: 'Matching', order: 'Ordering', tree: 'Troubleshooting', form: 'Documentation' };
+// A lab page (<html data-lab="...">) shows only that lab's scenarios; pbq.html shows them all.
+const lab = track.labs?.[document.documentElement.dataset.lab] ? document.documentElement.dataset.lab : '';
+const PAGE = lab ? `${lab}.html` : 'pbq.html';
+const [TITLE, INTRO] = lab ? track.labs[lab] : ['PBQ Simulator', 'Hands-on support tasks in a safe simulation. Change settings, run commands and make decisions, then get marked.'];
+const { main } = renderLayout({ page: PAGE });
+const TYPES = { desktop: 'Windows desktop', terminal: 'Command line', match: 'Matching', order: 'Ordering', tree: 'Troubleshooting', form: track.windowsLabs ? 'Documentation' : 'Analysis and planning', logs: 'Log analysis', rules: 'Firewall rules' };
 const LEVEL = { Beginner: 'easy', Intermediate: 'medium', Advanced: 'hard' };
 const filters = { domain: '', difficulty: '', type: '', objective: '' };
 let course;
+let scenarios;
 
 const tags = s => h('div', { class: 'row' },
   h('span', { class: `pill d${s.domain}` }, `D${s.domain} · ${s.obj}`),
@@ -28,7 +35,7 @@ function select(label, key, options, onChange) {
 
 function list() {
   clear(main);
-  document.title = 'PBQ Simulator · CompTIA A+ Core 2 (220-1202)';
+  document.title = `${TITLE} · ${track.exam}`;
   const progress = load().pbq;
   const solved = scenarios.filter(s => progress[s.id]?.solved).length;
   const grid = h('div', { class: 'grid' });
@@ -47,21 +54,25 @@ function list() {
     }));
     if (!shown.length) grid.append(h('p', {}, 'No scenarios match these filters.'));
   };
-  const objective = filters.objective ? h('button', { class: 'btn small', onclick: () => { filters.objective = ''; history.replaceState(null, '', 'pbq.html'); list(); } }, `Objective ${filters.objective} ✕`) : null;
+  const objective = filters.objective ? h('button', { class: 'btn small', onclick: () => { filters.objective = ''; history.replaceState(null, '', PAGE); list(); } }, `Objective ${filters.objective} ✕`) : null;
   main.append(
-    pageHead('PBQ Simulator', `Hands-on support tasks in a safe simulation. Change settings, run commands and make decisions, then get marked. Pass mark ${PASS_MARK}%.`, 'Original practice scenarios'),
+    pageHead(TITLE, `${INTRO} Pass mark ${PASS_MARK}%.`, 'Original practice scenarios'),
     h('div', { class: 'row' },
       select('All domains', 'domain', course.domains.map(d => [String(d.id), `${d.id}. ${d.name}`]), draw),
       select('All difficulties', 'difficulty', Object.keys(LEVEL).map(x => [x, x]), draw),
-      select('All activity types', 'type', Object.entries(TYPES), draw),
+      select('All activity types', 'type', Object.entries(TYPES).filter(([id]) => scenarios.some(s => s.type === id)), draw),
       objective),
     count, grid);
   draw();
 }
 
+// Evidence shown with a scenario: lines of text, or a table given as { head, rows }.
+const exhibit = e => (e ? h('div', { class: 'exhibit' }, h('h4', {}, e.title),
+  e.lines ? h('pre', { tabindex: '0' }, h('code', {}, e.lines.join('\n'))) : table(e.head, e.rows, e.title)) : null);
+
 function run(scenario) {
   clear(main);
-  document.title = `${scenario.title} · PBQ · Core 2`;
+  document.title = `${scenario.title} · PBQ · ${track.name}`;
   addRecent({ type: 'pbq', id: scenario.id, label: `PBQ: ${scenario.title}`, href: `pbq.html#${scenario.id}` });
   const stage = h('div');
   const results = h('div', { 'aria-live': 'polite' });
@@ -84,7 +95,7 @@ function run(scenario) {
       stage.append(h('div', { class: 'row' }, shellButtons, admin), h('div', { class: 'spacer' }), term.el);
       activity = { evaluate: () => score(scenario, state) };
     } else {
-      activity = { match: matchWidget, order: orderWidget, tree: treeWidget, form: formWidget }[scenario.type](scenario);
+      activity = { match: matchWidget, order: orderWidget, tree: treeWidget, form: formWidget, logs: logsWidget, rules: rulesWidget }[scenario.type](scenario);
       stage.append(activity.el);
     }
   }
@@ -113,6 +124,7 @@ function run(scenario) {
       h('p', { class: 'scenario-text' }, scenario.scenario),
       h('h4', {}, 'Your task'),
       h('ul', {}, scenario.instructions.map(t => h('li', {}, t))),
+      exhibit(scenario.exhibit),
       h('details', {}, h('summary', {}, 'Show a hint'), h('p', {}, scenario.hint))),
     h('div', { class: 'spacer' }),
     h('p', { class: 'sim-note' }, 'Simulation only. Nothing here runs on, reads or changes your computer.'),
@@ -136,7 +148,9 @@ function route() {
 }
 
 try {
-  course = await loadJSON('course.json');
+  let data;
+  [course, data] = await Promise.all([loadJSON('course.json'), loadModule('pbq-scenarios.js')]);
+  scenarios = data.scenarios.filter(s => !lab || s.lab === lab);
   window.addEventListener('hashchange', () => { if (location.hash !== '#main') route(); });
   route();
 } catch (error) {

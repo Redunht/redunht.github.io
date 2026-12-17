@@ -1,21 +1,12 @@
-// Shared page frame: header with the Core 1 / Core 2 switch, sidebar and main area.
+// Shared page frame: header with the course switch, sidebar and main area.
 import { h, append } from './dom.js';
-
-const PAGES = [
-  ['index.html', '🏠 Dashboard'],
-  ['notes.html', '📘 Course Notes'],
-  ['pbq.html', '🖥️ PBQ Simulator'],
-  ['commands.html', '⌨️ Windows Command Center'],
-  ['security.html', '🔐 Security Simulator'],
-  ['exam.html', '📝 Practice Exams'],
-  ['flashcards.html', '🗂️ Flashcards']
-];
+import { COURSES, course } from './courses.js';
 
 export function renderLayout({ page, headerTools, sidebar } = {}) {
   const main = h('main', { class: 'main', id: 'main', tabindex: '-1' });
-  const nav = h('nav', { class: 'sidebar', id: 'sidebar', 'aria-label': 'Core 2' },
-    h('div', { class: 'nav-header' }, 'Core 2 · 220-1202'),
-    PAGES.map(([href, label]) => h('a', { class: 'nav-item', href, 'aria-current': href === page ? 'page' : false }, label)),
+  const nav = h('nav', { class: 'sidebar', id: 'sidebar', 'aria-label': course.name },
+    h('div', { class: 'nav-header' }, `${course.name} · ${course.code}`),
+    course.pages.map(([href, label]) => h('a', { class: 'nav-item', href, 'aria-current': href === page ? 'page' : false }, label)),
     sidebar || null
   );
 
@@ -37,10 +28,9 @@ export function renderLayout({ page, headerTools, sidebar } = {}) {
 
   const header = h('header', { class: 'header' },
     menu,
-    h('a', { class: 'logo', href: 'index.html' }, 'A+ Core 2 ', h('span', {}, '220-1202')),
+    h('a', { class: 'logo', href: 'index.html' }, `${course.name} `, h('span', {}, course.code)),
     h('div', { class: 'core-switch', role: 'group', 'aria-label': 'Choose exam' },
-      h('a', { href: '../messer/index.html' }, 'Core 1'),
-      h('a', { href: 'index.html', 'aria-current': 'true' }, 'Core 2')
+      Object.values(COURSES).map(c => h('a', { href: `../${c.dir}/index.html`, 'aria-current': c === course ? 'true' : false }, c.tab))
     ),
     h('div', { class: 'header-tools' }, headerTools || null)
   );
